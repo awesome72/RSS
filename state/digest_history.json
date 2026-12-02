@@ -1,502 +1,5 @@
 [
   {
-    "date": "2026-10-03",
-    "sent_at": "2026-10-03T01:35:25.183280Z",
-    "collected": 1428,
-    "groups": {
-      "국내 증시": [
-        {
-          "title": "[마켓뷰] 마이크론 호실적에 반등한 코스피, '7천피' 탈환하나",
-          "link": "https://www.yna.co.kr/view/AKR20261002019500008",
-          "outlet": "연합뉴스 · 경제",
-          "category": "국내 증시",
-          "published": "2026-10-01T23:02:34Z",
-          "description": "(서울=연합뉴스) 김유아 기자 = &apos;반도체 업계 풍향계&apos;로 불리는 미국 마이크론이 깜짝실적을 기록한 데 이어 간밤 미국 기준금리 인상 속도조절론..."
-        },
-        {
-          "title": "[주간증시전망] 코스피 7000선 안착 시험대…삼성전자 실적·美 금리가 가른다 - v.daum.net",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1NelB0OWktWlhKU250eEdIWDNRSzZjRVJGQmt2MlMxUVBabEFaTEp2X2NnLXJoV2dNXzVSdEw2Y3kwZ1ZmX05VVThzNHdhVVE?oc=5",
-          "outlet": "코스피 종합 키워드 예시",
-          "category": "국내 증시",
-          "published": "2026-10-02T22:00:13Z",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTE1NelB0OWktWlhKU250eEdIWDNRSzZjRVJGQmt2MlMxUVBabEFaTEp2X2NnLXJoV2dNXzVSdEw2Y3kwZ1ZmX05VVThzNHdhVVE?oc=5\" target=\"_blank\">[주간증시전망] 코스피 7000선 안착 시험대…삼성전자 실적·美 금리가 가른다</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">v.daum.net</font>"
-        },
-        {
-          "title": "[특징주] 삼전·닉스, 하락 출발후 낙폭 줄여 보합권",
-          "link": "https://www.yna.co.kr/view/AKR20261002043400008",
-          "outlet": "연합뉴스 · 경제",
-          "category": "국내 증시",
-          "published": "2026-10-02T00:32:04Z",
-          "description": "(서울=연합뉴스) 황철환 기자 = 삼성전자[005930]와 SK하이닉스[000660]가 2일 하락 출발 후 빠르게 낙폭을 좁히며 장중 상승 전환..."
-        },
-        {
-          "title": "자사주 다 샀고 외국인 떠나고… 반도체 실적만 보는 코스피 - v.daum.net",
-          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9uNk9vVGNrdzNyaUdfWFdCek5sSTgyU2NvU3I2elBuYS1OckZoNkhrR2ZZb2VUN2w5WEdPazFXTjhEVWJhTmc?oc=5",
-          "outlet": "코스피 종합 키워드 예시",
-          "category": "국내 증시",
-          "published": "2026-10-01T09:11:14Z",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMiRkFVX3lxTE9uNk9vVGNrdzNyaUdfWFdCek5sSTgyU2NvU3I2elBuYS1OckZoNkhrR2ZZb2VUN2w5WEdPazFXTjhEVWJhTmc?oc=5\" target=\"_blank\">자사주 다 샀고 외국인 떠나고… 반도체 실적만 보는 코스피</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">v.daum.net</font>"
-        },
-        {
-          "title": "\"다음 주 증시 삼성전자 실적이 가른다…코스피 6,500~7,500 예상\" - 뉴스투데이",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5kSWQtc0l4VXFUUWwyMU1jbjVJNDNtUExlRjdqTTFUQ0Jfd09ZeGZUUlhKU0FuVHJaMFFrczR0Y0xlSk5LVHJQcTl3U3dBNVFYOXhMMENQYUd2UGVINkE?oc=5",
-          "outlet": "코스피 종합 키워드 예시",
-          "category": "국내 증시",
-          "published": "2026-10-02T00:19:00Z",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE5kSWQtc0l4VXFUUWwyMU1jbjVJNDNtUExlRjdqTTFUQ0Jfd09ZeGZUUlhKU0FuVHJaMFFrczR0Y0xlSk5LVHJQcTl3U3dBNVFYOXhMMENQYUd2UGVINkE?oc=5\" target=\"_blank\">\"다음 주 증시 삼성전자 실적이 가른다…코스피 6,500~7,500 예상\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴스투데이</font>"
-        },
-        {
-          "title": "자사주 매입 종료 우려탓?…삼성전자, 등락끝 보합 마감(종합)",
-          "link": "https://www.yna.co.kr/view/AKR20261002043451008",
-          "outlet": "연합뉴스 · 경제",
-          "category": "국내 증시",
-          "published": "2026-10-02T06:54:45Z",
-          "description": "(서울=연합뉴스) 황철환 기자 = 삼성전자[005930]가 2일 장중 내내 등락을 거듭하다 보합으로 정규장 거래를 마무리했다. SK하이닉스는 소..."
-        },
-        {
-          "title": "자사주 다 샀고 외국인 떠나고… 반도체 실적만 보는 코스피 - v.daum.net",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBnUWNOY3dIQ0YyUTdLLTFscU92U01LS0xmMHlWRzNqX0w0UURid2owOTN0M1NHRkIxYTRqV3lQczdoSWN0MVV3WHhfcjA4TTQ?oc=5",
-          "outlet": "코스피 종합 키워드 예시",
-          "category": "국내 증시",
-          "published": "2026-10-01T09:11:14Z",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTFBnUWNOY3dIQ0YyUTdLLTFscU92U01LS0xmMHlWRzNqX0w0UURid2owOTN0M1NHRkIxYTRqV3lQczdoSWN0MVV3WHhfcjA4TTQ?oc=5\" target=\"_blank\">자사주 다 샀고 외국인 떠나고… 반도체 실적만 보는 코스피</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">v.daum.net</font>"
-        },
-        {
-          "title": "[주간증시전망] 다음주 코스피 6500~7500 전망⋯‘삼성전자 실적’이 분수령 - v.daum.net",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBzYnJuYTFHWUdNdkotOEhPQXg3djVpb3Ezd28wbmdkMU84R3ZmS1dvam9ZYnR3ZlowUlpNVE16VktWOEs2LW45TUpJNVNpdkU?oc=5",
-          "outlet": "코스피 종합 키워드 예시",
-          "category": "국내 증시",
-          "published": "2026-10-02T21:01:14Z",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTFBzYnJuYTFHWUdNdkotOEhPQXg3djVpb3Ezd28wbmdkMU84R3ZmS1dvam9ZYnR3ZlowUlpNVE16VktWOEs2LW45TUpJNVNpdkU?oc=5\" target=\"_blank\">[주간증시전망] 다음주 코스피 6500~7500 전망⋯‘삼성전자 실적’이 분수령</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">v.daum.net</font>"
-        },
-        {
-          "title": "[주간증시전망] 7000선 회복한 코스피⋯다음주 삼성전자 잠정실적 발표 - v.daum.net",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5naGVtZmk5SkFqUFFwdDdNZFdwS29FckFVRTlKUUNza3JCU0loME9jRWsxdXlSckkxY2FBYmtxcWNwd1llQTJqTWN3Vnh6bTg?oc=5",
-          "outlet": "코스피 종합 키워드 예시",
-          "category": "국내 증시",
-          "published": "2026-10-02T12:24:04Z",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTE5naGVtZmk5SkFqUFFwdDdNZFdwS29FckFVRTlKUUNza3JCU0loME9jRWsxdXlSckkxY2FBYmtxcWNwd1llQTJqTWN3Vnh6bTg?oc=5\" target=\"_blank\">[주간증시전망] 7000선 회복한 코스피⋯다음주 삼성전자 잠정실적 발표</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">v.daum.net</font>"
-        },
-        {
-          "title": "코스피 5거래일 만에 7000선 탈환…삼성전자 실적·美 고용지표에 쏠린 눈 - 굿모닝경제",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9vdG1SczFYS3l3eS1MMWtaaVZmZC10VEhfdnVvOW51S2cwNTQwYk4zYl9Zd0lTYmxfYmlJUTFER3IzcGNXaml4QUduQnBqcFRhR2J6RjV0LVk2UzJLc0VqUkRRb1MwSS0tZkxaYg?oc=5",
-          "outlet": "코스피 종합 키워드 예시",
-          "category": "국내 증시",
-          "published": "2026-10-02T08:47:14Z",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE9vdG1SczFYS3l3eS1MMWtaaVZmZC10VEhfdnVvOW51S2cwNTQwYk4zYl9Zd0lTYmxfYmlJUTFER3IzcGNXaml4QUduQnBqcFRhR2J6RjV0LVk2UzJLc0VqUkRRb1MwSS0tZkxaYg?oc=5\" target=\"_blank\">코스피 5거래일 만에 7000선 탈환…삼성전자 실적·美 고용지표에 쏠린 눈</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">굿모닝경제</font>"
-        },
-        {
-          "title": "'기관 픽' 파두, 실적 파도 탔지만 가격은 부담",
-          "link": "https://www.hankyung.com/article/202610018417i",
-          "outlet": "한국경제 · 증권",
-          "category": "국내 증시",
-          "published": "2026-10-01T23:00:08Z",
-          "description": ""
-        },
-        {
-          "title": "\"압도적 매수 의견\"…'반도체 훈풍' 삼전닉스 투자전략은?",
-          "link": "https://www.hankyung.com/article/202610018177i",
-          "outlet": "한국경제 · 증권",
-          "category": "국내 증시",
-          "published": "2026-10-01T23:00:05Z",
-          "description": ""
-        }
-      ],
-      "반도체·기술": [
-        {
-          "title": "美 금리 발작에도 실적이 버팀목…코스피, 반도체 선전 기대 - ebn.co.kr",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1xRlc4eE5rLTdYVWNmTDNlSkRXR3JiYk5KOGpCaXB4aGZvNEIzNkZMa0ZWNVFFWWZRbmxjbFplcGJDMGFQekN3X0VBOVpVVnU5RU5qbjVYMTZLVVNiYkt6eXpjamMxRDBD?oc=5",
-          "outlet": "반도체 키워드 예시",
-          "category": "반도체·기술",
-          "published": "2026-10-01T21:41:03Z",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE1xRlc4eE5rLTdYVWNmTDNlSkRXR3JiYk5KOGpCaXB4aGZvNEIzNkZMa0ZWNVFFWWZRbmxjbFplcGJDMGFQekN3X0VBOVpVVnU5RU5qbjVYMTZLVVNiYkt6eXpjamMxRDBD?oc=5\" target=\"_blank\">美 금리 발작에도 실적이 버팀목…코스피, 반도체 선전 기대</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ebn.co.kr</font>"
-        },
-        {
-          "title": "연기금이 선택한 반도체 대형주는…SK하이닉스 1.6조 매수 vs 삼성전자 8400억 매도 - 뉴스핌",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5IRldGNUtGUGRJZlVzVFBhMkNyUjg0Wk5lSjdHcktGTl9zRXlLdWNPSW91RGxCdmJRRi00TUxIVWhKdEtCSEd5ektVajhBWndmNHA0azlmLWRjc2NR?oc=5",
-          "outlet": "반도체 키워드 예시",
-          "category": "반도체·기술",
-          "published": "2026-10-02T06:05:00Z",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE5IRldGNUtGUGRJZlVzVFBhMkNyUjg0Wk5lSjdHcktGTl9zRXlLdWNPSW91RGxCdmJRRi00TUxIVWhKdEtCSEd5ektVajhBWndmNHA0azlmLWRjc2NR?oc=5\" target=\"_blank\">연기금이 선택한 반도체 대형주는…SK하이닉스 1.6조 매수 vs 삼성전자 8400억 매도</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴스핌</font>"
-        },
-        {
-          "title": "주형철 경기도 경제부지사 반도체산업 현장행보…삼성전자 평택캠퍼스·방류수 관리현장 점검 - 경기도뉴스포털",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSTNzdUFKQWlvWEF5d0NPQWdJeThveEZJR2Yydlpjak1fUkNKN0dNWE9iM3FpM3dVWm9wY1NoYTRrd3lJb0E3Y1dMTW5hd3RsSDNJc0NBSVRuQ0llWklvSF9NTWxPM3hpWGxwbGs3cExBOWVuQWxnbTRJQ0xMM2dnY0E2aFU?oc=5",
-          "outlet": "반도체 키워드 예시",
-          "category": "반도체·기술",
-          "published": "2026-10-02T00:07:00Z",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxQSTNzdUFKQWlvWEF5d0NPQWdJeThveEZJR2Yydlpjak1fUkNKN0dNWE9iM3FpM3dVWm9wY1NoYTRrd3lJb0E3Y1dMTW5hd3RsSDNJc0NBSVRuQ0llWklvSF9NTWxPM3hpWGxwbGs3cExBOWVuQWxnbTRJQ0xMM2dnY0E2aFU?oc=5\" target=\"_blank\">주형철 경기도 경제부지사 반도체산업 현장행보…삼성전자 평택캠퍼스·방류수 관리현장 점검</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">경기도뉴스포털</font>"
-        },
-        {
-          "title": "마이크론 실적 뒤 증권가, 반도체 장밋빛 전망 쏟아냈다…“내년이 더 세다” - munhwa.com",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBqS3F5eUtQbUZ5T0htaFFXNk1sSHNmZWFWZ0FEQlhLLWZXN1BHQmEyREc2d2JMZEtNeHUtVDVzWWUzRmYzOEFNVGdlb2QwUDZa?oc=5",
-          "outlet": "반도체 키워드 예시",
-          "category": "반도체·기술",
-          "published": "2026-10-02T00:58:00Z",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTFBqS3F5eUtQbUZ5T0htaFFXNk1sSHNmZWFWZ0FEQlhLLWZXN1BHQmEyREc2d2JMZEtNeHUtVDVzWWUzRmYzOEFNVGdlb2QwUDZa?oc=5\" target=\"_blank\">마이크론 실적 뒤 증권가, 반도체 장밋빛 전망 쏟아냈다…“내년이 더 세다”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">munhwa.com</font>"
-        },
-        {
-          "title": "반도체 실적·수출에 살아난 투자심리…소부장 중심 매수세 확대 - 아시아경제",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB3aDI1S1F6Rjd0MVQtOHlqYkhITU4wZWp4VTdCWnRlSWRkUVVIa05MSlpNcWhNbDgyUDhCZXdjLUZ4d1BPQVFfR0YyTE9pWlVZeDB2bm5iaGtjYjBNd01GMA?oc=5",
-          "outlet": "반도체 키워드 예시",
-          "category": "반도체·기술",
-          "published": "2026-10-02T00:27:00Z",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTFB3aDI1S1F6Rjd0MVQtOHlqYkhITU4wZWp4VTdCWnRlSWRkUVVIa05MSlpNcWhNbDgyUDhCZXdjLUZ4d1BPQVFfR0YyTE9pWlVZeDB2bm5iaGtjYjBNd01GMA?oc=5\" target=\"_blank\">반도체 실적·수출에 살아난 투자심리…소부장 중심 매수세 확대</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">아시아경제</font>"
-        },
-        {
-          "title": "반도체 소부장 `들썩`…설비투자 확대에 실적 사이클 기대감 커진다 - 매일신문",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ZbXp5QXBvTGdvZ0tXT05hUUdMUFZWRXFhWTBmRzgxT25SQ055Y2kzQ0FaQnR1dWRZZFJDUmlUZjFUMHdhRTFqeXk1eXRIT2dDQl9BMUg3eTBYR0NaNjNvUmJB?oc=5",
-          "outlet": "반도체 키워드 예시",
-          "category": "반도체·기술",
-          "published": "2026-10-02T00:44:04Z",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ZbXp5QXBvTGdvZ0tXT05hUUdMUFZWRXFhWTBmRzgxT25SQ055Y2kzQ0FaQnR1dWRZZFJDUmlUZjFUMHdhRTFqeXk1eXRIT2dDQl9BMUg3eTBYR0NaNjNvUmJB?oc=5\" target=\"_blank\">반도체 소부장 `들썩`…설비투자 확대에 실적 사이클 기대감 커진다</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">매일신문</font>"
-        },
-        {
-          "title": "주형철 경기도 경제부지사, 삼성전자 평택캠퍼스 점검…P5 건설·반도체 생산·폐수처리 현장 살펴 - 뉴스인",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE82UDBPMmh6ZXRiZE5ueVBoejhOQlk0bjBPVk5ia2hxUzhGa2x3Y2hvb1YwZXdLZDBLVVF0NGk0bGZCUnBsVzZFVF9aS0ZrVFBZcVpybWYyekFkV25hd2tIY0lTajkxZWJfY2VR?oc=5",
-          "outlet": "반도체 키워드 예시",
-          "category": "반도체·기술",
-          "published": "2026-10-02T02:17:40Z",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE82UDBPMmh6ZXRiZE5ueVBoejhOQlk0bjBPVk5ia2hxUzhGa2x3Y2hvb1YwZXdLZDBLVVF0NGk0bGZCUnBsVzZFVF9aS0ZrVFBZcVpybWYyekFkV25hd2tIY0lTajkxZWJfY2VR?oc=5\" target=\"_blank\">주형철 경기도 경제부지사, 삼성전자 평택캠퍼스 점검…P5 건설·반도체 생산·폐수처리 현장 살펴</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴스인</font>"
-        },
-        {
-          "title": "한전, SK하이닉스와 'K-반도체 초격차' 강화 전력공급 파트너십 구축 - 일간투데이",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBOc1laUVZVXzFtMGhQaW1CRU5MOXBDMEFyN0p5TlRMc0RiTGZHUjJfSTJGalZPUWx2aUlITFNNMkl1aXVnQlIwbkJST08xYy0yQzFRa19FbXN1OFhocjA0WEt1d3hXeTVOSHRR?oc=5",
-          "outlet": "반도체 키워드 예시",
-          "category": "반도체·기술",
-          "published": "2026-10-02T00:22:10Z",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTFBOc1laUVZVXzFtMGhQaW1CRU5MOXBDMEFyN0p5TlRMc0RiTGZHUjJfSTJGalZPUWx2aUlITFNNMkl1aXVnQlIwbkJST08xYy0yQzFRa19FbXN1OFhocjA0WEt1d3hXeTVOSHRR?oc=5\" target=\"_blank\">한전, SK하이닉스와 'K-반도체 초격차' 강화 전력공급 파트너십 구축</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">일간투데이</font>"
-        },
-        {
-          "title": "유안타證 \"고금리 버티는 건 이익 창출력…반도체 중심 대응\" - v.daum.net",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE14ajdzT2ctNHNNZHg3eVpsU3p5WThTSUI5T3FoNkNvamxoRmo1bDFmZ2hmdTd5bklFSTdwQzJCRmJRTW9BWUJTU0dCTmpiNVk?oc=5",
-          "outlet": "반도체 키워드 예시",
-          "category": "반도체·기술",
-          "published": "2026-10-01T23:58:57Z",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTE14ajdzT2ctNHNNZHg3eVpsU3p5WThTSUI5T3FoNkNvamxoRmo1bDFmZ2hmdTd5bklFSTdwQzJCRmJRTW9BWUJTU0dCTmpiNVk?oc=5\" target=\"_blank\">유안타證 \"고금리 버티는 건 이익 창출력…반도체 중심 대응\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">v.daum.net</font>"
-        },
-        {
-          "title": "삼성전자, 3분기 영업익 100조 돌파 전망…반도체 견인 - 뉴스투데이",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1uU0VYdmhhSWRJUkYzeEFCejRIZV9nOU14VjFMT1RhVlFyMEp2UXptazZPM2NEOEVZZkJLblFqX3ZxRVl0aTE3MG90anF0OUlSV1NISk9vMkdmdEV5LVE?oc=5",
-          "outlet": "반도체 키워드 예시",
-          "category": "반도체·기술",
-          "published": "2026-10-02T01:38:00Z",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE1uU0VYdmhhSWRJUkYzeEFCejRIZV9nOU14VjFMT1RhVlFyMEp2UXptazZPM2NEOEVZZkJLblFqX3ZxRVl0aTE3MG90anF0OUlSV1NISk9vMkdmdEV5LVE?oc=5\" target=\"_blank\">삼성전자, 3분기 영업익 100조 돌파 전망…반도체 견인</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴스투데이</font>"
-        },
-        {
-          "title": "주형철 경기도 부지사, 평택 삼성전자 반도체 현장 점검 > 뉴스 - 더코리아",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB5NHpydFNFTFRkYjZaSGQ0LThZa1NRZFNicGM4RXpibUowbjlwOUdnWENGWFdkN0J3R0o1MHpxWFhHaG9yM2RmZ3BBLWtPS3Y3N2FTbEdBTmhTRXdDZlN6NzRmVUdYUTVfREpXQ3N1WmI?oc=5",
-          "outlet": "반도체 키워드 예시",
-          "category": "반도체·기술",
-          "published": "2026-10-02T01:22:00Z",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTFB5NHpydFNFTFRkYjZaSGQ0LThZa1NRZFNicGM4RXpibUowbjlwOUdnWENGWFdkN0J3R0o1MHpxWFhHaG9yM2RmZ3BBLWtPS3Y3N2FTbEdBTmhTRXdDZlN6NzRmVUdYUTVfREpXQ3N1WmI?oc=5\" target=\"_blank\">주형철 경기도 부지사, 평택 삼성전자 반도체 현장 점검 > 뉴스</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">더코리아</font>"
-        },
-        {
-          "title": "삼성전자 \"AI 반도체 미세화, 다시 소재로\"⋯유전체·신소재 중요성 커져 - 아이뉴스24",
-          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE43LXVHNVV4Qm1ha2FkQXdHUnpGdGhyZkFzRGtpRWVuQ0pqdUw5UUwzdkYxaGY4d2ZWenBEZzhQQWZwWEpwTUVod0JKUQ?oc=5",
-          "outlet": "반도체 키워드 예시",
-          "category": "반도체·기술",
-          "published": "2026-10-02T08:37:28Z",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMiS0FVX3lxTE43LXVHNVV4Qm1ha2FkQXdHUnpGdGhyZkFzRGtpRWVuQ0pqdUw5UUwzdkYxaGY4d2ZWenBEZzhQQWZwWEpwTUVod0JKUQ?oc=5\" target=\"_blank\">삼성전자 \"AI 반도체 미세화, 다시 소재로\"⋯유전체·신소재 중요성 커져</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">아이뉴스24</font>"
-        }
-      ],
-      "매크로·공시": [
-        {
-          "title": "국채금리 24년만에 최고…널뛰던 증시, 연준 발언에 안정[뉴욕마감] - 머니투데이 - 머니투데이",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB4Y3FYZHBIbl9qT0Y5YXp6cElBNmlXQlMxWXV4dEh1NC10eVlzZUF6bVlINVBWbEFIbUIyRTFSZnRHQ2RDN2dnVnVlc195REdpdXJFa05mcnRsWV94a2JDcTNaTGlEOUE3eDRoUUV30gFuQVVfeXFMUHhjcVhkcEhuX2pPRjlhenpwSUE2aVdCUzFZdXh0SHU0LXR5WXNlQXptWUg1UFZsQUhtQjJFMVJmdEdDZEM3Z2dWdWVzX3lER2l1ckVrTmZydGxZX3hrYkNxM1pMaUQ5QTd4NGhRRXc?oc=5",
-          "outlet": "국채금리 키워드 예시",
-          "category": "매크로·공시",
-          "published": "2026-10-01T21:44:34Z",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTFB4Y3FYZHBIbl9qT0Y5YXp6cElBNmlXQlMxWXV4dEh1NC10eVlzZUF6bVlINVBWbEFIbUIyRTFSZnRHQ2RDN2dnVnVlc195REdpdXJFa05mcnRsWV94a2JDcTNaTGlEOUE3eDRoUUV30gFuQVVfeXFMUHhjcVhkcEhuX2pPRjlhenpwSUE2aVdCUzFZdXh0SHU0LXR5WXNlQXptWUg1UFZsQUhtQjJFMVJmdEdDZEM3Z2dWdWVzX3lER2l1ckVrTmZydGxZX3hrYkNxM1pMaUQ5QTd4NGhRRXc?oc=5\" target=\"_blank\">국채금리 24년만에 최고…널뛰던 증시, 연준 발언에 안정[뉴욕마감] - 머니투데이</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">머니투데이</font>"
-        },
-        {
-          "title": "美 국채금리 급등에 연준 '시간 더 필요'…10월 동결 신호 - 글로벌이코노믹",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQU3pQZ3pwZ2QzYlNmb0Fibnl6NFBjX1dseW1NXzhpZzFkRzFkWDRSTW5UVEV3X3dONF9SOFNURXhzMDdZc2sxaGhUeVk4VDRYWmtzMFdjS09pZmI2ZXdhUTU1dzRDem0tc3dHam9VTVZaaUlqYnZFaEM4RmNQMUh0cmVidF9adXNZ?oc=5",
-          "outlet": "국채금리 키워드 예시",
-          "category": "매크로·공시",
-          "published": "2026-10-02T01:07:38Z",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxQU3pQZ3pwZ2QzYlNmb0Fibnl6NFBjX1dseW1NXzhpZzFkRzFkWDRSTW5UVEV3X3dONF9SOFNURXhzMDdZc2sxaGhUeVk4VDRYWmtzMFdjS09pZmI2ZXdhUTU1dzRDem0tc3dHam9VTVZaaUlqYnZFaEM4RmNQMUh0cmVidF9adXNZ?oc=5\" target=\"_blank\">美 국채금리 급등에 연준 '시간 더 필요'…10월 동결 신호</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">글로벌이코노믹</font>"
-        },
-        {
-          "title": "美 국채금리 고점 부담 완화에 뉴욕증시 반등... 연준 추가 인상 신중론 부각 [뉴욕증시] - m-i.kr",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5NcXdpZGpQenJHajN4NG54WXZWSjFpTk5nQWVtZ3lQdjVfQkRpZ0R6MDhwcWNtUmZYWHFDUkMzS2h5Yjk5N0ljSGpmbV9hRHo3RDN1SDltVzFFd1JqdTloUHJWOVE?oc=5",
-          "outlet": "국채금리 키워드 예시",
-          "category": "매크로·공시",
-          "published": "2026-10-01T23:11:36Z",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE5NcXdpZGpQenJHajN4NG54WXZWSjFpTk5nQWVtZ3lQdjVfQkRpZ0R6MDhwcWNtUmZYWHFDUkMzS2h5Yjk5N0ljSGpmbV9hRHo3RDN1SDltVzFFd1JqdTloUHJWOVE?oc=5\" target=\"_blank\">美 국채금리 고점 부담 완화에 뉴욕증시 반등... 연준 추가 인상 신중론 부각 [뉴욕증시]</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">m-i.kr</font>"
-        },
-        {
-          "title": "[해외시황] 뉴욕증시, 국채금리 급등 후 연준 신중론에 '강보합'…나스닥 0.04%↑ - newsprime.co.kr",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBLSmpNN25kVmxaTXNGa3JkM0Q2N0RHUGt4OG1EXzVkZGFiUVdpWl9hbS1teHpNOWhQTm1LZnZrcG5fdlNpcFZkRUlKTm5RcjJXQzFQYzdiVUZYcllFVWUwQw?oc=5",
-          "outlet": "국채금리 키워드 예시",
-          "category": "매크로·공시",
-          "published": "2026-10-01T23:42:59Z",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTFBLSmpNN25kVmxaTXNGa3JkM0Q2N0RHUGt4OG1EXzVkZGFiUVdpWl9hbS1teHpNOWhQTm1LZnZrcG5fdlNpcFZkRUlKTm5RcjJXQzFQYzdiVUZYcllFVWUwQw?oc=5\" target=\"_blank\">[해외시황] 뉴욕증시, 국채금리 급등 후 연준 신중론에 '강보합'…나스닥 0.04%↑</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">newsprime.co.kr</font>"
-        },
-        {
-          "title": "10년물 미 국채 금리 5.3% 웃돌아도 버티는 증시… 기업 실적이 '금리 쇼크' 막을까 - 한국일보",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5vX1VxV0p1dzF4V1VKT2xBT0k0YVJicHltc3ZIVURKMGRUTFEyNUNfSEs1SHdLRnJJOC1zRkhsc3Y4cWFfNVh5eFlkcjRqQWRLUmpiRTFCRVBnSk90a3BTQ0t2cTF3aHJfZ1ZUWlVB0gFzQVVfeXFMTUgyamdHbTlIVGtXTVMwVEM2RFZ3MFNFam5jMm1WcTRTUi1EZHkyZ2o3dUxnMWUtNnFhbWp5M3oxcnVPRE9USjluWmJZY203cEV2a3lXM2dKRzJqWDloSm1qQ21BU3NKb2c1bTIxX1c2LXRmcw?oc=5",
-          "outlet": "국채금리 키워드 예시",
-          "category": "매크로·공시",
-          "published": "2026-10-02T08:20:00Z",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE5vX1VxV0p1dzF4V1VKT2xBT0k0YVJicHltc3ZIVURKMGRUTFEyNUNfSEs1SHdLRnJJOC1zRkhsc3Y4cWFfNVh5eFlkcjRqQWRLUmpiRTFCRVBnSk90a3BTQ0t2cTF3aHJfZ1ZUWlVB0gFzQVVfeXFMTUgyamdHbTlIVGtXTVMwVEM2RFZ3MFNFam5jMm1WcTRTUi1EZHkyZ2o3dUxnMWUtNnFhbWp5M3oxcnVPRE9USjluWmJZY203cEV2a3lXM2dKRzJqWDloSm1qQ21BU3NKb2c1bTIxX1c2LXRmcw?oc=5\" target=\"_blank\">10년물 미 국채 금리 5.3% 웃돌아도 버티는 증시… 기업 실적이 '금리 쇼크' 막을까</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">한국일보</font>"
-        },
-        {
-          "title": "\"10월 연준·한은 금리 동결할 것…달러-원 1,345~1,370원 전망\" - 연합인포맥스",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0ydUFjaTZEM1VzOXFVY2ZPSDUxdzVUbjJsaGJQRjlHSkFVSHFZTG85QzgtdExlX0tXY015R0xhSXl2Uk1MZTM3b09DUFFEUXgzdy0tOVlHNzFQQVkxNHZmV05Qclozd3JzZFMtbGh3dlI?oc=5",
-          "outlet": "국채금리 키워드 예시",
-          "category": "매크로·공시",
-          "published": "2026-10-02T22:40:02Z",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE0ydUFjaTZEM1VzOXFVY2ZPSDUxdzVUbjJsaGJQRjlHSkFVSHFZTG85QzgtdExlX0tXY015R0xhSXl2Uk1MZTM3b09DUFFEUXgzdy0tOVlHNzFQQVkxNHZmV05Qclozd3JzZFMtbGh3dlI?oc=5\" target=\"_blank\">\"10월 연준·한은 금리 동결할 것…달러-원 1,345~1,370원 전망\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">연합인포맥스</font>"
-        },
-        {
-          "title": "국채 금리 ‘5% 시대’에도 잘 나가는 주식 종목은? - 조선일보",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPR0pXdmRQS2o4U05VbVJrN3pQeVlIQ01HSzY2TkpERFgxOVo3c2hEclY3SHFPRVJJUmFneHJXc0hOQ2hmYmcyZTUtbkJ3cXZkeWdNNDVzbW1DSkFVVnZhZGF6dlpGZTJiVFhRUzhLYjRnMTd2dzBycUhCOEFRWC1uNQ?oc=5",
-          "outlet": "국채금리 키워드 예시",
-          "category": "매크로·공시",
-          "published": "2026-10-02T00:01:00Z",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxPR0pXdmRQS2o4U05VbVJrN3pQeVlIQ01HSzY2TkpERFgxOVo3c2hEclY3SHFPRVJJUmFneHJXc0hOQ2hmYmcyZTUtbkJ3cXZkeWdNNDVzbW1DSkFVVnZhZGF6dlpGZTJiVFhRUzhLYjRnMTd2dzBycUhCOEFRWC1uNQ?oc=5\" target=\"_blank\">국채 금리 ‘5% 시대’에도 잘 나가는 주식 종목은?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">조선일보</font>"
-        },
-        {
-          "title": "국채 금리 요동, 불안한 시장...닛케이 0.91%↓[Asia오전] - 머니투데이 - 머니투데이",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE12enpWRExZR19aV3VkT0tZeHFKSHY4R2pxRTJURkpLSGZOajBvd1loLXFTU0JhWXZwTWVMWi1HbFE1TmRNTlBjcWhwQTBaemZybjVDMWlsaFJneUVpQkZ1M3dSbXdDT3A30gFuQVVfeXFMT2ZNZFU3SWFMbHVLbU1fTDhiQmIxekp2TEVyNVhsVDNLeDRoNm9DR0pIejhfeF9TdzZ1bzV6S2ZqTWE3SzA3NFBwdTR0UWxybms5Ukx1V1NWWEhNamRVUURueHZ6UlRPWkdEU0FRT2c?oc=5",
-          "outlet": "국채금리 키워드 예시",
-          "category": "매크로·공시",
-          "published": "2026-10-02T02:48:05Z",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE12enpWRExZR19aV3VkT0tZeHFKSHY4R2pxRTJURkpLSGZOajBvd1loLXFTU0JhWXZwTWVMWi1HbFE1TmRNTlBjcWhwQTBaemZybjVDMWlsaFJneUVpQkZ1M3dSbXdDT3A30gFuQVVfeXFMT2ZNZFU3SWFMbHVLbU1fTDhiQmIxekp2TEVyNVhsVDNLeDRoNm9DR0pIejhfeF9TdzZ1bzV6S2ZqTWE3SzA3NFBwdTR0UWxybms5Ukx1V1NWWEhNamRVUURueHZ6UlRPWkdEU0FRT2c?oc=5\" target=\"_blank\">국채 금리 요동, 불안한 시장...닛케이 0.91%↓[Asia오전] - 머니투데이</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">머니투데이</font>"
-        },
-        {
-          "title": "美국채 금리 따라 등락 반복한 뉴욕증시…강보합 마감(종합) - 연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5pNEFldzlESHl2NnlYU2xQaG1OTFpmb1NZdl9kRmRTTVh4OFppUXpQbDA5cEVldU5HRmt2WVhqWDRMUlM2b0prQk5CbzVnbERvQkpnTkxtd2pObzTSAWBBVV95cUxNclljaVdsdmFUX2VEV19uVGd0LV9xMGNJb092ZzVEcV9Ya3dFSzlLbDRoY0ljSUtVRnpmTjBvcS1aeFFoTHNmeTZyRnZ3OU1YNE13c0JkNnVzQnV6akwyeUs?oc=5",
-          "outlet": "국채금리 키워드 예시",
-          "category": "매크로·공시",
-          "published": "2026-10-01T21:10:45Z",
-          "description": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE5pNEFldzlESHl2NnlYU2xQaG1OTFpmb1NZdl9kRmRTTVh4OFppUXpQbDA5cEVldU5HRmt2WVhqWDRMUlM2b0prQk5CbzVnbERvQkpnTkxtd2pObzTSAWBBVV95cUxNclljaVdsdmFUX2VEV19uVGd0LV9xMGNJb092ZzVEcV9Ya3dFSzlLbDRoY0ljSUtVRnpmTjBvcS1aeFFoTHNmeTZyRnZ3OU1YNE13c0JkNnVzQnV6akwyeUs?oc=5\" target=\"_blank\">美국채 금리 따라 등락 반복한 뉴욕증시…강보합 마감(종합)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">연합뉴스</font></li><li><a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZk5GQVVkdjQ3OEZHYlNPZGFERlRKQ08tOVB4TEhWdDNwTi1xUmVGcExCY1l1STN0SEVFOXFKZFBSVzhEalhLMTkxRk9TclZ3Q01GRUpSQTZ4QnNhSzlxZEt6NjdPRi0yMF9paUx6LTVhcGg4blhjY1U4cmpHeHhwQlNKTWhNeVBX?oc=5\" target=\"_blank\">뉴욕증시, 국채 금리 급등에 흔들리다 소폭 상승…10년물 금리 24년 만에 최고</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">조선일보</font></li><li><a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTE9jY3dzcTl3Wmp4V21BLWx4cDBZUjdubF8wRm1OT052Tmkyc0dfWXVPR0lTalVJR3dNWEZkOEx3MHlsM0JYcWFjOFpUQmdha1U?oc=5\" target=\"_blank\">[증시전략] 전 세계 덮친 '채권 쇼크'…美·英·佛 국채금리 급등</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">v.daum.net</font></li></ol>"
-        },
-        {
-          "title": "발행축소, 금리상승 막을 방패? 하락 동력?…국고채 수급 전망은 - v.daum.net",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1zY0JuSjUxSm13c3hMTG5LSk9nbEd0Z2l4UGxsX2NRcnZPcHNnTVBVYjdOUV9FcEdZM2t3S1U3VW9zMXlVbzdJbVZ2cEJnX28?oc=5",
-          "outlet": "국채금리 키워드 예시",
-          "category": "매크로·공시",
-          "published": "2026-10-02T01:21:52Z",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTE1zY0JuSjUxSm13c3hMTG5LSk9nbEd0Z2l4UGxsX2NRcnZPcHNnTVBVYjdOUV9FcEdZM2t3S1U3VW9zMXlVbzdJbVZ2cEJnX28?oc=5\" target=\"_blank\">발행축소, 금리상승 막을 방패? 하락 동력?…국고채 수급 전망은</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">v.daum.net</font>"
-        },
-        {
-          "title": "美국채 5.3%에도 반도체는 왜 오르나... “경이로운” 마이크론, 다음은 소부장? - YTN",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAteVNaLVg3LXFSM1RsbDdIdENDX3NFYTFibDdMR0tUNGJtSmZOVUQ0cXJKSWxmaS1ma1BFU1ViYWs2TFB3Mks3Q0ozZS10akF6RXBESzBIa1lDaDU0bnc?oc=5",
-          "outlet": "국채금리 키워드 예시",
-          "category": "매크로·공시",
-          "published": "2026-10-01T23:52:00Z",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTFAteVNaLVg3LXFSM1RsbDdIdENDX3NFYTFibDdMR0tUNGJtSmZOVUQ0cXJKSWxmaS1ma1BFU1ViYWs2TFB3Mks3Q0ozZS10akF6RXBESzBIa1lDaDU0bnc?oc=5\" target=\"_blank\">美국채 5.3%에도 반도체는 왜 오르나... “경이로운” 마이크론, 다음은 소부장?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">YTN</font>"
-        },
-        {
-          "title": "치솟는 美 국채금리에도 달러-원은 '무덤덤'…이유는 - 연합인포맥스",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5idnJsa0JTQU1oMk5TaHBwNnFBRG0xLWRpTEVMcS1DX1RTWlpxS25OeHp1bDNUQjdENUl3STJFSHFISDJ4NGpnNnlPbFl1UF83N2V0eHZKcEg0M2FYWTRrWV9FTlFHNk1MdUFmbjRSZTg?oc=5",
-          "outlet": "국채금리 키워드 예시",
-          "category": "매크로·공시",
-          "published": "2026-10-02T00:05:01Z",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE5idnJsa0JTQU1oMk5TaHBwNnFBRG0xLWRpTEVMcS1DX1RTWlpxS25OeHp1bDNUQjdENUl3STJFSHFISDJ4NGpnNnlPbFl1UF83N2V0eHZKcEg0M2FYWTRrWV9FTlFHNk1MdUFmbjRSZTg?oc=5\" target=\"_blank\">치솟는 美 국채금리에도 달러-원은 '무덤덤'…이유는</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">연합인포맥스</font>"
-        }
-      ],
-      "전쟁·지정학": [
-        {
-          "title": "\"브로드컴, 앤트로픽에 57조원 대출\"…'순환금융' 지적",
-          "link": "https://www.yna.co.kr/view/AKR20261002060000009",
-          "outlet": "연합뉴스 · 국제",
-          "category": "전쟁·지정학",
-          "published": "2026-10-02T01:45:40Z",
-          "description": "(서울=연합뉴스) 주종국 기자 = 미국 반도체업체 브로드컴이 인공지능(AI) 개발기업 앤트로픽에 420억달러(약 57조2천억원)를 대출해주기로 ..."
-        },
-        {
-          "title": "美 9월 고용 2만9천명 증가 그쳐…10월 금리인상 베팅 감소(종합)",
-          "link": "https://www.yna.co.kr/view/AKR20261002180652072",
-          "outlet": "연합뉴스 · 국제",
-          "category": "전쟁·지정학",
-          "published": "2026-10-02T13:35:47Z",
-          "description": "(뉴욕=연합뉴스) 김연숙 특파원 = 9월 미국 고용 증가 폭이 예상치를 크게 밑돌며 노동시장 둔화 조짐을 보였다."
-        },
-        {
-          "title": "美고용 부진에 금리인상 우려 완화…나스닥 1.2%↑",
-          "link": "https://www.yna.co.kr/view/AKR20261003005400072",
-          "outlet": "연합뉴스 · 국제",
-          "category": "전쟁·지정학",
-          "published": "2026-10-02T20:42:26Z",
-          "description": "(뉴욕=연합뉴스) 김연숙 특파원 = 2일(현지시간) 미국 뉴욕증시 3대 지수가 일제히 상승했다."
-        },
-        {
-          "title": "美고용 부진에 금리인상 우려 완화…나스닥 1.2%↑(종합)",
-          "link": "https://www.yna.co.kr/view/AKR20261003005451072",
-          "outlet": "연합뉴스 · 국제",
-          "category": "전쟁·지정학",
-          "published": "2026-10-02T21:49:40Z",
-          "description": "(뉴욕=연합뉴스) 김연숙 특파원 = 2일(현지시간) 미국 뉴욕증시 3대 지수가 일제히 상승했다."
-        },
-        {
-          "title": "US says Europe should ready fuel supplies as Trump threatens diesel ban",
-          "link": "https://www.bbc.co.uk/news/articles/c5zjzjgdeneeo?at_medium=RSS&at_campaign=rss",
-          "outlet": "BBC · World News",
-          "category": "전쟁·지정학",
-          "published": "2026-10-01T22:21:16Z",
-          "description": "President Donald Trump has threatened to ban diesel exports in a bid to ease prices in the US ahead of the November elections."
-        },
-        {
-          "title": "NY's governor appoints special prosecutor in Cornell frat rape investigation",
-          "link": "https://www.bbc.co.uk/news/articles/cr1585y0y90go?at_medium=RSS&at_campaign=rss",
-          "outlet": "BBC · World News",
-          "category": "전쟁·지정학",
-          "published": "2026-10-02T02:49:44Z",
-          "description": "The governor said she'd lost faith in prosecutors overseeing the case and handed it over to New York Attorney General Letitia James."
-        },
-        {
-          "title": "OpenAI fires workers for mishandling 'sensitive information'",
-          "link": "https://www.bbc.co.uk/news/articles/c6y9z9r4ejzwo?at_medium=RSS&at_campaign=rss",
-          "outlet": "BBC · World News",
-          "category": "전쟁·지정학",
-          "published": "2026-10-02T01:34:56Z",
-          "description": "The former employees were investigated for sharing data with an outside AI evaluation group."
-        },
-        {
-          "title": "Australia says platforms like Steam and Roblox have 'significant' child safety gaps",
-          "link": "https://www.bbc.co.uk/news/articles/cjvgygzzy6lro?at_medium=RSS&at_campaign=rss",
-          "outlet": "BBC · World News",
-          "category": "전쟁·지정학",
-          "published": "2026-10-02T02:29:41Z",
-          "description": "Fortnite, Roblox and Minecraft also told to 'lift their game' by online safety regulator."
-        },
-        {
-          "title": "\"日, 러 자금줄 '그림자 선단' 겨냥 추가 제재 검토\"",
-          "link": "https://www.yna.co.kr/view/AKR20261002088700073",
-          "outlet": "연합뉴스 · 국제",
-          "category": "전쟁·지정학",
-          "published": "2026-10-02T03:31:10Z",
-          "description": "(도쿄=연합뉴스) 이도연 특파원 = 일본과 러시아의 관계가 냉각된 가운데 일본 정부가 러시아에 대한 추가 제재를 조만간 단행하는 방안을 검토하고..."
-        },
-        {
-          "title": "美엔 2마리 더·韓은 협의·日은 제로…반세기 넘은 中판다외교",
-          "link": "https://www.yna.co.kr/view/AKR20261002088500009",
-          "outlet": "연합뉴스 · 국제",
-          "category": "전쟁·지정학",
-          "published": "2026-10-02T03:10:51Z",
-          "description": "(서울=연합뉴스) 권숙희 기자 = 미중 정상회담의 성과로 중국이 보낸 판다 2마리가 미국에 도착하면서 반세기 넘게 이어져 온 중국의 판다 외교가..."
-        },
-        {
-          "title": "[영상] 두차례 독극물 주사에도 코 골며 '쿨쿨'…초유의 사형 집행 중단",
-          "link": "https://www.yna.co.kr/view/AKR20261002088600704",
-          "outlet": "연합뉴스 · 국제",
-          "category": "전쟁·지정학",
-          "published": "2026-10-02T03:06:13Z",
-          "description": "(서울=연합뉴스) 31년 전 살인으로 사형을 선고받은 미국의 여성 사형수가 사형 집행 과정에서 독극물 주사를 두 차례 맞고도 살아남았습니다."
-        },
-        {
-          "title": "'김하성 벤치' 애틀랜타 NLDS 진출…다저스와 격돌",
-          "link": "https://www.yna.co.kr/view/AKR20261002070000007",
-          "outlet": "연합뉴스 · 국제",
-          "category": "전쟁·지정학",
-          "published": "2026-10-02T03:04:48Z",
-          "description": "(서울=연합뉴스) 천병혁 기자 = 김하성(30)의 소속팀 애틀랜타 브레이브스가 가을야구 첫 시리즈를 통과했다."
-        }
-      ],
-      "미국 증시": [
-        {
-          "title": "Markets slip on dollar pressure, but this IT stock is up 10% today",
-          "link": "https://www.investing.com/news/stock-market-news/markets-slip-on-dollar-pressure-but-this-it-stock-is-up-10-today-4928853",
-          "outlet": "Investing.com · US Stock Market",
-          "category": "미국 증시",
-          "published": "2026-10-02T02:50:33Z",
-          "description": ""
-        },
-        {
-          "title": "First new F-16V fighter jets to arrive in Taiwan to bolster defences against China",
-          "link": "https://www.investing.com/news/stock-market-news/first-new-f16v-fighter-jets-to-arrive-in-taiwan-to-bolster-defences-against-china-4928827",
-          "outlet": "Investing.com · US Stock Market",
-          "category": "미국 증시",
-          "published": "2026-10-02T02:42:44Z",
-          "description": ""
-        },
-        {
-          "title": "Why did Li Auto shares hit a record low today?",
-          "link": "https://www.investing.com/news/stock-market-news/why-did-li-auto-shares-hit-a-record-low-today-93CH-4928840",
-          "outlet": "Investing.com · US Stock Market",
-          "category": "미국 증시",
-          "published": "2026-10-02T02:36:34Z",
-          "description": ""
-        },
-        {
-          "title": "Toshiba to double hard disk output capacity amid AI data centre demand - Nikkei",
-          "link": "https://www.investing.com/news/stock-market-news/toshiba-to-double-hard-disk-output-capacity-amid-ai-data-centre-demand--nikkei-4928812",
-          "outlet": "Investing.com · US Stock Market",
-          "category": "미국 증시",
-          "published": "2026-10-02T02:03:35Z",
-          "description": ""
-        },
-        {
-          "title": "$8.2B acquisition validates AI-picked chip stock: +20% since June",
-          "link": "https://www.investing.com/news/stock-market-news/82b-acquisition-validates-aipicked-chip-stock-20-since-june-4928796",
-          "outlet": "Investing.com · US Stock Market",
-          "category": "미국 증시",
-          "published": "2026-10-02T01:47:32Z",
-          "description": ""
-        },
-        {
-          "title": "Australia’s Sunrise Energy Metals plans US redomicile, primary Nasdaq listing",
-          "link": "https://www.investing.com/news/stock-market-news/australias-sunrise-energy-metals-plans-us-redomicile-primary-nasdaq-listing-4928774",
-          "outlet": "Investing.com · US Stock Market",
-          "category": "미국 증시",
-          "published": "2026-10-02T01:30:34Z",
-          "description": ""
-        },
-        {
-          "title": "Nikkei 225 stalls below resistance after V-shaped recovery: Live",
-          "link": "https://www.investing.com/news/stock-market-news/nikkei-225-trapped-in-6520067100-range-live-levels-93CH-4919228",
-          "outlet": "Investing.com · US Stock Market",
-          "category": "미국 증시",
-          "published": "2026-10-02T01:05:48Z",
-          "description": ""
-        },
-        {
-          "title": "SK Hynix stuck in neutral zone at ₩1,836,000: Live levels",
-          "link": "https://www.investing.com/news/stock-market-news/sk-hynix-doji-at-fibonacci-inflection-1808000-live-levels-93CH-4919227",
-          "outlet": "Investing.com · US Stock Market",
-          "category": "미국 증시",
-          "published": "2026-10-02T01:05:46Z",
-          "description": ""
-        },
-        {
-          "title": "Moderna to replace Warner Bros Discovery  on Nasdaq 100",
-          "link": "https://www.investing.com/news/stock-market-news/moderna-to-join-nasdaq-100-replacing-warner-bros-discovery-4928725",
-          "outlet": "Investing.com · US Stock Market",
-          "category": "미국 증시",
-          "published": "2026-10-02T01:01:11Z",
-          "description": ""
-        },
-        {
-          "title": "How AI is redefining Wall Street jobs — and boosting demand for this new 'hottest skill' by 1,721%",
-          "link": "https://www.cnbc.com/2026/10/02/ai-redefining-wall-street-jobs.html",
-          "outlet": "CNBC · Finance",
-          "category": "미국 증시",
-          "published": "2026-10-02T10:00:01Z",
-          "description": "Banks are fueling a hiring surge for AI engineers who are good at \"agent orchestration\" — the ability to coordinate teams of specialized agents."
-        },
-        {
-          "title": "Bitget 'not expecting to recover a lot' from $388 million hack, CEO tells CNBC",
-          "link": "https://www.cnbc.com/2026/10/02/bitget-crypto-stolen-hack-recovery.html",
-          "outlet": "CNBC · Finance",
-          "category": "미국 증시",
-          "published": "2026-10-02T06:03:23Z",
-          "description": "Bitget has frozen a tiny fraction of the $387.5 million stolen in last week’s hack, and restored much of its protection fund."
-        },
-        {
-          "title": "Oil prices fall over 3% on report of potential diesel, crude stock release; Brent back below $100",
-          "link": "https://www.cnbc.com/2026/10/02/oil-wti-brent-diesel-stock-release-europe.html",
-          "outlet": "CNBC · Energy",
-          "category": "미국 증시",
-          "published": "2026-10-02T09:34:33Z",
-          "description": "It comes after Reuters reported that EU nations were discussing a proposal to release diesel reserves following pressure from the Trump administration."
-        }
-      ]
-    }
-  },
-  {
     "date": "2026-10-04",
     "sent_at": "2026-10-04T02:16:29.114122Z",
     "collected": 322,
@@ -29814,6 +29317,503 @@
           "outlet": "Investing.com · US Stock Market",
           "category": "미국 증시",
           "published": "2026-11-30T04:58:39Z",
+          "description": ""
+        }
+      ]
+    }
+  },
+  {
+    "date": "2026-12-02",
+    "sent_at": "2026-12-02T17:57:01.992333Z",
+    "collected": 899,
+    "groups": {
+      "국내 증시": [
+        {
+          "title": "초고수들, 삼전닉스 엇갈린 선택…삼성전자 '팔자', SK하이닉스 '사자'",
+          "link": "https://www.hankyung.com/article/202612024087i",
+          "outlet": "한국경제 · 증권",
+          "category": "국내 증시",
+          "published": "2026-12-02T01:55:44Z",
+          "description": ""
+        },
+        {
+          "title": "3분기 D램 시장 25% 성장…삼성전자 1위 수성, SK하이닉스 추격",
+          "link": "https://www.sedaily.com/article/20121521",
+          "outlet": "서울경제 · 기업",
+          "category": "국내 증시",
+          "published": "2026-12-01T21:01:05Z",
+          "description": ""
+        },
+        {
+          "title": "삼전닉스, 1~2% 상승…장중 한때 '20만전자·130만닉스'(종합2보)",
+          "link": "https://www.yna.co.kr/view/AKR20261202045152008",
+          "outlet": "연합뉴스 · 경제",
+          "category": "국내 증시",
+          "published": "2026-12-02T06:52:25Z",
+          "description": "(서울=연합뉴스) 황철환 기자 = 삼성전자[005930]와 SK하이닉스[000660]가 2일 장중 한때 &apos;20만 전자&apos;와 &apos;130만 닉스&apos;를 회..."
+        },
+        {
+          "title": "[특징주] 삼전닉스, 3%·4%대↑…장중 '20만전자·130만닉스' 회복(종합)",
+          "link": "https://www.yna.co.kr/view/AKR20261202045151008",
+          "outlet": "연합뉴스 · 경제",
+          "category": "국내 증시",
+          "published": "2026-12-02T01:43:56Z",
+          "description": "(서울=연합뉴스) 황철환 기자 = 삼성전자[005930]와 SK하이닉스[000660]가 2일 장 중 &apos;20만 전자&apos;와 &apos;130만 닉스&apos;를 회복했..."
+        },
+        {
+          "title": "삼성전자 '2만원'에 샀다가 판 버핏…얼마 벌었나 했더니 [분석+]",
+          "link": "https://www.hankyung.com/article/2026120246916",
+          "outlet": "한국경제 · 증권",
+          "category": "국내 증시",
+          "published": "2026-12-02T05:58:56Z",
+          "description": ""
+        },
+        {
+          "title": "서학 초고수, 美 반도체 랠리에 레버리지 매수·인버스 매도",
+          "link": "https://www.hankyung.com/article/202612024337i",
+          "outlet": "한국경제 · 증권",
+          "category": "국내 증시",
+          "published": "2026-12-02T03:12:41Z",
+          "description": ""
+        },
+        {
+          "title": "[개장시황] 코스피 장 초반 5400선 회복…반도체·전력주 강세",
+          "link": "https://www.hankyung.com/article/202612023511i",
+          "outlet": "한국경제 · 증권",
+          "category": "국내 증시",
+          "published": "2026-12-02T00:35:19Z",
+          "description": ""
+        },
+        {
+          "title": "미국 국채금리 일제히 상승…10년물 '5%' 다시 돌파",
+          "link": "https://www.hankyung.com/article/2026120235077",
+          "outlet": "한국경제 · 증권",
+          "category": "국내 증시",
+          "published": "2026-12-02T00:04:34Z",
+          "description": ""
+        },
+        {
+          "title": "초고수들, 반도체 팔고 인버스 사들여…로봇주 선별 매수",
+          "link": "https://www.hankyung.com/article/202612023445i",
+          "outlet": "한국경제 · 증권",
+          "category": "국내 증시",
+          "published": "2026-12-01T23:47:58Z",
+          "description": ""
+        },
+        {
+          "title": "삼전닉스 걱정은 하는 게 아니다…\"반도체 슈퍼사이클 압도적\"",
+          "link": "https://www.hankyung.com/article/2026120234626",
+          "outlet": "한국경제 · 증권",
+          "category": "국내 증시",
+          "published": "2026-12-01T23:40:45Z",
+          "description": ""
+        },
+        {
+          "title": "\"러트닉, 반도체 수출통제 증언 거부\" 美 상원 주장",
+          "link": "https://www.hankyung.com/article/202612023191i",
+          "outlet": "한국경제 · 국제",
+          "category": "국내 증시",
+          "published": "2026-12-01T21:59:29Z",
+          "description": ""
+        },
+        {
+          "title": "호주 고금리 타격…'공급 부족=집값 상승' 공식 깨졌다",
+          "link": "https://www.hankyung.com/article/2026120127071",
+          "outlet": "한국경제 · 국제",
+          "category": "국내 증시",
+          "published": "2026-12-01T08:57:22Z",
+          "description": ""
+        }
+      ],
+      "매크로·공시": [
+        {
+          "title": "미국 국채금리 일제히 상승‥10년물 5% 다시 돌파 - MBC 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9uSHl2dGhxSU9sZnlMX3l1RWhyV21hNGZsOVhSelM3RlV6QzlBSnItTDJmelkzS29yQnMxc3JBVHAxMWlWQTBabnJCczNvcDZkYWFZLVd6MzhUVnFmZUF0ZV9RVXZ2eVRJZWhLRFdLSUZ6SEFz0gF0QVVfeXFMUEJDUUhSdzE2MnFHdEZnWXpobU5DTjVna2VOTkVCSDRBVHNsMFdyUk9JRkxxNEhBMVByczBjWFFMcXRtRjdjSnZoWVZhY3lHWlI1WlE2S1Fib1h3UlpnekdpOUU0R2djSGQzQjlULS1WYzNJRXk?oc=5",
+          "outlet": "국채금리 키워드 예시",
+          "category": "매크로·공시",
+          "published": "2026-12-02T00:10:55Z",
+          "description": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE9uSHl2dGhxSU9sZnlMX3l1RWhyV21hNGZsOVhSelM3RlV6QzlBSnItTDJmelkzS29yQnMxc3JBVHAxMWlWQTBabnJCczNvcDZkYWFZLVd6MzhUVnFmZUF0ZV9RVXZ2eVRJZWhLRFdLSUZ6SEFz0gF0QVVfeXFMUEJDUUhSdzE2MnFHdEZnWXpobU5DTjVna2VOTkVCSDRBVHNsMFdyUk9JRkxxNEhBMVByczBjWFFMcXRtRjdjSnZoWVZhY3lHWlI1WlE2S1Fib1h3UlpnekdpOUU0R2djSGQzQjlULS1WYzNJRXk?oc=5\" target=\"_blank\">미국 국채금리 일제히 상승‥10년물 5% 다시 돌파</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MBC 뉴스</font></li><li><a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ReWsxd0xTb3BIWVhlRDFPVWc4OTBvUXROY21hZHhhM0VLeDRlQnRsQzZEdUQ5YnlvamFiZlNEcU5ERFNOUHphejJLNjktcGEyOG5HZG40bFBicFXSAWBBVV95cUxOTnhyclFwcll4SlUxQ1lhS1hUVXVwSHhOdVlrMzY0cGdQRWJRXzZ6ZFA3UWRZang2ZnpyUlZvZ2ZJcTRVaWQ4bzQxOGYyZjRYYzVkTmtMRDZMUDVfb0FuTWk?oc=5\" target=\"_blank\">美 국채금리 일제히 상승…10년물 5% 다시 돌파</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">연합뉴스</font></li><li><a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE05bXc4eW1YZ2cyVEFmejFnMm1sSHJuTmNySWwtb0t3VWJsNVYtQ1ktR1hmUkJLR2FzT0QwXzJjX2tFbm1WQmhjQVNITmFIV3hiZkZxUzh6WkowZnFtRnBsdXQ3cEJfQQ?oc=5\" target=\"_blank\">美 고용보고서 앞두고 국채금리 상승…연준 추가 긴축에 촉각</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">제민일보</font></li></ol>"
+        },
+        {
+          "title": "나스닥, 반도체주 강세에 1.3% 상승… 美 국채 금리 5% 돌파 - IT조선",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9RQ0lxSkJ6dFBmekxSclFoazBFNjBuQnhZZHkweUZxdjFPcDBZeGxjSEVwNjVsam0yUXBXU0FCYzlrekZ0eUxtNzJWWHRPT3ZJTUNUSVBKTkRGekRnckE1bWNRUnBhQ3RGWGRzQlVrc1DSAXRBVV95cUxNNktHdFJxZG5aNXY5VkhSeWJ5cmRKTG1HTEFpSFFvalg4Wlo0d0ttN1RwUGtwTUUzb3Rwc1V4MnNEd3JMTWlOOW1CRTE5cl9nV2pKeUQzZXN6aXNCa214TWpna1MxZUY0VVVuV3BIX1JBcnJHVg?oc=5",
+          "outlet": "국채금리 키워드 예시",
+          "category": "매크로·공시",
+          "published": "2026-12-01T21:42:24Z",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE9RQ0lxSkJ6dFBmekxSclFoazBFNjBuQnhZZHkweUZxdjFPcDBZeGxjSEVwNjVsam0yUXBXU0FCYzlrekZ0eUxtNzJWWHRPT3ZJTUNUSVBKTkRGekRnckE1bWNRUnBhQ3RGWGRzQlVrc1DSAXRBVV95cUxNNktHdFJxZG5aNXY5VkhSeWJ5cmRKTG1HTEFpSFFvalg4Wlo0d0ttN1RwUGtwTUUzb3Rwc1V4MnNEd3JMTWlOOW1CRTE5cl9nV2pKeUQzZXN6aXNCa214TWpna1MxZUY0VVVuV3BIX1JBcnJHVg?oc=5\" target=\"_blank\">나스닥, 반도체주 강세에 1.3% 상승… 美 국채 금리 5% 돌파</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">IT조선</font>"
+        },
+        {
+          "title": "국채금리 5% 돌파에도 반도체 급등, AI 주식은 바닥을 다지고 있을까? - 네이버 프리미엄콘텐츠",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObTdzcm53TU1uXzMyYlBONEdmMTlXUzd1S0I3SEk3MUthRVdjaHRVSk41ci1LWkc3OEVKeFU1RzdTYU5JNjhFLW5ZRF9ocS1JaEIyVXhTX3hYUzJGdWlXOXNBWmlXZzJ2bVpoNzFpbXRlWjc2U21fWXZWZUNTNVZISDNVSUdvTjhzS1F3?oc=5",
+          "outlet": "국채금리 키워드 예시",
+          "category": "매크로·공시",
+          "published": "2026-12-01T22:29:00Z",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxObTdzcm53TU1uXzMyYlBONEdmMTlXUzd1S0I3SEk3MUthRVdjaHRVSk41ci1LWkc3OEVKeFU1RzdTYU5JNjhFLW5ZRF9ocS1JaEIyVXhTX3hYUzJGdWlXOXNBWmlXZzJ2bVpoNzFpbXRlWjc2U21fWXZWZUNTNVZISDNVSUdvTjhzS1F3?oc=5\" target=\"_blank\">국채금리 5% 돌파에도 반도체 급등, AI 주식은 바닥을 다지고 있을까?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">네이버 프리미엄콘텐츠</font>"
+        },
+        {
+          "title": "[뉴욕증시] 국채금리 5% 돌파에도 반도체주 강세…나스닥 1.31%↑ - 신아일보",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1rTjFaWFR5YWw5M0hHcHpGN1FBX3cxRnByWnNjdUhHWjA1eDlWUTZvSU1seFV3WWVaRkx0U29oc1d4Z3UyenhiTzhmZEhSWjhEM28wcUMtSnBXejhNTDhOTnZVdkZtWEVkNUNIUmxlTTk?oc=5",
+          "outlet": "국채금리 키워드 예시",
+          "category": "매크로·공시",
+          "published": "2026-12-01T23:44:49Z",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE1rTjFaWFR5YWw5M0hHcHpGN1FBX3cxRnByWnNjdUhHWjA1eDlWUTZvSU1seFV3WWVaRkx0U29oc1d4Z3UyenhiTzhmZEhSWjhEM28wcUMtSnBXejhNTDhOTnZVdkZtWEVkNUNIUmxlTTk?oc=5\" target=\"_blank\">[뉴욕증시] 국채금리 5% 돌파에도 반도체주 강세…나스닥 1.31%↑</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">신아일보</font>"
+        },
+        {
+          "title": "美 10년물 국채금리 5% 재돌파…경기 호조에 연준 추가 금리 인상 전망 확산 - 더구루",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBPNVV1b1NMMnRrY2s1Tlc3U2RFMl92ZEpVT1R4WE5tN3Fnb3pHMW1yVkxSc1ZoZ1pBcEdxWVBQUHdZSVFnb0xJc0dUbDhzQzhmREQwdW1SUjE0Uy1uVTZ6eHZHdw?oc=5",
+          "outlet": "국채금리 키워드 예시",
+          "category": "매크로·공시",
+          "published": "2026-12-02T00:12:48Z",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTFBPNVV1b1NMMnRrY2s1Tlc3U2RFMl92ZEpVT1R4WE5tN3Fnb3pHMW1yVkxSc1ZoZ1pBcEdxWVBQUHdZSVFnb0xJc0dUbDhzQzhmREQwdW1SUjE0Uy1uVTZ6eHZHdw?oc=5\" target=\"_blank\">美 10년물 국채금리 5% 재돌파…경기 호조에 연준 추가 금리 인상 전망 확산</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">더구루</font>"
+        },
+        {
+          "title": "美 국채 10년물 금리, 5%선 재돌파…연준 추가 금리 인상 전망 확대 - 블루밍비트",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE40T18zR2pabXdUY195Z3ZZNUtXVHVXcEhOYjdCZXBrS0NTQk5Ga0RybTdWR1FYRzhSNUZtaXJXd2c5LWlUOVJ3c3lDWmZfTDND?oc=5",
+          "outlet": "국채금리 키워드 예시",
+          "category": "매크로·공시",
+          "published": "2026-12-02T01:03:43Z",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTE40T18zR2pabXdUY195Z3ZZNUtXVHVXcEhOYjdCZXBrS0NTQk5Ga0RybTdWR1FYRzhSNUZtaXJXd2c5LWlUOVJ3c3lDWmZfTDND?oc=5\" target=\"_blank\">美 국채 10년물 금리, 5%선 재돌파…연준 추가 금리 인상 전망 확대</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">블루밍비트</font>"
+        },
+        {
+          "title": "[시황발자국] 12월 2일(수) 장전 : 필라델피아 반도체 +4.71% 3거래일 연속 급등 vs 美 10년물 국채금리 5% 재돌파! 한국 11월 수출 사상 첫 연 1조 달러 돌파 - 네이버 프리미엄콘텐츠",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSWZLVkEtaUxBeWRrMFJtNTBMTDdMX0FSUnZoWGtmUmdtakZLQjZFb2ljSWljdkJud0lSNUpMbWtrclNCWWdYZnhISDNSZ25FMktGT3VqdmViWFFoRXN2UHBaeTdHamYyUl9sQTZZRWMyU0VDcEI0b2hudHZqV3ZXbHdIbUE2TWRX?oc=5",
+          "outlet": "국채금리 키워드 예시",
+          "category": "매크로·공시",
+          "published": "2026-12-01T22:41:00Z",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSWZLVkEtaUxBeWRrMFJtNTBMTDdMX0FSUnZoWGtmUmdtakZLQjZFb2ljSWljdkJud0lSNUpMbWtrclNCWWdYZnhISDNSZ25FMktGT3VqdmViWFFoRXN2UHBaeTdHamYyUl9sQTZZRWMyU0VDcEI0b2hudHZqV3ZXbHdIbUE2TWRX?oc=5\" target=\"_blank\">[시황발자국] 12월 2일(수) 장전 : 필라델피아 반도체 +4.71% 3거래일 연속 급등 vs 美 10년물 국채금리 5% 재돌파! 한국 11월 수출 사상 첫 연 1조 달러 돌파</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">네이버 프리미엄콘텐츠</font>"
+        },
+        {
+          "title": "매파적 연준·경제지표 발표 앞두고 미 10년물 국채금리 5% 근접 - Investing.com 한국어",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5tRXBNQWJOZXd0aVJoUng5QVA0ODh3WDJiNnlOX2V3c1J5ZkNlUDNvMFF2TE5ISUxmNkEzeFZGa3pLZ2c4MUMzM1AwVUZFeXdlZ3c0Q0hfMW1jQzY2ZkkxSEJaMzRFME0?oc=5",
+          "outlet": "국채금리 키워드 예시",
+          "category": "매크로·공시",
+          "published": "2026-12-01T09:07:00Z",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5tRXBNQWJOZXd0aVJoUng5QVA0ODh3WDJiNnlOX2V3c1J5ZkNlUDNvMFF2TE5ISUxmNkEzeFZGa3pLZ2c4MUMzM1AwVUZFeXdlZ3c0Q0hfMW1jQzY2ZkkxSEJaMzRFME0?oc=5\" target=\"_blank\">매파적 연준·경제지표 발표 앞두고 미 10년물 국채금리 5% 근접</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Investing.com 한국어</font>"
+        },
+        {
+          "title": "미 10년물 금리 5% 재돌파…견조한 경제에 연준 인상 베팅 확대 - 뉴스핌",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE12SnVXN3BYSDBod2tjQ2xEeFdUSUpYVUtPS1UxV0ZaVmhnMVVKMUpZTmlZTDBRb3FUY0NFbmF1blhhdUtacW5JZk1sUzZsaGl0eElXTEtmdEsxX3BS?oc=5",
+          "outlet": "국채금리 키워드 예시",
+          "category": "매크로·공시",
+          "published": "2026-12-01T17:36:00Z",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE12SnVXN3BYSDBod2tjQ2xEeFdUSUpYVUtPS1UxV0ZaVmhnMVVKMUpZTmlZTDBRb3FUY0NFbmF1blhhdUtacW5JZk1sUzZsaGl0eElXTEtmdEsxX3BS?oc=5\" target=\"_blank\">미 10년물 금리 5% 재돌파…견조한 경제에 연준 인상 베팅 확대</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴스핌</font>"
+        },
+        {
+          "title": "“연준 금리 0.5%p 인상? 과도한 걱정” KIC, 런던서 글로벌 채권시장 점검 - 마켓인",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9zXzlRT0dtZ3hXVHdXVHk0Yy1HR1dYUXdDUEFFc1JUSzZsOUFGSk9LZ2ZzRFB0allhNTlsMkZ6T1B1VXd0M0hqTk1PMEJuNDBTcGFWd0pNUmh4U0gySmtsdkhBQllsMHBlQlJ4ZmliT29uNzA?oc=5",
+          "outlet": "국채금리 키워드 예시",
+          "category": "매크로·공시",
+          "published": "2026-12-02T06:25:03Z",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE9zXzlRT0dtZ3hXVHdXVHk0Yy1HR1dYUXdDUEFFc1JUSzZsOUFGSk9LZ2ZzRFB0allhNTlsMkZ6T1B1VXd0M0hqTk1PMEJuNDBTcGFWd0pNUmh4U0gySmtsdkhBQllsMHBlQlJ4ZmliT29uNzA?oc=5\" target=\"_blank\">“연준 금리 0.5%p 인상? 과도한 걱정” KIC, 런던서 글로벌 채권시장 점검</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">마켓인</font>"
+        },
+        {
+          "title": "국채금리 5퍼센트에 유가 급등까지, 연준 다음 주 금리 인상 기정사실화 - 뉴스N연합",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE4wR3FXUjdMUm5WUTB6cW5IalNCb3pkME5RVVc2Zm01MS1lVWtIczFUZjQtYk5PQkI3a3VnSWFoMi1kajk3WjJ3OTBR?oc=5",
+          "outlet": "국채금리 키워드 예시",
+          "category": "매크로·공시",
+          "published": "2026-12-02T05:42:22Z",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMiSkFVX3lxTE4wR3FXUjdMUm5WUTB6cW5IalNCb3pkME5RVVc2Zm01MS1lVWtIczFUZjQtYk5PQkI3a3VnSWFoMi1kajk3WjJ3OTBR?oc=5\" target=\"_blank\">국채금리 5퍼센트에 유가 급등까지, 연준 다음 주 금리 인상 기정사실화</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴스N연합</font>"
+        },
+        {
+          "title": "AI 반도체주 폭발 반등 속 국채금리 5% 돌파 경계 - 머니터링",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPS0gtcUt3Z3ROVmo2ZDVhY3VuV0hMNmc0aHpwNElaXy1HNWVoeUtkRmxuNzl5Zm1MQW1Wd01HVk52TUY3XzNUTnQzQVB4MUQ3M0gwa2ZEZDhKNW5PdW1JTTRUbUxpVTNvblBvTXgtaVBkdjRSOTFPU1hLNmNEdXFqbnpCWlhsSkU2ckczUE1UenRDVWN4aDAycDd3?oc=5",
+          "outlet": "국채금리 키워드 예시",
+          "category": "매크로·공시",
+          "published": "2026-12-01T22:05:19Z",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxPS0gtcUt3Z3ROVmo2ZDVhY3VuV0hMNmc0aHpwNElaXy1HNWVoeUtkRmxuNzl5Zm1MQW1Wd01HVk52TUY3XzNUTnQzQVB4MUQ3M0gwa2ZEZDhKNW5PdW1JTTRUbUxpVTNvblBvTXgtaVBkdjRSOTFPU1hLNmNEdXFqbnpCWlhsSkU2ckczUE1UenRDVWN4aDAycDd3?oc=5\" target=\"_blank\">AI 반도체주 폭발 반등 속 국채금리 5% 돌파 경계</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">머니터링</font>"
+        }
+      ],
+      "반도체·기술": [
+        {
+          "title": "[단독] 삼성전자, 美 텍사스 테일러 반도체 프로젝트 '완전 공개' 예고…'끝장 소통' 초강수 - 더구루",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4wTlA4MjFNaDBNZUtuRjdva01CWkNneXQyRk9YS1l5emhzQ1RvYVljallDWnpRZlNueGhJOGpKc3ZIbzNCdFlNOEhwN211WTF5aDBBelBpN0dVOUdPMFE?oc=5",
+          "outlet": "반도체 키워드 예시",
+          "category": "반도체·기술",
+          "published": "2026-12-02T07:00:09Z",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE4wTlA4MjFNaDBNZUtuRjdva01CWkNneXQyRk9YS1l5emhzQ1RvYVljallDWnpRZlNueGhJOGpKc3ZIbzNCdFlNOEhwN211WTF5aDBBelBpN0dVOUdPMFE?oc=5\" target=\"_blank\">[단독] 삼성전자, 美 텍사스 테일러 반도체 프로젝트 '완전 공개' 예고…'끝장 소통' 초강수</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">더구루</font>"
+        },
+        {
+          "title": "[시황발자국] 12월 2일(수) 장전 : 필라델피아 반도체 +4.71% 3거래일 연속 급등 vs 美 10년물 국채금리 5% 재돌파! 한국 11월 수출 사상 첫 연 1조 달러 돌파 - 네이버 프리미엄콘텐츠",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSWZLVkEtaUxBeWRrMFJtNTBMTDdMX0FSUnZoWGtmUmdtakZLQjZFb2ljSWljdkJud0lSNUpMbWtrclNCWWdYZnhISDNSZ25FMktGT3VqdmViWFFoRXN2UHBaeTdHamYyUl9sQTZZRWMyU0VDcEI0b2hudHZqV3ZXbHdIbUE2TWRX?oc=5",
+          "outlet": "반도체 키워드 예시",
+          "category": "반도체·기술",
+          "published": "2026-12-01T22:41:00Z",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSWZLVkEtaUxBeWRrMFJtNTBMTDdMX0FSUnZoWGtmUmdtakZLQjZFb2ljSWljdkJud0lSNUpMbWtrclNCWWdYZnhISDNSZ25FMktGT3VqdmViWFFoRXN2UHBaeTdHamYyUl9sQTZZRWMyU0VDcEI0b2hudHZqV3ZXbHdIbUE2TWRX?oc=5\" target=\"_blank\">[시황발자국] 12월 2일(수) 장전 : 필라델피아 반도체 +4.71% 3거래일 연속 급등 vs 美 10년물 국채금리 5% 재돌파! 한국 11월 수출 사상 첫 연 1조 달러 돌파</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">네이버 프리미엄콘텐츠</font>"
+        },
+        {
+          "title": "SK하이닉스(SK hynix), 반도체 양산 인프라 개방…소부장 기술 경쟁력이 미래 성장동력으로 - Korea IT Times",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1NUktVUTdQRTZObzZkRTh0WnNEYl9JdXlIMEZic0ZzV2lXTmtDb25kWlR3ZVFWQkcxY0RCWUFqaW9Td1hrNElCZ1lwbmZWeENrX3Z2NWVicnllV1VnTTU4WHlZNi1SODJFbkt6bTBqVQ?oc=5",
+          "outlet": "반도체 키워드 예시",
+          "category": "반도체·기술",
+          "published": "2026-12-02T03:27:43Z",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE1NUktVUTdQRTZObzZkRTh0WnNEYl9JdXlIMEZic0ZzV2lXTmtDb25kWlR3ZVFWQkcxY0RCWUFqaW9Td1hrNElCZ1lwbmZWeENrX3Z2NWVicnllV1VnTTU4WHlZNi1SODJFbkt6bTBqVQ?oc=5\" target=\"_blank\">SK하이닉스(SK hynix), 반도체 양산 인프라 개방…소부장 기술 경쟁력이 미래 성장동력으로</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Korea IT Times</font>"
+        },
+        {
+          "title": "[ET단상] 수출 1조달러, 반도체와 소재·부품·장비가 함께 쓴 기록 - 전자신문",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9GZWxYN1RkM1J1MEhWX19TN0Nzc2k0SnB3alRtSkpWRzVJMGZZWmZwODJPVTdIVzZFVzljWlBQYjBPWUd2YTBhRFBLelZsZw?oc=5",
+          "outlet": "반도체 키워드 예시",
+          "category": "반도체·기술",
+          "published": "2026-12-02T07:00:00Z",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMiTkFVX3lxTE9GZWxYN1RkM1J1MEhWX19TN0Nzc2k0SnB3alRtSkpWRzVJMGZZWmZwODJPVTdIVzZFVzljWlBQYjBPWUd2YTBhRFBLelZsZw?oc=5\" target=\"_blank\">[ET단상] 수출 1조달러, 반도체와 소재·부품·장비가 함께 쓴 기록</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">전자신문</font>"
+        },
+        {
+          "title": "젠슨 황 \"中 반도체 우회 수출·기밀 유출 없었다\" - 디일렉",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE02ZkdpV080ZldReTRvamxNaGMyeURQTVVhWmhjSU5ldE0zbHNUQndnRU9vMmltVG1Hc1BMSDc1R0tYVHFhSnlWSkp6SUlrQTFOdjUxX2RjbDE5c1NqREJhS1ZVVnlrQQ?oc=5",
+          "outlet": "반도체 키워드 예시",
+          "category": "반도체·기술",
+          "published": "2026-12-02T06:12:13Z",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE02ZkdpV080ZldReTRvamxNaGMyeURQTVVhWmhjSU5ldE0zbHNUQndnRU9vMmltVG1Hc1BMSDc1R0tYVHFhSnlWSkp6SUlrQTFOdjUxX2RjbDE5c1NqREJhS1ZVVnlrQQ?oc=5\" target=\"_blank\">젠슨 황 \"中 반도체 우회 수출·기밀 유출 없었다\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">디일렉</font>"
+        },
+        {
+          "title": "OCI, SK실트론에 반도체용 폴리실리콘 8천억 규모 장기공급 - 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9VVjdMeWxhRzdNN0g3Q0NJSnJYRVQ1eHduV3d0bVgxczQ3U3d3S0xjc3MxVU5FV3JYaGRMTmxER2N0cnp6NHRGRVNLR0NRTVNjYWxKb1FWa3NUWVHSAWBBVV95cUxQSHZKUDc1c1pOUnVKZEwxeEQzbndJTDNneVhzMnhBWHVKeXNYWTRUazJjSmZNX3d4NU9GbzBib0FId01JWGZxdjBTaEJVcGpfcmVfQ3F0aFpDU2RXYTVpYjY?oc=5",
+          "outlet": "반도체 키워드 예시",
+          "category": "반도체·기술",
+          "published": "2026-12-02T05:26:54Z",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE9VVjdMeWxhRzdNN0g3Q0NJSnJYRVQ1eHduV3d0bVgxczQ3U3d3S0xjc3MxVU5FV3JYaGRMTmxER2N0cnp6NHRGRVNLR0NRTVNjYWxKb1FWa3NUWVHSAWBBVV95cUxQSHZKUDc1c1pOUnVKZEwxeEQzbndJTDNneVhzMnhBWHVKeXNYWTRUazJjSmZNX3d4NU9GbzBib0FId01JWGZxdjBTaEJVcGpfcmVfQ3F0aFpDU2RXYTVpYjY?oc=5\" target=\"_blank\">OCI, SK실트론에 반도체용 폴리실리콘 8천억 규모 장기공급</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">연합뉴스</font>"
+        },
+        {
+          "title": "OCI, SK실트론과 반도체용 폴리실리콘 공급 계약…8065억 규모 - 전자신문",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAwdDY0aFN3Sjg1VXRZRGF3VWMwSl9LbmlRVmNicl9qVFE0TTU5YWxEckhLaVZYUy1QLUpqRGtVQUpqQU9hN2dFQy1OWlh2dw?oc=5",
+          "outlet": "반도체 키워드 예시",
+          "category": "반도체·기술",
+          "published": "2026-12-02T05:13:14Z",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMiTkFVX3lxTFAwdDY0aFN3Sjg1VXRZRGF3VWMwSl9LbmlRVmNicl9qVFE0TTU5YWxEckhLaVZYUy1QLUpqRGtVQUpqQU9hN2dFQy1OWlh2dw?oc=5\" target=\"_blank\">OCI, SK실트론과 반도체용 폴리실리콘 공급 계약…8065억 규모</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">전자신문</font>"
+        },
+        {
+          "title": "OCI, SK실트론과 8000억원대 반도체용 폴리실리콘 계약 - 머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFByTUt1Y2I5UGxkVUJCNy1ubkYtbUttQmFiX1c2RVBRdU5EN19RUU5tUUlfOXNpalJoZFotaXMzT19HdkJMYXJoT0tULUpHdDNrcS1pMUFaNWplTG1FZndmeUh2b0RGZXNqRHJVeNIBckFVX3lxTE5NcGQyYWlTSnhPcWtmOU81cW91TWFfaEItWUVicmtZMTJiX2NMbGVVVG9Cb0tjVDRMNUlTeGZ6aWU3LUVteVNsX3lvZFJkQWc3amtZWXlCSTNFdlJLTkEzNHM0VGIxSFlZeVpnbEtvbHpTdw?oc=5",
+          "outlet": "반도체 키워드 예시",
+          "category": "반도체·기술",
+          "published": "2026-12-02T06:59:47Z",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTFByTUt1Y2I5UGxkVUJCNy1ubkYtbUttQmFiX1c2RVBRdU5EN19RUU5tUUlfOXNpalJoZFotaXMzT19HdkJMYXJoT0tULUpHdDNrcS1pMUFaNWplTG1FZndmeUh2b0RGZXNqRHJVeNIBckFVX3lxTE5NcGQyYWlTSnhPcWtmOU81cW91TWFfaEItWUVicmtZMTJiX2NMbGVVVG9Cb0tjVDRMNUlTeGZ6aWU3LUVteVNsX3lvZFJkQWc3amtZWXlCSTNFdlJLTkEzNHM0VGIxSFlZeVpnbEtvbHpTdw?oc=5\" target=\"_blank\">OCI, SK실트론과 8000억원대 반도체용 폴리실리콘 계약</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">머니투데이</font>"
+        },
+        {
+          "title": "[특징주] AI 투심 개선 조짐에 반도체 소부장주 강세 마감(종합) - 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBmYUFyZE5abnB4ODdZc1NwQllKZnVjdjBxYXRTQllfd19HSURXNTdROWt5SUMtbE5oRTJRTUk4N0pkSnpuZlVRTHF5T0QwUnFySGVXYS1rcXQ1UVXSAWBBVV95cUxOQ0J4NkNTNnRYNWNUNWgwRVN4aWZWN2FlX3h4Vm1zUGRiR0RlVVNoTHJLcDZTQmZfUkliaVJLMC1kRm5mV2JwejVrWVo3cjdXdnlWMlhDWWVRMkpWODBFYjU?oc=5",
+          "outlet": "반도체 키워드 예시",
+          "category": "반도체·기술",
+          "published": "2026-12-02T06:44:34Z",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFBmYUFyZE5abnB4ODdZc1NwQllKZnVjdjBxYXRTQllfd19HSURXNTdROWt5SUMtbE5oRTJRTUk4N0pkSnpuZlVRTHF5T0QwUnFySGVXYS1rcXQ1UVXSAWBBVV95cUxOQ0J4NkNTNnRYNWNUNWgwRVN4aWZWN2FlX3h4Vm1zUGRiR0RlVVNoTHJLcDZTQmZfUkliaVJLMC1kRm5mV2JwejVrWVo3cjdXdnlWMlhDWWVRMkpWODBFYjU?oc=5\" target=\"_blank\">[특징주] AI 투심 개선 조짐에 반도체 소부장주 강세 마감(종합)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">연합뉴스</font>"
+        },
+        {
+          "title": "반도체 협력업체 노동자들 “원청과 처우 격차⋯ 임금·수당체계 개선해야” - 브릿지경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9nRHlEdzBlOUlZOHBnSTFJbTAxM0I3aHl3Y2YxX3N5SjJhSUpNVHVwdlA5djhWVkp3S05NYVZIUHNEWlFwbG9UWUZocFhOMzVxSjBnYlZBblpfZw?oc=5",
+          "outlet": "반도체 키워드 예시",
+          "category": "반도체·기술",
+          "published": "2026-12-02T06:45:00Z",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE9nRHlEdzBlOUlZOHBnSTFJbTAxM0I3aHl3Y2YxX3N5SjJhSUpNVHVwdlA5djhWVkp3S05NYVZIUHNEWlFwbG9UWUZocFhOMzVxSjBnYlZBblpfZw?oc=5\" target=\"_blank\">반도체 협력업체 노동자들 “원청과 처우 격차⋯ 임금·수당체계 개선해야”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">브릿지경제</font>"
+        },
+        {
+          "title": "中 반도체 장비, 수리까지 막는다… 美 ‘매치법’ 초강수 - 조선일보",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORzZtbHdnaElLUU81ZjJlamhSdnp3NXNWcVE1QkhsdTRSWWU2RmlpQlZ5NzZsbW02TU9XN2lFcEJmVVQyWFFPUndrbkQ3SHJRbW03elhjYWw2YzBJeGkyVExCX3NtTGFfeDh1M2MxbENyQXVheDJBYlJKVUdEUWJhT1dPaw?oc=5",
+          "outlet": "반도체 키워드 예시",
+          "category": "반도체·기술",
+          "published": "2026-12-02T04:56:00Z",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxORzZtbHdnaElLUU81ZjJlamhSdnp3NXNWcVE1QkhsdTRSWWU2RmlpQlZ5NzZsbW02TU9XN2lFcEJmVVQyWFFPUndrbkQ3SHJRbW03elhjYWw2YzBJeGkyVExCX3NtTGFfeDh1M2MxbENyQXVheDJBYlJKVUdEUWJhT1dPaw?oc=5\" target=\"_blank\">中 반도체 장비, 수리까지 막는다… 美 ‘매치법’ 초강수</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">조선일보</font>"
+        },
+        {
+          "title": "[단독] 이상락 SK하이닉스 부사장, SK 계열사 'ISC' 대표 맡는다 - 지디넷코리아",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1obk40Q3VEcDlRQ2c5elNJbjRuZlFXVUZZdFFLVDlGT0FnZ0dsYTNNREo1WGxUdEE3UTIydXdvX0I5RmQ2bVZnTjJ3SmV3ckh3VWxnQ3pn?oc=5",
+          "outlet": "반도체 키워드 예시",
+          "category": "반도체·기술",
+          "published": "2026-12-02T06:24:09Z",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE1obk40Q3VEcDlRQ2c5elNJbjRuZlFXVUZZdFFLVDlGT0FnZ0dsYTNNREo1WGxUdEE3UTIydXdvX0I5RmQ2bVZnTjJ3SmV3ckh3VWxnQ3pn?oc=5\" target=\"_blank\">[단독] 이상락 SK하이닉스 부사장, SK 계열사 'ISC' 대표 맡는다</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">지디넷코리아</font>"
+        }
+      ],
+      "전쟁·지정학": [
+        {
+          "title": "美 국채금리 일제히 상승…10년물 5% 다시 돌파",
+          "link": "https://www.yna.co.kr/view/AKR20261202031800009",
+          "outlet": "연합뉴스 · 국제",
+          "category": "전쟁·지정학",
+          "published": "2026-12-01T23:39:12Z",
+          "description": "(서울=연합뉴스) 주종국 기자 = 미국 주식시장이 강세를 보이고 연방준비제도(Fed·연준)가 이달 기준금리를 올릴 가능성도 커지면서 1일(현지시..."
+        },
+        {
+          "title": "백악관 \"러트닉 상무, 의회 청문회 출석할 것…일정 재조정\"",
+          "link": "https://www.yna.co.kr/view/AKR20261202132400009",
+          "outlet": "연합뉴스 · 국제",
+          "category": "전쟁·지정학",
+          "published": "2026-12-02T06:18:05Z",
+          "description": "(서울=연합뉴스) 고일환 기자 = 하워드 러트닉 미국 상무부 장관이 엔비디아 인공지능(AI) 반도체 수출 통제 문제를 다룰 미국 연방의회 청문회..."
+        },
+        {
+          "title": "갤럭시 Z폴드8 시리즈, 출시 3주 판매량 아이폰 듀오 앞서",
+          "link": "https://www.yna.co.kr/view/AKR20261202119400009",
+          "outlet": "연합뉴스 · 국제",
+          "category": "전쟁·지정학",
+          "published": "2026-12-02T05:23:55Z",
+          "description": "(서울=연합뉴스) 이성한 기자 = 삼성전자의 갤럭시 Z폴드8 시리즈가 출시 첫 3주 누적 판매량 비교에서 애플의 아이폰 듀오에 2% 앞선 것으로..."
+        },
+        {
+          "title": "Republicans say Jensen Huang was evasive in hearing and had 'wilful blindness' in Chinese spy scandal",
+          "link": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC · World News",
+          "category": "전쟁·지정학",
+          "published": "2026-12-02T04:45:43Z",
+          "description": "The Nvidia CEO was questioned by lawmakers for about 12 hours over the events that caused his short-lived departure from the company."
+        },
+        {
+          "title": "Asbestos in the air: Russian strikes spark fears of hidden health crisis in Ukraine",
+          "link": "https://www.bbc.co.uk/news/articles/cmedqgwegjzqo?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC · World News",
+          "category": "전쟁·지정학",
+          "published": "2026-12-02T00:23:36Z",
+          "description": "The UN estimates that some 70% of Ukraine's roofs contain asbestos, a deadly carcinogenic material."
+        },
+        {
+          "title": "China tested a new space-based weapon, Pentagon says",
+          "link": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC · World News",
+          "category": "전쟁·지정학",
+          "published": "2026-12-02T04:17:13Z",
+          "description": "The US, which has also tested weapons in space, said China is developing weapons that threaten national security interests."
+        },
+        {
+          "title": "North Korea and China pledged closer ties in Kim's first state visit",
+          "link": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC · World News",
+          "category": "전쟁·지정학",
+          "published": "2026-12-02T05:04:02Z",
+          "description": "Trump is known to covet a meeting with Kim Jong Un, who has so far rebuffed the US president's overtures."
+        },
+        {
+          "title": "India wants a bigger parliament – but who wins, who loses?",
+          "link": "https://www.bbc.co.uk/news/articles/c60qjpp72l3go?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC · World News",
+          "category": "전쟁·지정학",
+          "published": "2026-12-02T01:15:13Z",
+          "description": "India's delimitation will redraw electoral boundaries and test the balance between population and federal fairness."
+        },
+        {
+          "title": "More than 220 migrants die after boat capsizes off Mauritania, official says",
+          "link": "https://www.bbc.co.uk/news/articles/cqkg7d1z4yv1o?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC · World News",
+          "category": "전쟁·지정학",
+          "published": "2026-12-01T17:24:49Z",
+          "description": "It is the latest in a series of tragedies along the dangerous migration route to Spain's Canary Islands."
+        },
+        {
+          "title": "Mass trial of more than 560 alleged gang members begins in El Salvador",
+          "link": "https://www.bbc.co.uk/news/articles/cmn50lx161g2o?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC · World News",
+          "category": "전쟁·지정학",
+          "published": "2026-12-01T22:32:29Z",
+          "description": "Many of the defendants have been held for years in prison without charge and without evidence being presented against them."
+        },
+        {
+          "title": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
+          "link": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC · World News",
+          "category": "전쟁·지정학",
+          "published": "2026-12-01T17:47:29Z",
+          "description": "Israel rejects the report as biased, saying the message from the UN human rights office is that “terrorism pays”."
+        },
+        {
+          "title": "California officials vote to strip John Wayne's name from airport",
+          "link": "https://www.bbc.co.uk/news/articles/cqe85ngn8g7mo?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC · World News",
+          "category": "전쟁·지정학",
+          "published": "2026-12-02T02:40:16Z",
+          "description": "California officials voted to strip the late star's name from an Orange County airport over past racist remarks he'd made."
+        }
+      ],
+      "미국 증시": [
+        {
+          "title": "Okta sinks 8% as Q3 earnings beat but guidance comes in light",
+          "link": "https://www.cnbc.com/2026/12/01/okta-okta-earnings-q3-2027-.html",
+          "outlet": "CNBC · Earnings",
+          "category": "미국 증시",
+          "published": "2026-12-01T21:33:05Z",
+          "description": "Okta and cybersecurity shares have surged this year as businesses rush to secure AI agents"
+        },
+        {
+          "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
+          "link": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+          "outlet": "CNBC · Finance",
+          "category": "미국 증시",
+          "published": "2026-12-02T01:10:27Z",
+          "description": "An affable tycoon and philanthropist, Warren Buffett became one of the world's richest and most respected investors."
+        },
+        {
+          "title": "Gen Z is more likely to bet on sports than invest, poll finds",
+          "link": "https://www.cnbc.com/2026/12/01/gen-z-sports-betting-investing.html",
+          "outlet": "CNBC · Finance",
+          "category": "미국 증시",
+          "published": "2026-12-01T17:09:44Z",
+          "description": "A Harris Poll commissioned by Dub found that 44% of Gen Z respondents had placed a sports bet in the past year, while just 29% invested."
+        },
+        {
+          "title": "Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
+          "link": "https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html",
+          "outlet": "CNBC · Economy",
+          "category": "미국 증시",
+          "published": "2026-12-02T01:15:17Z",
+          "description": "The weaker-than-expected growth complicates the case for the central bank to press ahead with its policy tightening in the bid to curb inflation."
+        },
+        {
+          "title": "Trump’s immigration crackdown is slowing the economy and shrinking the population, report says",
+          "link": "https://www.cnbc.com/2026/12/01/trump-immigration-gdp-population-growth.html",
+          "outlet": "CNBC · Economy",
+          "category": "미국 증시",
+          "published": "2026-12-01T19:57:38Z",
+          "description": "U.S. GDP growth will be reduced by about 0.2 percentage points this year as fewer immigrants come to the country and more people leave, according to the team."
+        },
+        {
+          "title": "Job openings rose in October to highest level in more than two years",
+          "link": "https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html",
+          "outlet": "CNBC · Economy",
+          "category": "미국 증시",
+          "published": "2026-12-01T17:01:17Z",
+          "description": "Available positions rose to 7.74 million, up by 214,000 from September to reach their highest since May 2024."
+        },
+        {
+          "title": "Euro zone inflation eases from three-year high — but rate hike still looms",
+          "link": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html",
+          "outlet": "CNBC · Economy",
+          "category": "미국 증시",
+          "published": "2026-12-01T11:23:18Z",
+          "description": "Europe has been hit hard by an energy price shock tied to the Iran war and the ongoing Russia-Ukraine war."
+        },
+        {
+          "title": "Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade",
+          "link": "https://www.cnbc.com/2026/12/02/iran-trump-hormuz-oil-.html",
+          "outlet": "CNBC · Energy",
+          "category": "미국 증시",
+          "published": "2026-12-02T06:43:32Z",
+          "description": "Senate Democrats moved to restrict funding for U.S. military operations against Iran as cargoes continued to slip through the naval blockade."
+        },
+        {
+          "title": "House passes BAAJA permitting bill sought by energy, tech sectors",
+          "link": "https://www.cnbc.com/2026/12/01/baaja-permitting-bill-house-vote-trump.html",
+          "outlet": "CNBC · Energy",
+          "category": "미국 증시",
+          "published": "2026-12-01T23:04:20Z",
+          "description": "The bill is highly sought by the energy and technology industries, whose fortunes are linked by the emergence of artificial intelligence."
+        },
+        {
+          "title": "Former RFK Jr. advisor Sara Brenner tapped as acting FDA commissioner",
+          "link": "https://www.cnbc.com/2026/12/01/sara-brenner-acting-fda-commissioner-rkf-jr.html",
+          "outlet": "CNBC · Health Care",
+          "category": "미국 증시",
+          "published": "2026-12-01T16:30:18Z",
+          "description": "It comes two weeks after Trump withdrew the nomination of Heidi Overton for FDA commissioner due to insufficient support among Senate Republicans."
+        },
+        {
+          "title": "Kering aims to double jewellery business by 2030",
+          "link": "https://www.investing.com/news/stock-market-news/kering-aims-to-double-jewellery-business-by-2030-5060493",
+          "outlet": "Investing.com · US Stock Market",
+          "category": "미국 증시",
+          "published": "2026-12-02T07:18:24Z",
+          "description": ""
+        },
+        {
+          "title": "Gold Fields raises cash component in sweetened Northern Star takeover proposal",
+          "link": "https://www.investing.com/news/stock-market-news/gold-fields-raises-cash-component-in-sweetened-northern-star-takeover-proposal-5060480",
+          "outlet": "Investing.com · US Stock Market",
+          "category": "미국 증시",
+          "published": "2026-12-02T07:14:40Z",
           "description": ""
         }
       ]
