@@ -1,502 +1,5 @@
 [
   {
-    "date": "2026-10-19",
-    "sent_at": "2026-10-19T00:38:21.354958Z",
-    "collected": 597,
-    "groups": {
-      "반도체·기술": [
-        {
-          "title": "[반도체포커스] 삼성전자도 TSMC 3나노 수용…엔비디아, NVHBM 앞세워 차세대 메모리 규격 주도 - 이코노미트리뷴",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB1TXYtby1Gcmo4TmY1WDZET0RjOXB6LTJQTXNLOG5FdENqWGtWMlAzSExFeGdmcEc1Q3VxUWxqY3JXRk1fNnhzY1pQVVZ4SVg2T0t4ZGE4djctQ0c5d1p0MU90bC1WOTRKZEMteEs2clVpYlhSUjJF?oc=5",
-          "outlet": "반도체 키워드 예시",
-          "category": "반도체·기술",
-          "published": "2026-10-18T10:06:26Z",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTFB1TXYtby1Gcmo4TmY1WDZET0RjOXB6LTJQTXNLOG5FdENqWGtWMlAzSExFeGdmcEc1Q3VxUWxqY3JXRk1fNnhzY1pQVVZ4SVg2T0t4ZGE4djctQ0c5d1p0MU90bC1WOTRKZEMteEs2clVpYlhSUjJF?oc=5\" target=\"_blank\">[반도체포커스] 삼성전자도 TSMC 3나노 수용…엔비디아, NVHBM 앞세워 차세대 메모리 규격 주도</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">이코노미트리뷴</font>"
-        },
-        {
-          "title": "HBM 쏠림에 구형 DDR4 마저 폭등… SEDEX서 격돌한 삼성·SK 차세대 3D 메모리 [위클리반도체] - 디지털데일리",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1QRkZTWjVlWE1CMkphOXZTbFkwQ1pla3h1dWgzRk11aWpXVGE2bnB5cnNEc2dQSDk0UG9BZXllV2lqTEhMaEYyY01qSXJsOHRrbUJQT2VnZW00dFVXQmVzWFJ3?oc=5",
-          "outlet": "반도체 키워드 예시",
-          "category": "반도체·기술",
-          "published": "2026-10-17T23:47:02Z",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE1QRkZTWjVlWE1CMkphOXZTbFkwQ1pla3h1dWgzRk11aWpXVGE2bnB5cnNEc2dQSDk0UG9BZXllV2lqTEhMaEYyY01qSXJsOHRrbUJQT2VnZW00dFVXQmVzWFJ3?oc=5\" target=\"_blank\">HBM 쏠림에 구형 DDR4 마저 폭등… SEDEX서 격돌한 삼성·SK 차세대 3D 메모리 [위클리반도체]</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">디지털데일리</font>"
-        },
-        {
-          "title": "\"반도체 이대로 괜찮나\"...급락한 코스피, 빅테크 실적에 쏠린 눈 [주간 증시 전망] - 파이낸셜뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA1bWxmQmNGcTJ5OVYzc0MtVmRCLVAyc3RKVEJ6SXJieEh2NlhPS3psdjNUTjRJQlF3dHl0NmI2SzRLMGtRbkd2ODhkd1ZzSF8xSjFBSE0tQWZvZw?oc=5",
-          "outlet": "반도체 키워드 예시",
-          "category": "반도체·기술",
-          "published": "2026-10-18T03:22:34Z",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTFA1bWxmQmNGcTJ5OVYzc0MtVmRCLVAyc3RKVEJ6SXJieEh2NlhPS3psdjNUTjRJQlF3dHl0NmI2SzRLMGtRbkd2ODhkd1ZzSF8xSjFBSE0tQWZvZw?oc=5\" target=\"_blank\">\"반도체 이대로 괜찮나\"...급락한 코스피, 빅테크 실적에 쏠린 눈 [주간 증시 전망]</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">파이낸셜뉴스</font>"
-        },
-        {
-          "title": "피지컬AI·반도체부터 교통·문화까지 ‘익산 대전환 본격’ - 전라매일",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1uNmRzZVNnTHBMTGQ5eFFYVmdjbjVPek5BWmNSU0ZqTEpnZTdNOXhjNmM4WGwtV05ldzY5ZDY5X09zS2lOMHRCYWJCWktkeFlSZmc?oc=5",
-          "outlet": "반도체 키워드 예시",
-          "category": "반도체·기술",
-          "published": "2026-10-18T05:12:00Z",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE1uNmRzZVNnTHBMTGQ5eFFYVmdjbjVPek5BWmNSU0ZqTEpnZTdNOXhjNmM4WGwtV05ldzY5ZDY5X09zS2lOMHRCYWJCWktkeFlSZmc?oc=5\" target=\"_blank\">피지컬AI·반도체부터 교통·문화까지 ‘익산 대전환 본격’</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">전라매일</font>"
-        },
-        {
-          "title": "한국반도체마이스터고, SK하이닉스와 실무형 인재 양성 본격화 - 경상투데이",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBSNE83VkZuaG1ZMVgzNDJKVnM5QS05SEk0SC1Tb2QxdUdUSV9QSjVHM1BjMk1lWFM0TU9LTDJMVHVsdVRKMjkybExJT2ExZ0U5b3FNSDE4UzE5MVBlcUMwa0h2a25LSVk?oc=5",
-          "outlet": "반도체 키워드 예시",
-          "category": "반도체·기술",
-          "published": "2026-10-18T06:38:41Z",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBSNE83VkZuaG1ZMVgzNDJKVnM5QS05SEk0SC1Tb2QxdUdUSV9QSjVHM1BjMk1lWFM0TU9LTDJMVHVsdVRKMjkybExJT2ExZ0U5b3FNSDE4UzE5MVBlcUMwa0h2a25LSVk?oc=5\" target=\"_blank\">한국반도체마이스터고, SK하이닉스와 실무형 인재 양성 본격화</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">경상투데이</font>"
-        },
-        {
-          "title": "AI 반도체 흔들리자 '최대실적' 뷰티株 부상…하이드로겔 마스크 공급 부족 - 파이낸셜뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBrMkVNel84VzdzYzQxbUJZTFAxT2lITUlySW1VZWQydmFHV2g3WGRJOXRqZV9idXRFV1JVWFZnRVpmUllLaXdUc1V1OHlUNzJoVWlwNWJxU05xZw?oc=5",
-          "outlet": "반도체 키워드 예시",
-          "category": "반도체·기술",
-          "published": "2026-10-18T09:49:45Z",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTFBrMkVNel84VzdzYzQxbUJZTFAxT2lITUlySW1VZWQydmFHV2g3WGRJOXRqZV9idXRFV1JVWFZnRVpmUllLaXdUc1V1OHlUNzJoVWlwNWJxU05xZw?oc=5\" target=\"_blank\">AI 반도체 흔들리자 '최대실적' 뷰티株 부상…하이드로겔 마스크 공급 부족</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">파이낸셜뉴스</font>"
-        },
-        {
-          "title": "경남대 반도체부트캠프사업단 SK하이닉스 전문가 초청 세미나 개최 - 경남도민신문",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Mb2RsUk1XMnNucGFMbEN1U0NMMFNOaFdJdUlGWC1NVUkwR1BsZTVSRVBvWXZPZG9ScGoyeTR4Y0hpWlBDS1A1QjRtbjN0TjA3Mmo4OUhHeWtTa0JZeEttR1U1NWNnS3B6?oc=5",
-          "outlet": "반도체 키워드 예시",
-          "category": "반도체·기술",
-          "published": "2026-10-18T06:32:24Z",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Mb2RsUk1XMnNucGFMbEN1U0NMMFNOaFdJdUlGWC1NVUkwR1BsZTVSRVBvWXZPZG9ScGoyeTR4Y0hpWlBDS1A1QjRtbjN0TjA3Mmo4OUhHeWtTa0JZeEttR1U1NWNnS3B6?oc=5\" target=\"_blank\">경남대 반도체부트캠프사업단 SK하이닉스 전문가 초청 세미나 개최</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">경남도민신문</font>"
-        },
-        {
-          "title": "호남반도체 '민·관·정' 속도전…야권 견제·지역 난제 변수 - 매일경제 마켓",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBjMVhWeDYtMUd6aVM2cXNId1VtRjhQOHFBUTJjOTZZRG90ekloZTU2S2FCYmhraVg2T1N1dE83RjNJZUZRNTZMUUVJcHU3MDc1bGc?oc=5",
-          "outlet": "반도체 키워드 예시",
-          "category": "반도체·기술",
-          "published": "2026-10-17T23:40:00Z",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTFBjMVhWeDYtMUd6aVM2cXNId1VtRjhQOHFBUTJjOTZZRG90ekloZTU2S2FCYmhraVg2T1N1dE83RjNJZUZRNTZMUUVJcHU3MDc1bGc?oc=5\" target=\"_blank\">호남반도체 '민·관·정' 속도전…야권 견제·지역 난제 변수</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">매일경제 마켓</font>"
-        },
-        {
-          "title": "화성시, 반도체대전서 기업 판로 개척·투자유치 나서 - 아시아경제",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE13SEhxX0lxcDBkZUFUczdlMXptUzc3anQ5YU45VTVMdkp3R3Yyamwyd1M4N2xlZGRPU2xtVktXNDVtNFBhOUlNVnhieGVieC1Xblh5MzVCNjQ0NHlqLVVxcg?oc=5",
-          "outlet": "반도체 키워드 예시",
-          "category": "반도체·기술",
-          "published": "2026-10-18T01:38:11Z",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE13SEhxX0lxcDBkZUFUczdlMXptUzc3anQ5YU45VTVMdkp3R3Yyamwyd1M4N2xlZGRPU2xtVktXNDVtNFBhOUlNVnhieGVieC1Xblh5MzVCNjQ0NHlqLVVxcg?oc=5\" target=\"_blank\">화성시, 반도체대전서 기업 판로 개척·투자유치 나서</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">아시아경제</font>"
-        },
-        {
-          "title": "반도체로 불어난 국민소득…올해 상반기 증가분 80% 기업·자영업자에 쏠려 - 조선비즈 - Chosunbiz",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVTZ0LUZtUDR6WFNWTEZYa2k2azk1eHpSeE8taThnU25sTEJMRjFsVTFFME9RZ2RsWXBrMzQ3NUFfSFlQOEh3NEt0ODhPMEhPRDN3LVNMWDJ3Mm9ZclFlWUhSVXZ0bjlSZ3Y2WmQ5S1BoT1hYTnlWNW14cTd2V2JETTJpaExnZ9IBmgFBVV95cUxNaFAxR3ZMX0M4SGttQkprTzk5R2VxYUdnOGRod0VMZU5XZVY4YXM5XzVzS05YSkNnaHBCWGtYaDh2eS1EM2FWNk93Q0hsNXJtMWNKdDV6WWkyVGpadV9jVUhyWGdIa1dPekpESDh3UjlVN2VYTFM1XzNEYjN5eDc3azFYMnVKVTRWMVF2VGhBNWJ4eFcyZThKeXl3?oc=5",
-          "outlet": "반도체 키워드 예시",
-          "category": "반도체·기술",
-          "published": "2026-10-18T00:47:00Z",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxNVTZ0LUZtUDR6WFNWTEZYa2k2azk1eHpSeE8taThnU25sTEJMRjFsVTFFME9RZ2RsWXBrMzQ3NUFfSFlQOEh3NEt0ODhPMEhPRDN3LVNMWDJ3Mm9ZclFlWUhSVXZ0bjlSZ3Y2WmQ5S1BoT1hYTnlWNW14cTd2V2JETTJpaExnZ9IBmgFBVV95cUxNaFAxR3ZMX0M4SGttQkprTzk5R2VxYUdnOGRod0VMZU5XZVY4YXM5XzVzS05YSkNnaHBCWGtYaDh2eS1EM2FWNk93Q0hsNXJtMWNKdDV6WWkyVGpadV9jVUhyWGdIa1dPekpESDh3UjlVN2VYTFM1XzNEYjN5eDc3azFYMnVKVTRWMVF2VGhBNWJ4eFcyZThKeXl3?oc=5\" target=\"_blank\">반도체로 불어난 국민소득…올해 상반기 증가분 80% 기업·자영업자에 쏠려 - 조선비즈</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Chosunbiz</font>"
-        },
-        {
-          "title": "이형일 \"반도체 호황 적어도 내년까지…증시 변동성에도 견조\" - 뉴시스",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1vMVphcW1pRzNWdTlGWVNSTndDS05LY19teGRmdVpIMlhnZ20xSWVyRzRuYmpEeXVKallkSnd6cDI1YWhkOUgwUFJGbW9Ubkh6QnJpN2o0dVRjczNpa0NlY9IBeEFVX3lxTE9JSDl4NUhSQ0ptVWJoemlJVXhfR0t1N0djTER6R2ROekhnR2FvNzNBZGhxMjcweFYyZnhiVlU2ZkE2NzdYMG93dDcxX1RvMUdITXFoTGpoSE1PdWZ6NkhCaGJ3R01MX3NleEJKdWtkelQyN0lzSlVKXw?oc=5",
-          "outlet": "반도체 키워드 예시",
-          "category": "반도체·기술",
-          "published": "2026-10-18T00:17:31Z",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE1vMVphcW1pRzNWdTlGWVNSTndDS05LY19teGRmdVpIMlhnZ20xSWVyRzRuYmpEeXVKallkSnd6cDI1YWhkOUgwUFJGbW9Ubkh6QnJpN2o0dVRjczNpa0NlY9IBeEFVX3lxTE9JSDl4NUhSQ0ptVWJoemlJVXhfR0t1N0djTER6R2ROekhnR2FvNzNBZGhxMjcweFYyZnhiVlU2ZkE2NzdYMG93dDcxX1RvMUdITXFoTGpoSE1PdWZ6NkhCaGJ3R01MX3NleEJKdWtkelQyN0lzSlVKXw?oc=5\" target=\"_blank\">이형일 \"반도체 호황 적어도 내년까지…증시 변동성에도 견조\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴시스</font>"
-        },
-        {
-          "title": "이형일 \"반도체 호황 최소 내년까지 지속…韓경제 견조\" - 연합인포맥스",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE42UHA3Z2tkZnVLV19lUS1Pc25QU21OZGZjR28tOW52NnBUY0RNbFFpTjNnVURGc3pySWdIc3dXRW9lZ2IwZHJSamhnQzlJVW8zSFhqRms2TTBlaFhJVHBiLW5sSVBuWm9ibjRnN3hiYnc?oc=5",
-          "outlet": "반도체 키워드 예시",
-          "category": "반도체·기술",
-          "published": "2026-10-18T00:03:40Z",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE42UHA3Z2tkZnVLV19lUS1Pc25QU21OZGZjR28tOW52NnBUY0RNbFFpTjNnVURGc3pySWdIc3dXRW9lZ2IwZHJSamhnQzlJVW8zSFhqRms2TTBlaFhJVHBiLW5sSVBuWm9ibjRnN3hiYnc?oc=5\" target=\"_blank\">이형일 \"반도체 호황 최소 내년까지 지속…韓경제 견조\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">연합인포맥스</font>"
-        }
-      ],
-      "국내 증시": [
-        {
-          "title": "[단독] 삼성전자, ‘차세대 HBM’ TSMC와 함께 만든다",
-          "link": "https://www.sedaily.com/article/20102940",
-          "outlet": "서울경제 · 기업",
-          "category": "국내 증시",
-          "published": "2026-10-18T07:47:48Z",
-          "description": ""
-        },
-        {
-          "title": "\"반도체 이대로 괜찮나\"...급락한 코스피, 빅테크 실적에 쏠린 눈 [주간 증시 전망] - 파이낸셜뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA1bWxmQmNGcTJ5OVYzc0MtVmRCLVAyc3RKVEJ6SXJieEh2NlhPS3psdjNUTjRJQlF3dHl0NmI2SzRLMGtRbkd2ODhkd1ZzSF8xSjFBSE0tQWZvZw?oc=5",
-          "outlet": "코스피 종합 키워드 예시",
-          "category": "국내 증시",
-          "published": "2026-10-18T03:22:34Z",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTFA1bWxmQmNGcTJ5OVYzc0MtVmRCLVAyc3RKVEJ6SXJieEh2NlhPS3psdjNUTjRJQlF3dHl0NmI2SzRLMGtRbkd2ODhkd1ZzSF8xSjFBSE0tQWZvZw?oc=5\" target=\"_blank\">\"반도체 이대로 괜찮나\"...급락한 코스피, 빅테크 실적에 쏠린 눈 [주간 증시 전망]</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">파이낸셜뉴스</font>"
-        },
-        {
-          "title": "기관 'SK하이닉스'·외인 'HMM'·개인 '삼성전자' 1위 [주간 코스피 순매수- 2026년 10월12일~10월16일] - 한국금융신문",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1CcFUzNC0wSy1YNWtNZmk1MnVWZk9Za0s3U21LdzJpZk9YaVRaVkdhWXBfclN4QXdfODkxNnRZc0QtdE9hM1p3WUxLbkhEbFozcnlrS19XX1dreXk5SmdVN1JDYjc5VTFHZzZBLWVIQ0M0eHZ0MFZkaHBYSFY?oc=5",
-          "outlet": "코스피 종합 키워드 예시",
-          "category": "국내 증시",
-          "published": "2026-10-18T03:00:00Z",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTE1CcFUzNC0wSy1YNWtNZmk1MnVWZk9Za0s3U21LdzJpZk9YaVRaVkdhWXBfclN4QXdfODkxNnRZc0QtdE9hM1p3WUxLbkhEbFozcnlrS19XX1dreXk5SmdVN1JDYjc5VTFHZzZBLWVIQ0M0eHZ0MFZkaHBYSFY?oc=5\" target=\"_blank\">기관 'SK하이닉스'·외인 'HMM'·개인 '삼성전자' 1위 [주간 코스피 순매수- 2026년 10월12일~10월16일]</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">한국금융신문</font>"
-        },
-        {
-          "title": "코스피, 급락 후 반등 이어갈까…美 빅테크 실적에 쏠리는 눈 [주간전망]",
-          "link": "https://www.hankyung.com/article/2026101668656",
-          "outlet": "한국경제 · 증권",
-          "category": "국내 증시",
-          "published": "2026-10-17T23:00:07Z",
-          "description": ""
-        },
-        {
-          "title": "반도체가 끌어올린 韓 잠재성장률…2년 연속 반등 전망",
-          "link": "https://www.sedaily.com/article/20102841",
-          "outlet": "서울경제 · 경제",
-          "category": "국내 증시",
-          "published": "2026-10-18T01:03:47Z",
-          "description": ""
-        },
-        {
-          "title": "신한은행, 중저신용자 민간 중금리대출 금리 0.3%p 추가 인하",
-          "link": "https://www.yna.co.kr/view/AKR20261016159400002",
-          "outlet": "연합뉴스 · 경제",
-          "category": "국내 증시",
-          "published": "2026-10-18T00:00:03Z",
-          "description": "(서울=연합뉴스) 이도흔 기자 = 신한은행은 중·저신용 고객의 금융비용 부담을 완화하고 민간 중금리대출 공급을 확대하기 위해 16일부터 중금리대..."
-        },
-        {
-          "title": "실적은 역대급인데 주가는 금융위기 수준…\"코스피의 역설\" - 연합인포맥스",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9SRS1nQWNfLVI5X0V4S3dWY2NoS2xfakhYeDliNGJPS25IaW1BTWhiV1JpcEstRXYtMTlrN05wTG1ISE5mR19VaWF0U0lBU0lMazNZUGhvVDd2Ym9PMjBGWXJrWUVEeEh6bWwxd09mOUQ?oc=5",
-          "outlet": "코스피 종합 키워드 예시",
-          "category": "국내 증시",
-          "published": "2026-10-18T00:30:08Z",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE9SRS1nQWNfLVI5X0V4S3dWY2NoS2xfakhYeDliNGJPS25IaW1BTWhiV1JpcEstRXYtMTlrN05wTG1ISE5mR19VaWF0U0lBU0lMazNZUGhvVDd2Ym9PMjBGWXJrWUVEeEh6bWwxd09mOUQ?oc=5\" target=\"_blank\">실적은 역대급인데 주가는 금융위기 수준…\"코스피의 역설\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">연합인포맥스</font>"
-        },
-        {
-          "title": "40년 만에 오른 잠재성장률…'반도체 착시'의 함정",
-          "link": "https://www.hankyung.com/article/202610188723i",
-          "outlet": "한국경제 · 증권",
-          "category": "국내 증시",
-          "published": "2026-10-18T07:23:54Z",
-          "description": ""
-        },
-        {
-          "title": "연금개미, 국내 반도체 ETF 팔고 미국 대표지수 샀다",
-          "link": "https://www.hankyung.com/article/202610167004i",
-          "outlet": "한국경제 · 증권",
-          "category": "국내 증시",
-          "published": "2026-10-18T06:35:56Z",
-          "description": ""
-        },
-        {
-          "title": "\"일주일 새 20% 껑충\"…실적 눈높이 높아진 '이 종목'",
-          "link": "https://www.hankyung.com/article/202610188556i",
-          "outlet": "한국경제 · 증권",
-          "category": "국내 증시",
-          "published": "2026-10-18T05:02:06Z",
-          "description": ""
-        },
-        {
-          "title": "신한은행, 중저신용자 대출금리 0.3%P 인하",
-          "link": "https://www.hankyung.com/article/202610188571i",
-          "outlet": "한국경제 · 경제",
-          "category": "국내 증시",
-          "published": "2026-10-18T05:18:51Z",
-          "description": ""
-        },
-        {
-          "title": "개미들 곡소리 나는데 “삼성전자 제발 10만원까지 빠져라”…자사주 성과급의 역설",
-          "link": "https://www.sedaily.com/article/20102906",
-          "outlet": "서울경제 · 마켓시그널",
-          "category": "국내 증시",
-          "published": "2026-10-18T05:55:00Z",
-          "description": ""
-        }
-      ],
-      "매크로·공시": [
-        {
-          "title": "신현송 ‘호미’ 정책 통했나? 선진국 장기금리 뛸 때 한국은 하락 - 미주중앙일보",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9HNWllMVNYTC1CNVkxb1J5UG9NNU83MEM0NVktbElHMS1lM3JGS01kTF81NFJjZG02LWhwMXRFUGdCVXY0d3ZYQTlXMXo2a3lROTVIbWo5cGtKeUhfOW9wZFhR?oc=5",
-          "outlet": "국채금리 키워드 예시",
-          "category": "매크로·공시",
-          "published": "2026-10-17T22:00:00Z",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE9HNWllMVNYTC1CNVkxb1J5UG9NNU83MEM0NVktbElHMS1lM3JGS01kTF81NFJjZG02LWhwMXRFUGdCVXY0d3ZYQTlXMXo2a3lROTVIbWo5cGtKeUhfOW9wZFhR?oc=5\" target=\"_blank\">신현송 ‘호미’ 정책 통했나? 선진국 장기금리 뛸 때 한국은 하락</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">미주중앙일보</font>"
-        },
-        {
-          "title": "미 장기채 ETF, 지난주 수익률 8% '1위'... 국채금리 하락에 질주 - 시장경제신문",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ZMk8wZ2hQYjRRNTExYUN2TlBPXy1ZQ0VYUHQyMkF5SndOTFA2MkRxRkFydVJiTEgzVnZMM3d2aXQyRzJUY3RjQmp0SlhyWUFkejRzb0doU1lXY3JOb0t1QnYtSnRxV2NtcXllODlibTM?oc=5",
-          "outlet": "국채금리 키워드 예시",
-          "category": "매크로·공시",
-          "published": "2026-10-18T01:50:00Z",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE5ZMk8wZ2hQYjRRNTExYUN2TlBPXy1ZQ0VYUHQyMkF5SndOTFA2MkRxRkFydVJiTEgzVnZMM3d2aXQyRzJUY3RjQmp0SlhyWUFkejRzb0doU1lXY3JOb0t1QnYtSnRxV2NtcXllODlibTM?oc=5\" target=\"_blank\">미 장기채 ETF, 지난주 수익률 8% '1위'... 국채금리 하락에 질주</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">시장경제신문</font>"
-        },
-        {
-          "title": "코어위브 금리 15%…블랙먼데이 재연인가 과잉 공포인가 - 자본시장뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5jTG01NmU5WHRJRVpuNDZWNlhUWGVsTjhkTi03d0hSSHUxM2NDNFNKOWlWM1hmRWlBVkEyNXRZTFhOMlFULVFyZldQMFZabmhBRjVzbFk2M1FGalo1MWZsNWlkQXlxb2M?oc=5",
-          "outlet": "국채금리 키워드 예시",
-          "category": "매크로·공시",
-          "published": "2026-10-18T02:00:00Z",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5jTG01NmU5WHRJRVpuNDZWNlhUWGVsTjhkTi03d0hSSHUxM2NDNFNKOWlWM1hmRWlBVkEyNXRZTFhOMlFULVFyZldQMFZabmhBRjVzbFk2M1FGalo1MWZsNWlkQXlxb2M?oc=5\" target=\"_blank\">코어위브 금리 15%…블랙먼데이 재연인가 과잉 공포인가</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">자본시장뉴스</font>"
-        },
-        {
-          "title": "선제적 긴축에 환율·국채금리 선방…한은, 매파적 동결 전망 - 국민일보",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1hNTh0Nm54SDFVcUlzMm1vaDF2ZUhFY1Uxd1RKVUIxY1dUQnQzZm1WWnNCaWNRdWVBSFpWN2hhZWw1V1FVY3RMZlRvZUxXYTFob1RES19vQlVHTWNfR3cxT0dhS0U0OWPSAWxBVV95cUxNQTQ4UE1Ld25jc0lkNjVuamU3ZU5wblBPaVNzSVlJSUNFU19XNnlzRmdRcTR6MHhnUlZ4czdMOXB3dDI1aDhEOVEwV0NrMGtYaHJfdnhMc2R2dWFZSjBxckhJWnFoVzFiNnpZUDU?oc=5",
-          "outlet": "국채금리 키워드 예시",
-          "category": "매크로·공시",
-          "published": "2026-10-18T02:41:00Z",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1hNTh0Nm54SDFVcUlzMm1vaDF2ZUhFY1Uxd1RKVUIxY1dUQnQzZm1WWnNCaWNRdWVBSFpWN2hhZWw1V1FVY3RMZlRvZUxXYTFob1RES19vQlVHTWNfR3cxT0dhS0U0OWPSAWxBVV95cUxNQTQ4UE1Ld25jc0lkNjVuamU3ZU5wblBPaVNzSVlJSUNFU19XNnlzRmdRcTR6MHhnUlZ4czdMOXB3dDI1aDhEOVEwV0NrMGtYaHJfdnhMc2R2dWFZSjBxckhJWnFoVzFiNnpZUDU?oc=5\" target=\"_blank\">선제적 긴축에 환율·국채금리 선방…한은, 매파적 동결 전망</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">국민일보</font>"
-        },
-        {
-          "title": "[단독]4년간 241조…저금리 국채의 역습 - 서울경제",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1vR0ZhUGEwMVF2WXdxRlBkRklFb29oZDlfMk1oR3EteGhDX3pqQmRaSDNTM2dBekFvRnJnNTRGNlpRclo3eDlkQUhGY0JjRDd6UFHSAVNBVV95cUxPa1FwRTBPX0t4NjNRYVBKMGVwSjJ2SHhOVGJhb0NOWFFVam80eENKWmVVd1Z3LUk1SEtPNjNvODlNSkhxX3B4QmhjV2xzQXVzMGlzaw?oc=5",
-          "outlet": "국채금리 키워드 예시",
-          "category": "매크로·공시",
-          "published": "2026-10-16T08:38:00Z",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE1vR0ZhUGEwMVF2WXdxRlBkRklFb29oZDlfMk1oR3EteGhDX3pqQmRaSDNTM2dBekFvRnJnNTRGNlpRclo3eDlkQUhGY0JjRDd6UFHSAVNBVV95cUxPa1FwRTBPX0t4NjNRYVBKMGVwSjJ2SHhOVGJhb0NOWFFVam80eENKWmVVd1Z3LUk1SEtPNjNvODlNSkhxX3B4QmhjV2xzQXVzMGlzaw?oc=5\" target=\"_blank\">[단독]4년간 241조…저금리 국채의 역습</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">서울경제</font>"
-        },
-        {
-          "title": "[뉴욕채권-주간] AI 신용 위험 vs 비둘기 연준…10년물 '5%' 지지 주목 - 연합인포맥스",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1kcXhhYnJQMHM2MHlrV2xOY1hKLVNhaEJQamtmS1htZTlLSmV1QjhsNXdPa2VuQTBkdXcyU2dsZm5Fa2NDM0RJNUxQVVNBVy1hS0ZfZTNwUU5icWdnWkV4ek45Zzk4Z24wbXpiaDZSX1o?oc=5",
-          "outlet": "국채금리 키워드 예시",
-          "category": "매크로·공시",
-          "published": "2026-10-18T08:13:38Z",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE1kcXhhYnJQMHM2MHlrV2xOY1hKLVNhaEJQamtmS1htZTlLSmV1QjhsNXdPa2VuQTBkdXcyU2dsZm5Fa2NDM0RJNUxQVVNBVy1hS0ZfZTNwUU5icWdnWkV4ek45Zzk4Z24wbXpiaDZSX1o?oc=5\" target=\"_blank\">[뉴욕채권-주간] AI 신용 위험 vs 비둘기 연준…10년물 '5%' 지지 주목</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">연합인포맥스</font>"
-        },
-        {
-          "title": "“10월 금리동결 후 11월 인상…국채 발행 5조~10조 더 줄일듯” - 서울경제",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1vXy04NWtFdUY3a2Y3Tl9YbjFtU0FCUWJpTHptbVFOdS0wb19LS2JCR1BEVTV6WDA5WjNJcVpfcUowS285RlYwQW9ESS1mR3VZVHfSAVNBVV95cUxNbzhlbF9haEkyZ2YzSTB6ZEdLSmJfYjl0c1JUczc4bnVkLWNWcl9hQ09ZVUVlWGJjVjd3cDlsZ0dPRUQwdURfNlo0N0pIemRQVVNzOA?oc=5",
-          "outlet": "국채금리 키워드 예시",
-          "category": "매크로·공시",
-          "published": "2026-10-18T08:31:24Z",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE1vXy04NWtFdUY3a2Y3Tl9YbjFtU0FCUWJpTHptbVFOdS0wb19LS2JCR1BEVTV6WDA5WjNJcVpfcUowS285RlYwQW9ESS1mR3VZVHfSAVNBVV95cUxNbzhlbF9haEkyZ2YzSTB6ZEdLSmJfYjl0c1JUczc4bnVkLWNWcl9hQ09ZVUVlWGJjVjd3cDlsZ0dPRUQwdURfNlo0N0pIemRQVVNzOA?oc=5\" target=\"_blank\">“10월 금리동결 후 11월 인상…국채 발행 5조~10조 더 줄일듯”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">서울경제</font>"
-        },
-        {
-          "title": "\"금리·주가, 함께 떨어지면 최악 신호\"…국내 증시 반등 5가지 조건은 - 뉴시스",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5sN3RWVDB5NVZWOHc3WWtITWNzU2FzM1pLcWl0emNEekp1eWJPZUdSdzlLQmNCejdBQ0NQTnlCYk1OUkxseWhPUjdIcjdnYUdNcjNCbmpqWEFkRHNWb3BubdIBeEFVX3lxTE5CeDJzd2hSbXdmRkxOdzRoOWQ4Y19pUGZDMzNjVTUxSTBvbHdzbVBqQ1pFNm9LWTE1Q2NHeHJsaVlGTWxFNDlDZWVrUV8xd2VBdVlpc01aQ2FBSThUZGlpMHBrWUN0RUczSXk5N1VLeGRfbTFJaGdwMg?oc=5",
-          "outlet": "국채금리 키워드 예시",
-          "category": "매크로·공시",
-          "published": "2026-10-18T15:00:00Z",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE5sN3RWVDB5NVZWOHc3WWtITWNzU2FzM1pLcWl0emNEekp1eWJPZUdSdzlLQmNCejdBQ0NQTnlCYk1OUkxseWhPUjdIcjdnYUdNcjNCbmpqWEFkRHNWb3BubdIBeEFVX3lxTE5CeDJzd2hSbXdmRkxOdzRoOWQ4Y19pUGZDMzNjVTUxSTBvbHdzbVBqQ1pFNm9LWTE1Q2NHeHJsaVlGTWxFNDlDZWVrUV8xd2VBdVlpc01aQ2FBSThUZGlpMHBrWUN0RUczSXk5N1VLeGRfbTFJaGdwMg?oc=5\" target=\"_blank\">\"금리·주가, 함께 떨어지면 최악 신호\"…국내 증시 반등 5가지 조건은</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴시스</font>"
-        },
-        {
-          "title": "씨티 \"美 증시, 금리 영향 약화\"…AI 성장 기대가 판도 바꿨다 - 글로벌이코노믹",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMHVtb1FsbzZIbmVSSVVZb2hvRVd5TnFIZW8tTEJ0Sm1ES1BaSEhsb1J3TGdNajA0bUNMbksxbHpobE1rRUtWek9La2Yydm1tc2J5TktSQmJGQzkwQVQ5LWduVWFBTlFfWnkxbUJaa25pRC1XUzYzVEdCU1BnbTdGd242UnJBZmM3?oc=5",
-          "outlet": "국채금리 키워드 예시",
-          "category": "매크로·공시",
-          "published": "2026-10-18T18:00:00Z",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMHVtb1FsbzZIbmVSSVVZb2hvRVd5TnFIZW8tTEJ0Sm1ES1BaSEhsb1J3TGdNajA0bUNMbksxbHpobE1rRUtWek9La2Yydm1tc2J5TktSQmJGQzkwQVQ5LWduVWFBTlFfWnkxbUJaa25pRC1XUzYzVEdCU1BnbTdGd242UnJBZmM3?oc=5\" target=\"_blank\">씨티 \"美 증시, 금리 영향 약화\"…AI 성장 기대가 판도 바꿨다</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">글로벌이코노믹</font>"
-        },
-        {
-          "title": "美 국채 이자만 하루 3조9000억원…재정 부담 가중 - 글로벌이코노믹",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZDdFQnUtTk9yYVFyYU9YYTN1NGZMeldzS1dQZUVLR1JaNF9YSURlLUtfZ29VZXRhWlF3NW1seEljSks4elJvX0lKOEg3Yy14ZW1Kczd2QmlKa1d0UmhFZTBOMkI0c0VoWmZfLXlhNy10UnZaTHlYbTR3NjlyVkpDX2txUEdqUm1T?oc=5",
-          "outlet": "국채금리 키워드 예시",
-          "category": "매크로·공시",
-          "published": "2026-10-17T23:29:03Z",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZDdFQnUtTk9yYVFyYU9YYTN1NGZMeldzS1dQZUVLR1JaNF9YSURlLUtfZ29VZXRhWlF3NW1seEljSks4elJvX0lKOEg3Yy14ZW1Kczd2QmlKa1d0UmhFZTBOMkI0c0VoWmZfLXlhNy10UnZaTHlYbTR3NjlyVkpDX2txUEdqUm1T?oc=5\" target=\"_blank\">美 국채 이자만 하루 3조9000억원…재정 부담 가중</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">글로벌이코노믹</font>"
-        },
-        {
-          "title": "‘AI 거품론’에 국채값 오르고 달러 내려…미국에 쏠린 투자, 회수 움직임 - 한겨레",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE10elgyaWhfT3I0YzlFVkYtQy1Qa0ZxWDNPRU0yaDdXZkcwUUlwOU5QZHRGM08wdWkzYnFIQUlHSjVZUHdKUVE1ajFkbG9LWHdoYVZ4NDJGcF9YMUNNeXh6N3lWbUp2bDQ?oc=5",
-          "outlet": "국채금리 키워드 예시",
-          "category": "매크로·공시",
-          "published": "2026-10-18T07:09:00Z",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE10elgyaWhfT3I0YzlFVkYtQy1Qa0ZxWDNPRU0yaDdXZkcwUUlwOU5QZHRGM08wdWkzYnFIQUlHSjVZUHdKUVE1ajFkbG9LWHdoYVZ4NDJGcF9YMUNNeXh6N3lWbUp2bDQ?oc=5\" target=\"_blank\">‘AI 거품론’에 국채값 오르고 달러 내려…미국에 쏠린 투자, 회수 움직임</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">한겨레</font>"
-        },
-        {
-          "title": "AI 거품 우려에 美 국채로 돈 몰린다 - 디지털투데이",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1qYzZZYnVLNWZhMmFBZ1BhNHFlTHhPUEhYMXphQ2lKenExNG9KT0Vnb040LUlJN3gzQVJSdWVsTjdVdlMyV1N0aHcxcWkxc3dNTTBlc2V6Qk5Rbm0xM3BxY0c3dTRuOUxTZUs3X3AzdlEwdzg?oc=5",
-          "outlet": "국채금리 키워드 예시",
-          "category": "매크로·공시",
-          "published": "2026-10-18T05:13:20Z",
-          "description": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE1qYzZZYnVLNWZhMmFBZ1BhNHFlTHhPUEhYMXphQ2lKenExNG9KT0Vnb040LUlJN3gzQVJSdWVsTjdVdlMyV1N0aHcxcWkxc3dNTTBlc2V6Qk5Rbm0xM3BxY0c3dTRuOUxTZUs3X3AzdlEwdzg?oc=5\" target=\"_blank\">AI 거품 우려에 美 국채로 돈 몰린다</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">디지털투데이</font>"
-        }
-      ],
-      "전쟁·지정학": [
-        {
-          "title": "日, 방위비 증액 위해 AI·반도체기업 등 법인세 올리나",
-          "link": "https://www.yna.co.kr/view/AKR20261018014500073",
-          "outlet": "연합뉴스 · 국제",
-          "category": "전쟁·지정학",
-          "published": "2026-10-18T01:07:51Z",
-          "description": "(도쿄=연합뉴스) 조성미 특파원 = 방위비를 대폭 증액하려는 일본 정부에서 법인세를 올려 재원을 충당하려는 방안이 부상하고 있다고 산케이신문이 ..."
-        },
-        {
-          "title": "트럼프, 대러제재 관련해 \"미국·세계에 좋은 결정 있을 것\"",
-          "link": "https://www.yna.co.kr/view/AKR20261018019900009",
-          "outlet": "연합뉴스 · 국제",
-          "category": "전쟁·지정학",
-          "published": "2026-10-18T02:17:03Z",
-          "description": "(서울=연합뉴스) 김아람 기자 = 도널드 트럼프 미국 대통령이 대러시아 제재와 관련해 세계에 이로운 결정이 있을 것이라고 예고했다."
-        },
-        {
-          "title": "中대사관, 日총리 야스쿠니 공물봉납에 \"전후 질서에 대한 도발\"",
-          "link": "https://www.yna.co.kr/view/AKR20261018019500083",
-          "outlet": "연합뉴스 · 국제",
-          "category": "전쟁·지정학",
-          "published": "2026-10-18T01:52:08Z",
-          "description": "(베이징=연합뉴스) 정성조 특파원 = 일본 주재 중국대사관은 다카이치 사나에 일본 총리의 야스쿠니(靖國) 신사 공물 봉납을 &apos;전후 국제 질서에 ..."
-        },
-        {
-          "title": "日정부, 호적 이어 국가자격증 국적란에도 '대만' 표기 허용",
-          "link": "https://www.yna.co.kr/view/AKR20261018019200073",
-          "outlet": "연합뉴스 · 국제",
-          "category": "전쟁·지정학",
-          "published": "2026-10-18T01:38:51Z",
-          "description": "(도쿄=연합뉴스) 조성미 특파원 = 일본 정부가 의사·수의사·보육교사 등 322개 국가 자격증의 국적란에 &apos;대만&apos;을 표기할 수 있도록 했다고 니..."
-        },
-        {
-          "title": "미얀마 반군 \"정부군 공습으로 어린이 포함 민간인 11명 사망\"",
-          "link": "https://www.yna.co.kr/view/AKR20261018014400104",
-          "outlet": "연합뉴스 · 국제",
-          "category": "전쟁·지정학",
-          "published": "2026-10-18T00:57:12Z",
-          "description": "(자카르타=연합뉴스) 손현규 특파원 = 미얀마 정부군의 공습으로 어린이들을 포함해 민간인 11명이 사망했다고 소수민족 반군이 주장했다."
-        },
-        {
-          "title": "\"트럼프 특사, 유럽에 러시아산 천연가스 수입재개 제안\"",
-          "link": "https://www.yna.co.kr/view/AKR20261018013400009",
-          "outlet": "연합뉴스 · 국제",
-          "category": "전쟁·지정학",
-          "published": "2026-10-18T00:56:29Z",
-          "description": "(서울=연합뉴스) 이지헌 기자 = 도널드 트럼프 미 행정부가 교착 상태에 빠진 우크라이나 평화협상을 끌어내려는 방안으로 유럽의 러시아산 가스 구..."
-        },
-        {
-          "title": "중간선거 앞 경제지표 악재 속출에 트럼프·공화당 궁지",
-          "link": "https://www.yna.co.kr/view/AKR20261018012700009",
-          "outlet": "연합뉴스 · 국제",
-          "category": "전쟁·지정학",
-          "published": "2026-10-18T00:38:13Z",
-          "description": "(서울=연합뉴스) 김아람 기자 = 미국에서 물가 상승세가 가팔라지고 이란 전쟁으로 에너지 가격도 급등하면서 오는 11월 중간선거를 앞둔 도널드 ..."
-        },
-        {
-          "title": "수중 최고 포식자 범고래·백상아리, 싸우면 누가 이길까",
-          "link": "https://www.yna.co.kr/view/AKR20261018009300087",
-          "outlet": "연합뉴스 · 국제",
-          "category": "전쟁·지정학",
-          "published": "2026-10-18T00:11:49Z",
-          "description": "(멕시코시티=연합뉴스) 송광호 특파원 = 백상아리는 바다의 강력한 포식자 중 하나로 공포의 대상이다. 스티븐 스필버그 영화 &apos;죠스&apos;(1975)의..."
-        },
-        {
-          "title": "세계의 날씨(10월18일)",
-          "link": "https://www.yna.co.kr/view/AKR20261018011100009",
-          "outlet": "연합뉴스 · 국제",
-          "category": "전쟁·지정학",
-          "published": "2026-10-18T00:01:07Z",
-          "description": "(09:00)"
-        },
-        {
-          "title": "美캔자스주 축구장에 차량 돌진…성인·어린이 등 2명 사망",
-          "link": "https://www.yna.co.kr/view/AKR20261018010500091",
-          "outlet": "연합뉴스 · 국제",
-          "category": "전쟁·지정학",
-          "published": "2026-10-17T23:56:59Z",
-          "description": "(샌프란시스코=연합뉴스) 권영전 특파원 = 축구 경기가 열리던 미국 캔자스주의 한 스포츠 경기장에 차량이 경기장 내부로 돌진해 2명이 숨지고 1..."
-        },
-        {
-          "title": "A wave of homemade, synthetic drugs sweeps US and deepens crisis",
-          "link": "https://www.bbc.co.uk/news/articles/cmx2wvyv5j17o?at_medium=RSS&at_campaign=rss",
-          "outlet": "BBC · World News",
-          "category": "전쟁·지정학",
-          "published": "2026-10-18T05:04:31Z",
-          "description": "BBC News hears from users, dealers, prison and recovery workers as the country battles with a deadly new drug epidemic."
-        },
-        {
-          "title": "Several dead or injured in major fire at Canada military base",
-          "link": "https://www.bbc.co.uk/news/articles/cr86z0w4lxdxo?at_medium=RSS&at_campaign=rss",
-          "outlet": "BBC · World News",
-          "category": "전쟁·지정학",
-          "published": "2026-10-18T08:05:49Z",
-          "description": "Officials have not given a cause or death toll, citing the \"very active and delicate\" situation at Canadian Forces Base Wainwright."
-        }
-      ],
-      "미국 증시": [
-        {
-          "title": "As AI rally wobbles, stock market’s spotlight turns to earnings",
-          "link": "https://www.investing.com/news/stock-market-news/as-ai-rally-wobbles-stock-markets-spotlight-turns-to-earnings-4955913",
-          "outlet": "Investing.com · US Stock Market",
-          "category": "미국 증시",
-          "published": "2026-10-18T13:00:22Z",
-          "description": ""
-        },
-        {
-          "title": "European earnings preview: Can Q3 results meet high expectations?",
-          "link": "https://www.investing.com/news/stock-market-news/european-earnings-preview-can-q3-results-meet-high-expectations-4956029",
-          "outlet": "Investing.com · US Stock Market",
-          "category": "미국 증시",
-          "published": "2026-10-18T18:03:11Z",
-          "description": ""
-        },
-        {
-          "title": "Asian AI stocks fall as rising financing costs threaten spending boom - Bloomberg",
-          "link": "https://www.investing.com/news/stock-market-news/asian-ai-stocks-fall-as-rising-financing-costs-threaten-spending-boom--bloomberg-4955727",
-          "outlet": "Investing.com · US Stock Market",
-          "category": "미국 증시",
-          "published": "2026-10-18T02:00:03Z",
-          "description": ""
-        },
-        {
-          "title": "Nestle, Unilever face regulatory action in India over misleading health claims",
-          "link": "https://www.investing.com/news/stock-market-news/nestle-unilever-face-regulatory-action-in-india-over-misleading-health-claims-4955820",
-          "outlet": "Investing.com · US Stock Market",
-          "category": "미국 증시",
-          "published": "2026-10-18T07:40:53Z",
-          "description": ""
-        },
-        {
-          "title": "5 big analyst AI moves: Meta gets Street-high PT; Salesforce double upgraded",
-          "link": "https://www.investing.com/news/stock-market-news/5-big-analyst-ai-moves-meta-gets-streethigh-pt-salesforce-double-upgraded-4955491",
-          "outlet": "Investing.com · US Stock Market",
-          "category": "미국 증시",
-          "published": "2026-10-18T07:18:04Z",
-          "description": ""
-        },
-        {
-          "title": "China proposes export controls on solar-manufacturing technologies",
-          "link": "https://www.investing.com/news/stock-market-news/china-proposes-export-controls-on-solarmanufacturing-technologies-4955803",
-          "outlet": "Investing.com · US Stock Market",
-          "category": "미국 증시",
-          "published": "2026-10-18T06:24:20Z",
-          "description": ""
-        },
-        {
-          "title": "Rubio heads to Central Asia while other US officials hit foreign policy hot spots",
-          "link": "https://www.investing.com/news/stock-market-news/rubio-heads-to-central-asia-while-other-us-officials-hit-foreign-policy-hot-spots-4955781",
-          "outlet": "Investing.com · US Stock Market",
-          "category": "미국 증시",
-          "published": "2026-10-18T05:12:36Z",
-          "description": ""
-        },
-        {
-          "title": "Antofagasta’s Centinela strike ends after deal with unions",
-          "link": "https://www.investing.com/news/stock-market-news/antofagastas-centinela-strike-ends-after-deal-with-unions-4955771",
-          "outlet": "Investing.com · US Stock Market",
-          "category": "미국 증시",
-          "published": "2026-10-18T04:42:22Z",
-          "description": ""
-        },
-        {
-          "title": "Saudi Arabia stocks higher at close of trade; Tadawul All Share up 0.82%",
-          "link": "https://www.investing.com/news/stock-market-news/saudi-arabia-stocks-higher-at-close-of-trade-tadawul-all-share-up-082-4955903",
-          "outlet": "Investing.com · US Stock Market",
-          "category": "미국 증시",
-          "published": "2026-10-18T12:45:03Z",
-          "description": ""
-        },
-        {
-          "title": "Buy these 2 stocks amid AI financing concerns: Analyst",
-          "link": "https://www.investing.com/news/stock-market-news/buy-these-2-stocks-amid-ai-financing-concerns-analyst-4955896",
-          "outlet": "Investing.com · US Stock Market",
-          "category": "미국 증시",
-          "published": "2026-10-18T12:16:35Z",
-          "description": ""
-        },
-        {
-          "title": "Microsoft pulls out of UK data center deal with Nscale, Telegraph reports",
-          "link": "https://www.investing.com/news/stock-market-news/microsoft-pulls-out-of-uk-data-center-deal-with-nscale-telegraph-reports-4955864",
-          "outlet": "Investing.com · US Stock Market",
-          "category": "미국 증시",
-          "published": "2026-10-18T10:06:39Z",
-          "description": ""
-        },
-        {
-          "title": "Street Calls of the Week",
-          "link": "https://www.investing.com/news/stock-market-news/street-calls-of-the-week-93CH-4953774",
-          "outlet": "Investing.com · US Stock Market",
-          "category": "미국 증시",
-          "published": "2026-10-18T10:00:02Z",
-          "description": ""
-        }
-      ]
-    }
-  },
-  {
     "date": "2026-10-20",
     "sent_at": "2026-10-20T01:23:19.862663Z",
     "collected": 1700,
@@ -29709,6 +29212,503 @@
           "category": "미국 증시",
           "published": "2026-12-16T21:06:02Z",
           "description": "Users of the online trading platform's desktop version reported issues on Wednesday morning, which the company confirmed it was aware of in the afternoon."
+        }
+      ]
+    }
+  },
+  {
+    "date": "2026-12-18",
+    "sent_at": "2026-12-18T01:52:59.992109Z",
+    "collected": 1254,
+    "groups": {
+      "국내 증시": [
+        {
+          "title": "[특징주] 삼전·닉스, 美반도체 강세에 2∼4%대 급등 마감(종합)",
+          "link": "https://www.yna.co.kr/view/AKR20261217040251008",
+          "outlet": "연합뉴스 · 경제",
+          "category": "국내 증시",
+          "published": "2026-12-17T06:52:40Z",
+          "description": "(서울=연합뉴스) 황철환 기자 = 삼성전자[005930]와 SK하이닉스[000660]가 17일 2∼4%대의 상승률을 기록한 채 정규장 거래를 마..."
+        },
+        {
+          "title": "노동부, 삼성전자·SK하이닉스 등 반도체업계 안전투자 확대 요청",
+          "link": "https://www.yna.co.kr/view/AKR20261217107100530",
+          "outlet": "연합뉴스 · 경제",
+          "category": "국내 증시",
+          "published": "2026-12-17T05:00:01Z",
+          "description": "(서울=연합뉴스) 옥성구 기자 = 고용노동부가 17일 삼성전자와 SK하이닉스 등 주요 반도체 기업에 화재·폭발·누출사고 예방을 위한 안전 투자 ..."
+        },
+        {
+          "title": "마이크론 실적실망탓?…삼전·닉스, 장초반 보합권 등락",
+          "link": "https://www.yna.co.kr/view/AKR20261218044000008",
+          "outlet": "연합뉴스 · 경제",
+          "category": "국내 증시",
+          "published": "2026-12-18T00:39:51Z",
+          "description": "(서울=연합뉴스) 황철환 기자 = 삼성전자[005930]와 SK하이닉스[000660]가 18일 장 초반 보합권에서 등락을 이어가고 있다."
+        },
+        {
+          "title": "초고수들 엇갈린 선택…삼성전자 이틀째 사고, SK하이닉스 매도 전환",
+          "link": "https://www.hankyung.com/article/202612175889i",
+          "outlet": "한국경제 · 증권",
+          "category": "국내 증시",
+          "published": "2026-12-17T02:07:03Z",
+          "description": ""
+        },
+        {
+          "title": "SK하이닉스, AI 서비스별 맞춤형 HBM 설계 플랫폼 'STCO' 공개",
+          "link": "https://www.hankyung.com/article/202612176941i",
+          "outlet": "한국경제 · 경제",
+          "category": "국내 증시",
+          "published": "2026-12-17T08:17:30Z",
+          "description": ""
+        },
+        {
+          "title": "美재무 \"백미러 너무 본다\"…연준에 과잉긴축 경계 촉구",
+          "link": "https://www.yna.co.kr/view/AKR20261217124800009",
+          "outlet": "연합뉴스 · 경제",
+          "category": "국내 증시",
+          "published": "2026-12-17T05:48:29Z",
+          "description": "(서울=연합뉴스) 박상돈 기자 = 스콧 베선트 미국 재무부 장관은 미국 중앙은행인 연방준비제도(Fed·연준)가 기준금리를 결정하며 미래지향적인 ..."
+        },
+        {
+          "title": "[증시-마감] 코스피, 美 반도체 훈풍에 반등…마이크론 실적 주목 - KB Think",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE04c21TWFA3aGpsdHcxVWVGRVAxdlhlOXRneUR4M1VJbUxSaXpJN2IxWEZmT1pKOWlJbzlINU5wU28yRjA4aXU1V3dUZENZdm1meGJCM3NabC1vYjdqT1d6SHRqaWpFZ0lpVnRwdWJQVkJSUQ?oc=5",
+          "outlet": "코스피 종합 키워드 예시",
+          "category": "국내 증시",
+          "published": "2026-12-17T06:54:22Z",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE04c21TWFA3aGpsdHcxVWVGRVAxdlhlOXRneUR4M1VJbUxSaXpJN2IxWEZmT1pKOWlJbzlINU5wU28yRjA4aXU1V3dUZENZdm1meGJCM3NabC1vYjdqT1d6SHRqaWpFZ0lpVnRwdWJQVkJSUQ?oc=5\" target=\"_blank\">[증시-마감] 코스피, 美 반도체 훈풍에 반등…마이크론 실적 주목</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">KB Think</font>"
+        },
+        {
+          "title": "코스피, 美 반도체 훈풍에 반등 이어갈까…SK하이닉스 ADR 9% 급등 - 전남일보|진일보",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1rVEpLSS1mUkUyZmt1VU9XMG5wWldfSFJpT3c4R0MyMl8xMGJURHpRUm1tazZPeDlOYy1ZeENPMkNIU3p6ZTZ4N0JUcnZJZTRFcUJxeXJxRl9RU181bDVmQW51bVFvNC1wVU0xQW12QQ?oc=5",
+          "outlet": "코스피 종합 키워드 예시",
+          "category": "국내 증시",
+          "published": "2026-12-16T23:39:08Z",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE1rVEpLSS1mUkUyZmt1VU9XMG5wWldfSFJpT3c4R0MyMl8xMGJURHpRUm1tazZPeDlOYy1ZeENPMkNIU3p6ZTZ4N0JUcnZJZTRFcUJxeXJxRl9RU181bDVmQW51bVFvNC1wVU0xQW12QQ?oc=5\" target=\"_blank\">코스피, 美 반도체 훈풍에 반등 이어갈까…SK하이닉스 ADR 9% 급등</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">전남일보|진일보</font>"
+        },
+        {
+          "title": "[증시-마감] 코스피, 美 반도체 훈풍에 반등…마이크론 실적 주목 - 연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB6OWFyaFdmZFJJNHNzMnhFTGQzOFlnYlNOQl84cS1SVDlBZkJoZXVQNS1hLU1zZVBKcVA0YWVEMXpJY2FOYndlckJGWHJaMkNTeDhBbW5QaUxCekVadUU2eDVwMjlrekRFa2FUVGxZU2c?oc=5",
+          "outlet": "코스피 종합 키워드 예시",
+          "category": "국내 증시",
+          "published": "2026-12-17T06:54:36Z",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTFB6OWFyaFdmZFJJNHNzMnhFTGQzOFlnYlNOQl84cS1SVDlBZkJoZXVQNS1hLU1zZVBKcVA0YWVEMXpJY2FOYndlckJGWHJaMkNTeDhBbW5QaUxCekVadUU2eDVwMjlrekRFa2FUVGxZU2c?oc=5\" target=\"_blank\">[증시-마감] 코스피, 美 반도체 훈풍에 반등…마이크론 실적 주목</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">연합인포맥스</font>"
+        },
+        {
+          "title": "하나증권, 삼성E&A 목표가↑…수주 전망 추가 반영",
+          "link": "https://www.yna.co.kr/view/AKR20261218030600008",
+          "outlet": "연합뉴스 · 경제",
+          "category": "국내 증시",
+          "published": "2026-12-17T23:39:35Z",
+          "description": "(서울=연합뉴스) 이지헌 기자 = 하나증권은 삼성전자[005930] 반도체 공장 증설 등 그룹 계열사 사업의 추가 수주 전망을 반영해 삼성E&amp;a..."
+        },
+        {
+          "title": "마이크론 호실적에 美 반도체 강세…코스피, 약세 출발 후 낙폭 축소 - 글로벌이코노믹",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVG1oLVVBU2ZPTHlEYzVzT3RxY0ZaTHdXNHhiZDJZY0FJSmVmdlQtLWVqME56UGRaSFFOMVhaVlhHWUZSRDhEdlExWEYwNTRiZFN1MzhObW5KVVdtaHhuYmpTdU56QUU1Rkswa1NQUjdtbGI0TWJaekQxTHN4R05nSHpEb3I?oc=5",
+          "outlet": "코스피 종합 키워드 예시",
+          "category": "국내 증시",
+          "published": "2026-12-18T00:26:05Z",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxQVG1oLVVBU2ZPTHlEYzVzT3RxY0ZaTHdXNHhiZDJZY0FJSmVmdlQtLWVqME56UGRaSFFOMVhaVlhHWUZSRDhEdlExWEYwNTRiZFN1MzhObW5KVVdtaHhuYmpTdU56QUU1Rkswa1NQUjdtbGI0TWJaekQxTHN4R05nSHpEb3I?oc=5\" target=\"_blank\">마이크론 호실적에 美 반도체 강세…코스피, 약세 출발 후 낙폭 축소</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">글로벌이코노믹</font>"
+        },
+        {
+          "title": "코스피 5150선 회복…삼성전자·SK하이닉스 동반 상승에 2.26% 올라 - 전남일보|진일보",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB6UERTV0Voc2h5OXVfYWpKQ1IySjk4aTd2MjVPY0ZwOVNiQUFPMGRadkF2cmptMTQwQ09oTFFwZlJHQ1U4OEl5MFRxdVhFdWJWRGFKTnNPbEhycGVaXzZpcm1STTFOdUpmMG1FRTdDaw?oc=5",
+          "outlet": "코스피 종합 키워드 예시",
+          "category": "국내 증시",
+          "published": "2026-12-17T08:58:00Z",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTFB6UERTV0Voc2h5OXVfYWpKQ1IySjk4aTd2MjVPY0ZwOVNiQUFPMGRadkF2cmptMTQwQ09oTFFwZlJHQ1U4OEl5MFRxdVhFdWJWRGFKTnNPbEhycGVaXzZpcm1STTFOdUpmMG1FRTdDaw?oc=5\" target=\"_blank\">코스피 5150선 회복…삼성전자·SK하이닉스 동반 상승에 2.26% 올라</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">전남일보|진일보</font>"
+        }
+      ],
+      "반도체·기술": [
+        {
+          "title": "노동부, 삼성전자·SK하이닉스 등 반도체업계 안전투자 확대 요청 - 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5nUmI0ZHNoU1JEaEJLXzBhVTNXRGFSaVVrdnVOdnFpM3JoakxoVHFLbFpGSDVRUkZmMGI0TW5pY01Lamw0YUNMSlk5alZlTEx2WjlCcERWWmZwWWc?oc=5",
+          "outlet": "반도체 키워드 예시",
+          "category": "반도체·기술",
+          "published": "2026-12-17T05:00:01Z",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE5nUmI0ZHNoU1JEaEJLXzBhVTNXRGFSaVVrdnVOdnFpM3JoakxoVHFLbFpGSDVRUkZmMGI0TW5pY01Lamw0YUNMSlk5alZlTEx2WjlCcERWWmZwWWc?oc=5\" target=\"_blank\">노동부, 삼성전자·SK하이닉스 등 반도체업계 안전투자 확대 요청</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">연합뉴스</font>"
+        },
+        {
+          "title": "반도체 호황 정점론 속 삼성전자•SK하이닉스•TSMC, 해외 투자 확대 왜 - 브릿지경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBGbmVSaV9PT2tYNnpaYXFScGVhTnNDSTJqSzZqT1paZjNjQVQtSmlVTUt0NGdRMHVtRU03ZVRZM2tCTDNDdF9PNURsX2FDM0pHeHFtRU9aYnhjZw?oc=5",
+          "outlet": "반도체 키워드 예시",
+          "category": "반도체·기술",
+          "published": "2026-12-17T05:13:00Z",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTFBGbmVSaV9PT2tYNnpaYXFScGVhTnNDSTJqSzZqT1paZjNjQVQtSmlVTUt0NGdRMHVtRU03ZVRZM2tCTDNDdF9PNURsX2FDM0pHeHFtRU9aYnhjZw?oc=5\" target=\"_blank\">반도체 호황 정점론 속 삼성전자•SK하이닉스•TSMC, 해외 투자 확대 왜</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">브릿지경제</font>"
+        },
+        {
+          "title": "‘반도체 기술 중국 유출 정황’ 제보한 삼성전자 출신 한국인 기술자, 중국 첫 반간첩법 적용돼 징역 8년 - 경향신문",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9OSlQwdmFXeGI5N3dQdzRUb1J3Ym5qSWpERTBjY3o1S2NJTjNDX1hyLU9XdTdURUhEa0hoYnRvZTZZbm94MlVnN1ZYWDZUd2tSMHp0enhGX2ROUdIBX0FVX3lxTE1QVjF4OW10Y2dtbW5tNWM0Qy14R2JuMFJkdEE1S3RWTEdoam9iSDFlZlEzOWtYSE5OeG5ySVVSbGppbUxTUEVFNDZITVkySU05a2ZWV25OWmQ0Zjdyc2M4?oc=5",
+          "outlet": "반도체 키워드 예시",
+          "category": "반도체·기술",
+          "published": "2026-12-17T08:54:00Z",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE9OSlQwdmFXeGI5N3dQdzRUb1J3Ym5qSWpERTBjY3o1S2NJTjNDX1hyLU9XdTdURUhEa0hoYnRvZTZZbm94MlVnN1ZYWDZUd2tSMHp0enhGX2ROUdIBX0FVX3lxTE1QVjF4OW10Y2dtbW5tNWM0Qy14R2JuMFJkdEE1S3RWTEdoam9iSDFlZlEzOWtYSE5OeG5ySVVSbGppbUxTUEVFNDZITVkySU05a2ZWV25OWmQ0Zjdyc2M4?oc=5\" target=\"_blank\">‘반도체 기술 중국 유출 정황’ 제보한 삼성전자 출신 한국인 기술자, 중국 첫 반간첩법 적용돼 징역 8년</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">경향신문</font>"
+        },
+        {
+          "title": "반도체 설비 늘자 사고 위험↑ …노동부, 삼성·SK하이닉스 점검 - 뉴스1",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1JRHZUTmFpN2hnSGt4TVk1MHRnWkRCSW83R1JQQV9aTU4wN0I3bGxvWnhlU25Md2lnV041SG1BUFVXNVF0NE1CUlowWHZENDBEd05xZW1zQVliTUhDLUppUzkyTQ?oc=5",
+          "outlet": "반도체 키워드 예시",
+          "category": "반도체·기술",
+          "published": "2026-12-17T05:57:21Z",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE1JRHZUTmFpN2hnSGt4TVk1MHRnWkRCSW83R1JQQV9aTU4wN0I3bGxvWnhlU25Md2lnV041SG1BUFVXNVF0NE1CUlowWHZENDBEd05xZW1zQVliTUhDLUppUzkyTQ?oc=5\" target=\"_blank\">반도체 설비 늘자 사고 위험↑ …노동부, 삼성·SK하이닉스 점검</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴스1</font>"
+        },
+        {
+          "title": "파운드리 넘어 첨단 패키징까지…삼성전자, 美 반도체 승부수 - 머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE00MHJ1djBaTlFaRkdXaEM3WGpxR1lXUUUwN3ZoX2NEbkFMRVdyWGRwZlJaU19ULWVGcG40bmlLckk5WmlldkkyRXcyTXhKRVpMZlVFb2ZBZ21wRjJQcTdEdGpyQWc3VzIteXFhb9IBckFVX3lxTFBnZGVMQXJFWG9Zd3BFaFBhV2VhYmtaUWl2WTNSQ3kzM3ZnYWlhR0t5a1BUdXpRdW13MjYyTC0xcFlJd1pRVnRoOGFOR0pLTi1CZnZnWGRCdWpodDYwcnRBTVFJUUtKQ1BXZkNvZzk2T2NSdw?oc=5",
+          "outlet": "반도체 키워드 예시",
+          "category": "반도체·기술",
+          "published": "2026-12-17T07:40:37Z",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE00MHJ1djBaTlFaRkdXaEM3WGpxR1lXUUUwN3ZoX2NEbkFMRVdyWGRwZlJaU19ULWVGcG40bmlLckk5WmlldkkyRXcyTXhKRVpMZlVFb2ZBZ21wRjJQcTdEdGpyQWc3VzIteXFhb9IBckFVX3lxTFBnZGVMQXJFWG9Zd3BFaFBhV2VhYmtaUWl2WTNSQ3kzM3ZnYWlhR0t5a1BUdXpRdW13MjYyTC0xcFlJd1pRVnRoOGFOR0pLTi1CZnZnWGRCdWpodDYwcnRBTVFJUUtKQ1BXZkNvZzk2T2NSdw?oc=5\" target=\"_blank\">파운드리 넘어 첨단 패키징까지…삼성전자, 美 반도체 승부수</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">머니투데이</font>"
+        },
+        {
+          "title": "삼성전자, 美 반도체 투자 180조로 확대…첨단 팹 3곳 추가 건설 - 글로벌이코노믹",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPYTVGcDRRQjJjMW1wS2NtUzdEVHA3WkxRSXBNRl9mc0FrUG1QQmM1Q215RGxPRDR4OU15N3diUk1ha2xXcGRPOE9hYXV1Q1Z1LVJkWTJCZ21sOVpuejIxUVNoRXVIMmZZOV9va0hGMm9BNzU5a3U2YVR0Y01RZWI1c3VCZm8?oc=5",
+          "outlet": "반도체 키워드 예시",
+          "category": "반도체·기술",
+          "published": "2026-12-17T06:15:07Z",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxPYTVGcDRRQjJjMW1wS2NtUzdEVHA3WkxRSXBNRl9mc0FrUG1QQmM1Q215RGxPRDR4OU15N3diUk1ha2xXcGRPOE9hYXV1Q1Z1LVJkWTJCZ21sOVpuejIxUVNoRXVIMmZZOV9va0hGMm9BNzU5a3U2YVR0Y01RZWI1c3VCZm8?oc=5\" target=\"_blank\">삼성전자, 美 반도체 투자 180조로 확대…첨단 팹 3곳 추가 건설</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">글로벌이코노믹</font>"
+        },
+        {
+          "title": "삼성 '턴키'vsTSMC·SK하이닉스 '협업'…美 AI 반도체 경쟁 새 국면 - 아이뉴스24",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5VTUZTT3QxQlZxUl9fNWtBMWczQ2ZjX1o4RmFZUndkSFAwc3p6aGNIMTNoZGtQbklZRFM1blYxU1REbXJCazVxdWs3QQ?oc=5",
+          "outlet": "반도체 키워드 예시",
+          "category": "반도체·기술",
+          "published": "2026-12-17T08:44:21Z",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMiS0FVX3lxTE5VTUZTT3QxQlZxUl9fNWtBMWczQ2ZjX1o4RmFZUndkSFAwc3p6aGNIMTNoZGtQbklZRFM1blYxU1REbXJCazVxdWs3QQ?oc=5\" target=\"_blank\">삼성 '턴키'vsTSMC·SK하이닉스 '협업'…美 AI 반도체 경쟁 새 국면</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">아이뉴스24</font>"
+        },
+        {
+          "title": "삼성전자, 텍사스에 181조원 반도체 투자…국내 투자 유출 논란도 확산 - 매일신문",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAtLThyaTZLRWNJZHhqdWpBV0Q2bGZDc3o3WkdNYmtHbGFYaWVfZ0V3QzVEbU5xbkJXT29DQ19NUW1XeHlEaWVUVDdxaV9rNlpnSFBlZV9hSUcwMFpDUDZ5WVJn?oc=5",
+          "outlet": "반도체 키워드 예시",
+          "category": "반도체·기술",
+          "published": "2026-12-17T07:52:00Z",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTFAtLThyaTZLRWNJZHhqdWpBV0Q2bGZDc3o3WkdNYmtHbGFYaWVfZ0V3QzVEbU5xbkJXT29DQ19NUW1XeHlEaWVUVDdxaV9rNlpnSFBlZV9hSUcwMFpDUDZ5WVJn?oc=5\" target=\"_blank\">삼성전자, 텍사스에 181조원 반도체 투자…국내 투자 유출 논란도 확산</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">매일신문</font>"
+        },
+        {
+          "title": "‘이재용의 승부수’ 삼성전자, 美 반도체 투자 늘려 TSMC 추격 - 매일일보",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE12Uy05aWhmNHhhNDhPUmVNRGplYVlEVGxlV05Va3F4VGdIWmNHY3oxWTlvdG40UzNFbkoyQnRucU1LRzZpMURzVE52MjhLWWNwYURrb3A2ckVmckNzLUZiVXZySXQ?oc=5",
+          "outlet": "반도체 키워드 예시",
+          "category": "반도체·기술",
+          "published": "2026-12-17T05:27:49Z",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE12Uy05aWhmNHhhNDhPUmVNRGplYVlEVGxlV05Va3F4VGdIWmNHY3oxWTlvdG40UzNFbkoyQnRucU1LRzZpMURzVE52MjhLWWNwYURrb3A2ckVmckNzLUZiVXZySXQ?oc=5\" target=\"_blank\">‘이재용의 승부수’ 삼성전자, 美 반도체 투자 늘려 TSMC 추격</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">매일일보</font>"
+        },
+        {
+          "title": "삼성, 美 테일러 반도체 팹 3곳 증설…HBM 베이스 다이 생산 추진 - 아이티데일리",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5VLUo1LUFyN0RMNHRZUFlLb2VvWWxUbXRyem5HdWI4MG1MSEVrVUFXcUdka1BDVnBVV2FwVlM5bV91cTRkUDNSQ0JQZlVSR1lhVXpwVU1JcFBnUUlwVWdqWGVWUVRVblpo?oc=5",
+          "outlet": "반도체 키워드 예시",
+          "category": "반도체·기술",
+          "published": "2026-12-17T05:28:29Z",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE5VLUo1LUFyN0RMNHRZUFlLb2VvWWxUbXRyem5HdWI4MG1MSEVrVUFXcUdka1BDVnBVV2FwVlM5bV91cTRkUDNSQ0JQZlVSR1lhVXpwVU1JcFBnUUlwVWdqWGVWUVRVblpo?oc=5\" target=\"_blank\">삼성, 美 테일러 반도체 팹 3곳 증설…HBM 베이스 다이 생산 추진</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">아이티데일리</font>"
+        },
+        {
+          "title": "[증시-마감] 코스피, 美 반도체 훈풍에 반등…마이크론 실적 주목 - KB Think",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE04c21TWFA3aGpsdHcxVWVGRVAxdlhlOXRneUR4M1VJbUxSaXpJN2IxWEZmT1pKOWlJbzlINU5wU28yRjA4aXU1V3dUZENZdm1meGJCM3NabC1vYjdqT1d6SHRqaWpFZ0lpVnRwdWJQVkJSUQ?oc=5",
+          "outlet": "반도체 키워드 예시",
+          "category": "반도체·기술",
+          "published": "2026-12-17T06:54:22Z",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE04c21TWFA3aGpsdHcxVWVGRVAxdlhlOXRneUR4M1VJbUxSaXpJN2IxWEZmT1pKOWlJbzlINU5wU28yRjA4aXU1V3dUZENZdm1meGJCM3NabC1vYjdqT1d6SHRqaWpFZ0lpVnRwdWJQVkJSUQ?oc=5\" target=\"_blank\">[증시-마감] 코스피, 美 반도체 훈풍에 반등…마이크론 실적 주목</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">KB Think</font>"
+        },
+        {
+          "title": "삼성전자 美 1330억 달러 투자 AI 반도체 거점 확대 - 뉴스톱",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA2MTl6VURCaTIyS1hMSzRjUW41VFhpenJRMEdTUDFJdFZsQjR5djVURmJqakN1d0gwSkpsTzdVRnMxZWpRREpBdUpCTXVDYnJpa3lsZHZpVzRlalkySHc?oc=5",
+          "outlet": "반도체 키워드 예시",
+          "category": "반도체·기술",
+          "published": "2026-12-17T07:26:58Z",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTFA2MTl6VURCaTIyS1hMSzRjUW41VFhpenJRMEdTUDFJdFZsQjR5djVURmJqakN1d0gwSkpsTzdVRnMxZWpRREpBdUpCTXVDYnJpa3lsZHZpVzRlalkySHc?oc=5\" target=\"_blank\">삼성전자 美 1330억 달러 투자 AI 반도체 거점 확대</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴스톱</font>"
+        }
+      ],
+      "전쟁·지정학": [
+        {
+          "title": "中 CXMT, 통신장비업체 ZTE에 4천551억 투자…지분 3% 확보",
+          "link": "https://www.yna.co.kr/view/AKR20261217167900089",
+          "outlet": "연합뉴스 · 국제",
+          "category": "전쟁·지정학",
+          "published": "2026-12-17T08:29:49Z",
+          "description": "(상하이=연합뉴스) 차병섭 특파원 = 삼성전자·SK하이닉스 주도의 메모리 반도체 시장에 도전 중인 중국 창신메모리(CXMT)가 통신장비업체 중싱..."
+        },
+        {
+          "title": "美재무 \"백미러 너무 본다\"…연준에 과잉긴축 경계 촉구",
+          "link": "https://www.yna.co.kr/view/AKR20261217124800009",
+          "outlet": "연합뉴스 · 국제",
+          "category": "전쟁·지정학",
+          "published": "2026-12-17T05:48:29Z",
+          "description": "(서울=연합뉴스) 박상돈 기자 = 스콧 베선트 미국 재무부 장관은 미국 중앙은행인 연방준비제도(Fed·연준)가 기준금리를 결정하며 미래지향적인 ..."
+        },
+        {
+          "title": "\"中 빅테크, 삼성·SK 메모리 장기계약 물량 축소 추진\"",
+          "link": "https://www.yna.co.kr/view/AKR20261218040800009",
+          "outlet": "연합뉴스 · 국제",
+          "category": "전쟁·지정학",
+          "published": "2026-12-18T00:23:06Z",
+          "description": "(서울=연합뉴스) 정주호 기자 = 미국의 인공지능(AI) 칩 공급 차단 여파로 중국 빅테크가 삼성전자·SK하이닉스와 맺은 메모리 장기계약의 구매..."
+        },
+        {
+          "title": "마이크론, 2028년까지 공급 부족 전망…HBM 내년 완판(종합)",
+          "link": "https://www.yna.co.kr/view/AKR20261218016751009",
+          "outlet": "연합뉴스 · 국제",
+          "category": "전쟁·지정학",
+          "published": "2026-12-17T23:29:48Z",
+          "description": "(서울=연합뉴스) 정주호 기자 = 미국 최대 메모리 반도체 업체 마이크론이 17일(현지시간) 인공지능(AI) 데이터센터용 메모리 수요 급증에 힘..."
+        },
+        {
+          "title": "마이크론 매출 366%↑ 역대 최대…\"내년 HBM 완판\"",
+          "link": "https://www.yna.co.kr/view/AKR20261218016700009",
+          "outlet": "연합뉴스 · 국제",
+          "category": "전쟁·지정학",
+          "published": "2026-12-17T22:06:22Z",
+          "description": "(서울=연합뉴스) 정주호 기자 = 미국 최대 메모리 반도체 업체 마이크론이 17일(현지시간) 인공지능(AI) 데이터센터용 메모리 수요 급증에 힘..."
+        },
+        {
+          "title": "中외교부, 한국인 기술자 징역 8년에 \"법에 따라 위법행위 처리\"",
+          "link": "https://www.yna.co.kr/view/AKR20261217154400083",
+          "outlet": "연합뉴스 · 국제",
+          "category": "전쟁·지정학",
+          "published": "2026-12-17T07:26:18Z",
+          "description": "(베이징=연합뉴스) 한종구 특파원 = 중국 외교부는 반간첩법 위반 혐의로 기소된 삼성전자 출신 한국인 기술자가 징역 8년을 선고받은 데 대해 법..."
+        },
+        {
+          "title": "\"중국군, 비밀 기지에 엔비디아칩 배치 시도\"…군사 목적 가능성",
+          "link": "https://www.yna.co.kr/view/AKR20261217092900009",
+          "outlet": "연합뉴스 · 국제",
+          "category": "전쟁·지정학",
+          "published": "2026-12-17T02:46:36Z",
+          "description": "(서울=연합뉴스) 곽민서 기자 = 중국군이 자국 내 비밀 공군기지에 엔비디아의 첨단 반도체 칩을 배치하려 한 정황이 파악됐다고 16일(현지시간)..."
+        },
+        {
+          "title": "ECB 올해 세번째 금리 인상…\"2029년에야 물가 목표 도달\"(종합2보)",
+          "link": "https://www.yna.co.kr/view/AKR20261217189253082",
+          "outlet": "연합뉴스 · 국제",
+          "category": "전쟁·지정학",
+          "published": "2026-12-17T16:58:04Z",
+          "description": "(베를린=연합뉴스) 김계연 특파원 = 미국 연방준비제도(Fed)에 이어 유럽중앙은행(ECB)도 정책금리를 인상했다."
+        },
+        {
+          "title": "美연은 총재들 잇단 인플레 경고…\"내년 금리 몇차례 더 올려야\"",
+          "link": "https://www.yna.co.kr/view/AKR20261218002400072",
+          "outlet": "연합뉴스 · 국제",
+          "category": "전쟁·지정학",
+          "published": "2026-12-17T16:30:22Z",
+          "description": "(뉴욕=연합뉴스) 임수정 특파원 = 미국 연방준비은행(연은) 총재들이 17일(현지시간) 인플레이션 장기화 위험을 잇달아 경고했다."
+        },
+        {
+          "title": "ECB 올해 세번째 금리 인상…\"2029년에야 물가 목표 도달\"(종합)",
+          "link": "https://www.yna.co.kr/view/AKR20261217189252082",
+          "outlet": "연합뉴스 · 국제",
+          "category": "전쟁·지정학",
+          "published": "2026-12-17T14:37:11Z",
+          "description": "(베를린=연합뉴스) 김계연 특파원 = 미국 연방준비제도(Fed)에 이어 유럽중앙은행(ECB)도 정책금리를 인상했다."
+        },
+        {
+          "title": "美상무 \"국가안보에 미온적 아냐\"…中 수출통제 부실 비판 반박",
+          "link": "https://www.yna.co.kr/view/AKR20261217191600071",
+          "outlet": "연합뉴스 · 국제",
+          "category": "전쟁·지정학",
+          "published": "2026-12-17T14:34:50Z",
+          "description": "(워싱턴=연합뉴스) 이유미 특파원 = 엔비디아의 첨단 인공지능(AI) 반도체 중국 유출 논란과 관련해 의회 청문회에 출석한 하워드 러트닉 미국 ..."
+        },
+        {
+          "title": "[속보] 美상무, 반도체 中유출 의혹 앨리스 황에 \"곧 기소될 것\"",
+          "link": "https://www.yna.co.kr/view/AKR20261217191800071",
+          "outlet": "연합뉴스 · 국제",
+          "category": "전쟁·지정학",
+          "published": "2026-12-17T14:30:29Z",
+          "description": "("
+        }
+      ],
+      "매크로·공시": [
+        {
+          "title": "연준의 금리 인상과 미국채 금리 하락의 의미 - 치과신문",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1aVHlRSjRJTXJaR2V5bHBQbjNJdXlYb0EwUkNPb1BIdXp3ZWdGakwyN1ByMlBHMnlHTnVSeDJqT2ZwOXk5VkxoRGdfOE1oSWxIWmdHc2RUOS1GbllRM19WMEVPQnJldw?oc=5",
+          "outlet": "국채금리 키워드 예시",
+          "category": "매크로·공시",
+          "published": "2026-12-17T03:39:26Z",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE1aVHlRSjRJTXJaR2V5bHBQbjNJdXlYb0EwUkNPb1BIdXp3ZWdGakwyN1ByMlBHMnlHTnVSeDJqT2ZwOXk5VkxoRGdfOE1oSWxIWmdHc2RUOS1GbllRM19WMEVPQnJldw?oc=5\" target=\"_blank\">연준의 금리 인상과 미국채 금리 하락의 의미</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">치과신문</font>"
+        },
+        {
+          "title": "미국 연준(Fed), 1월 금리 인상 가능성 80.4%…10년물 국채금리 4.91%까지 상승 - 제민일보",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9NV05PdXRrSUpfYVNmbmUycmpCZWhfWXBBM25KdHdTR0k0ay1OekpPRHdIZjliakhLT1Zzb0VhSEVzSENFZHNsM1lsTXl5b1FoM05nY2dwZ0dFTEM2NGZUeUdQZjRUSEE?oc=5",
+          "outlet": "국채금리 키워드 예시",
+          "category": "매크로·공시",
+          "published": "2026-12-17T16:20:19Z",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9NV05PdXRrSUpfYVNmbmUycmpCZWhfWXBBM25KdHdTR0k0ay1OekpPRHdIZjliakhLT1Zzb0VhSEVzSENFZHNsM1lsTXl5b1FoM05nY2dwZ0dFTEM2NGZUeUdQZjRUSEE?oc=5\" target=\"_blank\">미국 연준(Fed), 1월 금리 인상 가능성 80.4%…10년물 국채금리 4.91%까지 상승</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">제민일보</font>"
+        },
+        {
+          "title": "[뉴욕환시] 금리보다 '반도체'…필리지수 급등에 달러 약세 - KB Think",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5OaW16S1o2SXVlYTZzb3BuX0lyTW9MelpPMS1yOVV2MmhDQmlTaEdlbC1OUC1fR3JzMUhYT1V4TVVRLVpYT1pMWW1vNW82dGdZU2V5Qm14cU9fTmNOOFZyMmFrUk1RRHh1QkNGS3FZU2dMQQ?oc=5",
+          "outlet": "국채금리 키워드 예시",
+          "category": "매크로·공시",
+          "published": "2026-12-17T21:31:58Z",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE5OaW16S1o2SXVlYTZzb3BuX0lyTW9MelpPMS1yOVV2MmhDQmlTaEdlbC1OUC1fR3JzMUhYT1V4TVVRLVpYT1pMWW1vNW82dGdZU2V5Qm14cU9fTmNOOFZyMmFrUk1RRHh1QkNGS3FZU2dMQQ?oc=5\" target=\"_blank\">[뉴욕환시] 금리보다 '반도체'…필리지수 급등에 달러 약세</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">KB Think</font>"
+        },
+        {
+          "title": "[뉴욕환시] 금리보다 '반도체'…필리지수 급등에 달러 약세 - 연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1SZDdjQ0szQWY3cXp6RFJJV0U3QVk0NVhRREtXRGZMUUdPeWp2aW5mQXVlVnh6cDNkbGt1R1Axa1N3WlV1RDJLOEpmQ3lQaUJjOTFETjFOd3Rzdmh5RHBIaWM1d2JycDRkdk5kRmViYTI?oc=5",
+          "outlet": "국채금리 키워드 예시",
+          "category": "매크로·공시",
+          "published": "2026-12-17T23:32:07Z",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE1SZDdjQ0szQWY3cXp6RFJJV0U3QVk0NVhRREtXRGZMUUdPeWp2aW5mQXVlVnh6cDNkbGt1R1Axa1N3WlV1RDJLOEpmQ3lQaUJjOTFETjFOd3Rzdmh5RHBIaWM1d2JycDRkdk5kRmViYTI?oc=5\" target=\"_blank\">[뉴욕환시] 금리보다 '반도체'…필리지수 급등에 달러 약세</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">연합인포맥스</font>"
+        },
+        {
+          "title": "유가·금리 악재에도 AI 반도체 랠리...월가는 '신중론' - YTN",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAxYVB1SVJxM0g2LW5YbTVKREsta3FBSGw0Wm9fLVl2X000UDFVNzdWLWx1c1hJRXRxc3gzb1VvdzQzYlpvQVV0RnJ3V2dyQk1BeUY5dkNQQVA4SFYyYnc?oc=5",
+          "outlet": "국채금리 키워드 예시",
+          "category": "매크로·공시",
+          "published": "2026-12-18T00:49:00Z",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTFAxYVB1SVJxM0g2LW5YbTVKREsta3FBSGw0Wm9fLVl2X000UDFVNzdWLWx1c1hJRXRxc3gzb1VvdzQzYlpvQVV0RnJ3V2dyQk1BeUY5dkNQQVA4SFYyYnc?oc=5\" target=\"_blank\">유가·금리 악재에도 AI 반도체 랠리...월가는 '신중론'</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">YTN</font>"
+        },
+        {
+          "title": "국고채 금리 일제히 상승…美 금리 반등·유가 상승(종합) - 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9GN2pFWkJYWWhITV8zaUIxR2hsU21TaW1ZVUdJZWxwZ1Z5UU9WQ1VkcGdUWlNIcUFwelkydmtoUTFWZWdKdTRzYWZUX2pVc3NIdUJMbEZmWUhJN1k?oc=5",
+          "outlet": "국채금리 키워드 예시",
+          "category": "매크로·공시",
+          "published": "2026-12-17T07:48:08Z",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE9GN2pFWkJYWWhITV8zaUIxR2hsU21TaW1ZVUdJZWxwZ1Z5UU9WQ1VkcGdUWlNIcUFwelkydmtoUTFWZWdKdTRzYWZUX2pVc3NIdUJMbEZmWUhJN1k?oc=5\" target=\"_blank\">국고채 금리 일제히 상승…美 금리 반등·유가 상승(종합)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">연합뉴스</font>"
+        },
+        {
+          "title": "ECB·영란은행 금리 인상 앞두고 유로존 국채 금리 보합 - Investing.com 한국어",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5meWdZbkU1OGdLV29WRTZaUHk2allUOUtfdnl3OXJKQUo3ZVpWVVNJRGZINmRKY1VaZl9iM0gwTHF5RzFhVXY2YUppbk96T0lwYzIwYjVMMEhlRXl4cktybW5nTXFyRXM?oc=5",
+          "outlet": "국채금리 키워드 예시",
+          "category": "매크로·공시",
+          "published": "2026-12-17T09:12:00Z",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5meWdZbkU1OGdLV29WRTZaUHk2allUOUtfdnl3OXJKQUo3ZVpWVVNJRGZINmRKY1VaZl9iM0gwTHF5RzFhVXY2YUppbk96T0lwYzIwYjVMMEhlRXl4cktybW5nTXFyRXM?oc=5\" target=\"_blank\">ECB·영란은행 금리 인상 앞두고 유로존 국채 금리 보합</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Investing.com 한국어</font>"
+        },
+        {
+          "title": "대신증권 \"한·미 국채 수익률곡선 평탄화, 경기침체 신호 아냐\" - 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GSjBvSjRBWVBtbDhQZm9SSGxKbVBwY1psd0JZV241ZFFCUkZtZlk3Zl9TSk5peF9xMVhBaFZWUFJuZkpWS1VRQkhUTl85dng4VDZrdlI0QzRwWUXSAWBBVV95cUxNUXlHTWtCcGdUazNDMGtUMEM4bTVYa2g2TTJOdFFTMjdacEE0WWpCT1JaV2FqUS1vMnE2TmZIZE84VGF2RXptYWlDSFlFMjZodWdFY2RwdGliRzk2bG85MHc?oc=5",
+          "outlet": "국채금리 키워드 예시",
+          "category": "매크로·공시",
+          "published": "2026-12-16T23:48:25Z",
+          "description": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GSjBvSjRBWVBtbDhQZm9SSGxKbVBwY1psd0JZV241ZFFCUkZtZlk3Zl9TSk5peF9xMVhBaFZWUFJuZkpWS1VRQkhUTl85dng4VDZrdlI0QzRwWUXSAWBBVV95cUxNUXlHTWtCcGdUazNDMGtUMEM4bTVYa2g2TTJOdFFTMjdacEE0WWpCT1JaV2FqUS1vMnE2TmZIZE84VGF2RXptYWlDSFlFMjZodWdFY2RwdGliRzk2bG85MHc?oc=5\" target=\"_blank\">대신증권 \"한·미 국채 수익률곡선 평탄화, 경기침체 신호 아냐\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">연합뉴스</font></li><li><a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxNNVBsSjZQUmF3N3g0cmFCY3hicksxYUNVWk1QZDJhODBhUE9KdUZhZnlDVTA5ei1zTnZONy1kT1NvNG9HejdGUUYzbzl6QVJ5ODhmUGJFcU5rSEdMNnNhS0VVM283S1ZEeXJDc1N2Q0t5QkVJeXI2dmRLaFB3N2R4cw?oc=5\" target=\"_blank\">6년 손실 끝나나…'5% 美국채'에 월가 돈 몰린다</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">이데일리</font></li><li><a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxQbnNMTWl6c3hmMTdsbFdzUG1XMlJ5REhzYnBPUWV4Rl81TXB2TE1jSElQN1FFX2tEQjlRQldoRlNJMmxacmxWd05TaHpNRWk2YW1KR1lpdHpWcFVmNzJZLS1RWnpsRFFCdzhWc3BvMi1LNC1od0VfelppdW94dDZUeDFlRUxkLWFEOEgtRnZxdlY?oc=5\" target=\"_blank\">골드만삭스가 국채를 다시 본 이유, 실질금리 2.78%가 말해주는 것</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">네이버 프리미엄콘텐츠</font></li></ol>"
+        },
+        {
+          "title": "10년 국채선물 반빅 하락…증시 강세·美 금리 참고 - 연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9leUl2V3RCZ1FYR2NJc2VUWEJ1dTY3NUZFXzNsUHNEdjl0SlhvRzh2emFlVmo4dTNEbVN4RWpscXlwQWN6c1Z5SGtKb2swRTVuQnpTc295OEtiajF3WUZkcHUwTnQ0OGU1dHJtUEtkak3SAXRBVV95cUxQZXdfZnZ3cmRfNFZWSnlKdVRLVTJxV0xqcDBqUlVtcFJzUG95VFRnQnRkNFNzN3BTSXctem1fMExCUkVIOG0yUFZDNW93R1Z3NUFfa0RrREpXcjMyLUNtSzBTNmJ1VERRZm5WRGdNdkY5MVV6eQ?oc=5",
+          "outlet": "국채금리 키워드 예시",
+          "category": "매크로·공시",
+          "published": "2026-12-17T02:09:16Z",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE9leUl2V3RCZ1FYR2NJc2VUWEJ1dTY3NUZFXzNsUHNEdjl0SlhvRzh2emFlVmo4dTNEbVN4RWpscXlwQWN6c1Z5SGtKb2swRTVuQnpTc295OEtiajF3WUZkcHUwTnQ0OGU1dHJtUEtkak3SAXRBVV95cUxQZXdfZnZ3cmRfNFZWSnlKdVRLVTJxV0xqcDBqUlVtcFJzUG95VFRnQnRkNFNzN3BTSXctem1fMExCUkVIOG0yUFZDNW93R1Z3NUFfa0RrREpXcjMyLUNtSzBTNmJ1VERRZm5WRGdNdkY5MVV6eQ?oc=5\" target=\"_blank\">10년 국채선물 반빅 하락…증시 강세·美 금리 참고</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">연합인포맥스</font>"
+        },
+        {
+          "title": "美 우량 회사채 금리 내렸는데…국채 대비 '웃돈'은 19개월 만에 최고 - 뉴시스",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5jMkYycGhCYjRFMm9oNWhZb29tVGNhT1lDWFBzMFdSY0F4RjNfMzRVRUNLNlhJWHZXb20tSUdUZzlia1Jfb2Z3UnE1TnBvX202LWZfbzh5QUt6bllPU2JyU9IBeEFVX3lxTFBMUkR3aG5RRmZoX1hiOVpFZHZaTm1GWGZzYU1vdUNjN0pCS29wckZ3bEdPYzlkMEt2TVRMUHBHMWU4Sm9NS2hpQ1FWa2Y5OHRweFJucXI5M2RxZEhPMjJEYTRGcXB4QU0zckhUSDRUbG5pWERlcDNwVg?oc=5",
+          "outlet": "국채금리 키워드 예시",
+          "category": "매크로·공시",
+          "published": "2026-12-17T06:42:07Z",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE5jMkYycGhCYjRFMm9oNWhZb29tVGNhT1lDWFBzMFdSY0F4RjNfMzRVRUNLNlhJWHZXb20tSUdUZzlia1Jfb2Z3UnE1TnBvX202LWZfbzh5QUt6bllPU2JyU9IBeEFVX3lxTFBMUkR3aG5RRmZoX1hiOVpFZHZaTm1GWGZzYU1vdUNjN0pCS29wckZ3bEdPYzlkMEt2TVRMUHBHMWU4Sm9NS2hpQ1FWa2Y5OHRweFJucXI5M2RxZEhPMjJEYTRGcXB4QU0zckhUSDRUbG5pWERlcDNwVg?oc=5\" target=\"_blank\">美 우량 회사채 금리 내렸는데…국채 대비 '웃돈'은 19개월 만에 최고</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴시스</font>"
+        },
+        {
+          "title": "국고채 금리 일제히 상승…美 금리 반등·유가 상승(종합) - 매일경제 마켓",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1uaVp0LWFkQlV2Z1MzQVZWTHFYWEs5eHNOQ05pSllHSjJEZHkyZW1HX0hmXzk1RFc1eU5aQnFia3dXSlBqQUNSOEc2ZzNiNFJmTXc?oc=5",
+          "outlet": "국채금리 키워드 예시",
+          "category": "매크로·공시",
+          "published": "2026-12-17T07:48:08Z",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE1uaVp0LWFkQlV2Z1MzQVZWTHFYWEs5eHNOQ05pSllHSjJEZHkyZW1HX0hmXzk1RFc1eU5aQnFia3dXSlBqQUNSOEc2ZzNiNFJmTXc?oc=5\" target=\"_blank\">국고채 금리 일제히 상승…美 금리 반등·유가 상승(종합)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">매일경제 마켓</font>"
+        },
+        {
+          "title": "국고채 금리 일제히 상승…美 국채·유가 상승에 장기물 약세 - 산경투데이",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE85QTZDM2p3VDVYaV9wazVhTW9UWFNMNzRDUC1YaU1SODhqSXNiQ0R4dlNHRGhOdUU0Y2tfNTlSd1ZVZEpULW9hWkFPWWg5UlhXb2k0eEdHTnA3T01fcXhWam5qMUlSRGpwZ05ibWNDMFHSAXRBVV95cUxNbG1NcXRaQXF6V0FRc243SW5tVVRxWkdQZThoQVR5dld6cS0tV1cwUlptTlNQQVFFc21qSzhYd05OaGxFSW01R2xPVEw1aDh5WHJvSDhCcjMtQ3llemlfRUxMd2k4TUx6VThkVXlvdEJ1QnJkVg?oc=5",
+          "outlet": "국채금리 키워드 예시",
+          "category": "매크로·공시",
+          "published": "2026-12-17T08:05:21Z",
+          "description": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE85QTZDM2p3VDVYaV9wazVhTW9UWFNMNzRDUC1YaU1SODhqSXNiQ0R4dlNHRGhOdUU0Y2tfNTlSd1ZVZEpULW9hWkFPWWg5UlhXb2k0eEdHTnA3T01fcXhWam5qMUlSRGpwZ05ibWNDMFHSAXRBVV95cUxNbG1NcXRaQXF6V0FRc243SW5tVVRxWkdQZThoQVR5dld6cS0tV1cwUlptTlNQQVFFc21qSzhYd05OaGxFSW01R2xPVEw1aDh5WHJvSDhCcjMtQ3llemlfRUxMd2k4TUx6VThkVXlvdEJ1QnJkVg?oc=5\" target=\"_blank\">국고채 금리 일제히 상승…美 국채·유가 상승에 장기물 약세</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">산경투데이</font>"
+        }
+      ],
+      "미국 증시": [
+        {
+          "title": "Nike is set to report earnings after the bell. Here's what to expect",
+          "link": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
+          "outlet": "CNBC · Earnings",
+          "category": "미국 증시",
+          "published": "2026-12-17T17:00:01Z",
+          "description": "Nike is expected to report its fiscal second-quarter earnings on Thursday as it tries to prove to investors that it's rightsizing its business."
+        },
+        {
+          "title": "Micron beats on earnings as revenue more than quadruples",
+          "link": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
+          "outlet": "CNBC · Earnings",
+          "category": "미국 증시",
+          "published": "2026-12-17T21:29:23Z",
+          "description": "Micron is in the midst of a growth surge due to AI demand and price hikes for memory."
+        },
+        {
+          "title": "U.S. stock futures fall; Micron slides past upbeat earnings",
+          "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-fall-micron-slides-past-upbeat-earnings-5093970",
+          "outlet": "Investing.com · US Stock Market",
+          "category": "미국 증시",
+          "published": "2026-12-18T00:42:52Z",
+          "description": ""
+        },
+        {
+          "title": "Small businesses are betting against their own losses. Here’s how it could pay off",
+          "link": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
+          "outlet": "CNBC · Finance",
+          "category": "미국 증시",
+          "published": "2026-12-17T05:07:40Z",
+          "description": "Small businesses are increasingly using prediction markets to hedge operating risks, but low liquidity, wide spreads and basis risk can limit the upsides."
+        },
+        {
+          "title": "Modi’s mega trade deals could turn India into a $2 trillion export powerhouse",
+          "link": "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html",
+          "outlet": "CNBC · Economy",
+          "category": "미국 증시",
+          "published": "2026-12-17T08:56:23Z",
+          "description": "New Delhi has been aggressively working to pivot the Indian economy toward exports, diversifying it from domestic consumption-led growth."
+        },
+        {
+          "title": "Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
+          "link": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
+          "outlet": "CNBC · Economy",
+          "category": "미국 증시",
+          "published": "2026-12-17T03:52:12Z",
+          "description": "The increase missed median expectations of 51.1% from economists polled by Reuters, and was down from the multi-decade record of 79.8% in October."
+        },
+        {
+          "title": "ExxonMobil invests $14.5 billion in Papua New Guinea as the country eyes Asian energy market",
+          "link": "https://www.cnbc.com/2026/12/17/exxonmobil-papua-new-guinea-lng-asia.html",
+          "outlet": "CNBC · Energy",
+          "category": "미국 증시",
+          "published": "2026-12-17T08:01:06Z",
+          "description": "Papua New Guinea aims to nearly double LNG output as ExxonMobil and its partners move ahead with a project geared toward Asian markets."
+        },
+        {
+          "title": "Novo says Wegovy injection lowers BMI and obesity rates in children in trial",
+          "link": "https://www.cnbc.com/2026/11/16/novo-wegovy-obesity-children-trial.html",
+          "outlet": "CNBC · Health Care",
+          "category": "미국 증시",
+          "published": "2026-11-16T15:00:01Z",
+          "description": "Wegovy is already approved to treat obesity in children ages 12 and older, but there are currently no approved medications for those under 12."
+        },
+        {
+          "title": "European shares jump to snap 5-day slide as countdown begins to ECB, BoE hikes",
+          "link": "https://www.investing.com/news/stock-market-news/european-shares-jump-to-snap-5day-slide-as-countdown-begins-to-ecb-boe-hikes-5091795",
+          "outlet": "Investing.com · US Stock Market",
+          "category": "미국 증시",
+          "published": "2026-12-17T10:35:24Z",
+          "description": ""
+        },
+        {
+          "title": "India stocks higher at close of trade; Nifty 50 up 0.01%",
+          "link": "https://www.investing.com/news/stock-market-news/india-stocks-higher-at-close-of-trade-nifty-50-up-001-5092052",
+          "outlet": "Investing.com · US Stock Market",
+          "category": "미국 증시",
+          "published": "2026-12-17T10:30:05Z",
+          "description": ""
+        },
+        {
+          "title": "Bessent: U.S. won’t sell China AI chips more advanced than Nvidia’s H200",
+          "link": "https://www.investing.com/news/stock-market-news/bessent-us-wont-sell-china-ai-chips-more-advanced-than-nvidias-h200-5092051",
+          "outlet": "Investing.com · US Stock Market",
+          "category": "미국 증시",
+          "published": "2026-12-17T10:27:54Z",
+          "description": ""
+        },
+        {
+          "title": "Top Democrat probes whether DOJ, FBI shielded Nvidia CEO in chip-smuggling case",
+          "link": "https://www.investing.com/news/stock-market-news/top-democrat-probes-whether-doj-fbi-shielded-nvidia-ceo-in-chipsmuggling-case-5091980",
+          "outlet": "Investing.com · US Stock Market",
+          "category": "미국 증시",
+          "published": "2026-12-17T10:25:08Z",
+          "description": ""
         }
       ]
     }
