@@ -1,1 +1,930 @@
-[]
+[
+  {
+    "title": "“삼전 배당 받으려면 월요일이 마지막”…연말 배당주 투자법[이런국장 저런주식]",
+    "link": "https://www.sedaily.com/article/20130822",
+    "outlet": "서울경제 · 마켓시그널",
+    "category": "국내 증시",
+    "published": "2026-12-25T04:00:05Z",
+    "description": ""
+  },
+  {
+    "title": "엔비디아 팔더니 또 돈 냄새 맡았나 “상당한 규모” 매수…‘빅쇼트’ 주인공이 꽂힌 종목",
+    "link": "https://www.sedaily.com/article/20131032",
+    "outlet": "서울경제 · 마켓시그널",
+    "category": "국내 증시",
+    "published": "2026-12-25T00:39:05Z",
+    "description": ""
+  },
+  {
+    "title": "TS인베, ‘아늑 에디션 서울 동대문’ 호텔에 278억 투자 [시그널]",
+    "link": "https://www.sedaily.com/article/20131017",
+    "outlet": "서울경제 · 마켓시그널",
+    "category": "국내 증시",
+    "published": "2026-12-25T00:00:05Z",
+    "description": ""
+  },
+  {
+    "title": "매장 늘고 사람 줄고…키오스크의 그늘",
+    "link": "https://www.sedaily.com/article/20131052",
+    "outlet": "서울경제 · 경제",
+    "category": "국내 증시",
+    "published": "2026-12-25T04:00:05Z",
+    "description": ""
+  },
+  {
+    "title": "K뷰티 수출 150억달러 돌파 전망…화장품 업계 M&A 열풍",
+    "link": "https://www.sedaily.com/article/20131038",
+    "outlet": "서울경제 · 경제",
+    "category": "국내 증시",
+    "published": "2026-12-25T02:00:05Z",
+    "description": ""
+  },
+  {
+    "title": "스페이스X, 내년 엔비디아 칩 2500억 달러 구매 전망…최대 고객 부상",
+    "link": "https://www.sedaily.com/article/20131039",
+    "outlet": "서울경제 · 경제",
+    "category": "국내 증시",
+    "published": "2026-12-25T02:00:05Z",
+    "description": ""
+  },
+  {
+    "title": "SK하이닉스, 내년 AI·반도체 펀드에 100억 달러 출자",
+    "link": "https://www.sedaily.com/article/20131040",
+    "outlet": "서울경제 · 경제",
+    "category": "국내 증시",
+    "published": "2026-12-25T02:00:05Z",
+    "description": ""
+  },
+  {
+    "title": "중앙은행 독립성 논란에 등급 깎은 MSCI…韓 선진국 지수 편입 복병",
+    "link": "https://www.sedaily.com/article/20131028",
+    "outlet": "서울경제 · 경제",
+    "category": "국내 증시",
+    "published": "2026-12-25T00:00:05Z",
+    "description": ""
+  },
+  {
+    "title": "비트코인, 크리스마스 5% 반등...‘산타 랠리’ 이어질까",
+    "link": "https://www.sedaily.com/article/20131056",
+    "outlet": "서울경제 · 금융",
+    "category": "국내 증시",
+    "published": "2026-12-25T04:00:05Z",
+    "description": ""
+  },
+  {
+    "title": "금융위 이어 한은·예보마저 현장 떠나라니…위기는 누가 대응하나요",
+    "link": "https://www.sedaily.com/article/20130992",
+    "outlet": "서울경제 · 금융",
+    "category": "국내 증시",
+    "published": "2026-12-25T00:00:05Z",
+    "description": ""
+  },
+  {
+    "title": "美 규제에 SK하이닉스 떠난 뉴욕…13일 만에 마이크론이 깃발 꽂았다[biz-플러스]",
+    "link": "https://www.sedaily.com/article/20130820",
+    "outlet": "서울경제 · 기업",
+    "category": "국내 증시",
+    "published": "2026-12-25T04:00:05Z",
+    "description": ""
+  },
+  {
+    "title": "“금리인상·자금부담” vs “AI 수요 과소평가”…빅테크 AI 투자 엇갈리는 전망",
+    "link": "https://www.sedaily.com/article/20131058",
+    "outlet": "서울경제 · 기업",
+    "category": "국내 증시",
+    "published": "2026-12-25T03:01:02Z",
+    "description": ""
+  },
+  {
+    "title": "“정말 맛있다” 한국인도 몰랐던 안성탕면 조리법…‘이것’ 반 캔 넣었더니 대만서 난리",
+    "link": "https://www.sedaily.com/article/20131053",
+    "outlet": "서울경제 · 기업",
+    "category": "국내 증시",
+    "published": "2026-12-25T02:14:19Z",
+    "description": ""
+  },
+  {
+    "title": "카카오, 이모티콘 교환장터에 100만 명 참여…유망 IP 육성 ‘속도’",
+    "link": "https://www.sedaily.com/article/20131011",
+    "outlet": "서울경제 · 기업",
+    "category": "국내 증시",
+    "published": "2026-12-25T02:00:05Z",
+    "description": ""
+  },
+  {
+    "title": "먹다 남은 크리스마스 케이크 어쩌지?…“절대 종이상자째 보관하지 마세요”",
+    "link": "https://www.sedaily.com/article/20131050",
+    "outlet": "서울경제 · 기업",
+    "category": "국내 증시",
+    "published": "2026-12-25T01:42:59Z",
+    "description": ""
+  },
+  {
+    "title": "스마트링 시장 67% 성장…삼성 ‘갤럭시링2’ 나오나",
+    "link": "https://www.sedaily.com/article/20131049",
+    "outlet": "서울경제 · 기업",
+    "category": "국내 증시",
+    "published": "2026-12-25T01:36:46Z",
+    "description": ""
+  },
+  {
+    "title": "1호 등록 78년 만에… 300만번째 특허 영광 쥔 주인공은?",
+    "link": "https://www.sedaily.com/article/20130900",
+    "outlet": "서울경제 · 기업",
+    "category": "국내 증시",
+    "published": "2026-12-25T01:00:05Z",
+    "description": ""
+  },
+  {
+    "title": "“여보, 이번 크리스마스 선물 패스할까”…요즘 대세는 셀프 기프팅",
+    "link": "https://www.sedaily.com/article/20131031",
+    "outlet": "서울경제 · 기업",
+    "category": "국내 증시",
+    "published": "2026-12-25T00:37:22Z",
+    "description": ""
+  },
+  {
+    "title": "한겨울에 야외 아울렛이 웃었다…포근한 날씨에 가족객 ‘북적’",
+    "link": "https://www.sedaily.com/article/20131003",
+    "outlet": "서울경제 · 기업",
+    "category": "국내 증시",
+    "published": "2026-12-25T00:33:05Z",
+    "description": ""
+  },
+  {
+    "title": "‘해양방산 50년’ HD현대重, 글로벌 함정 명가 도약 전략은[biz-플러스]",
+    "link": "https://www.sedaily.com/article/20130844",
+    "outlet": "서울경제 · 기업",
+    "category": "국내 증시",
+    "published": "2026-12-25T00:00:05Z",
+    "description": ""
+  },
+  {
+    "title": "[연합뉴스 이 시각 헤드라인] - 10:30",
+    "link": "https://www.yna.co.kr/view/AKR20261225023200011",
+    "outlet": "연합뉴스 · 경제",
+    "category": "국내 증시",
+    "published": "2026-12-25T01:30:00Z",
+    "description": "■ 조 대법원장, 직접 헌재 변론 나서나…29일 첫 변론준비기일"
+  },
+  {
+    "title": "HUG, 부정행위 방지경영시스템 인증…공기업 최초",
+    "link": "https://www.yna.co.kr/view/AKR20261223125300051",
+    "outlet": "연합뉴스 · 경제",
+    "category": "국내 증시",
+    "published": "2026-12-25T00:00:04Z",
+    "description": "(부산=연합뉴스) 오수희 기자 = 주택도시보증공사(HUG)는 공기업 최초로 국제표준화기구(ISO)의 &apos;부정행위 방지경영시스템(ISO 37003)..."
+  },
+  {
+    "title": "[경제스냅] 우리금융, 발달장애 미술가 특별전 '우리는 해, 함께 피는 시간'",
+    "link": "https://www.yna.co.kr/view/AKR20261224171300002",
+    "outlet": "연합뉴스 · 경제",
+    "category": "국내 증시",
+    "published": "2026-12-25T00:00:00Z",
+    "description": "▲ 우리금융미래재단은 오는 31일까지 서울 서초구 예술의전당 음악당 지하 1층 심포니홀에서 발달장애 미술가 특별전 &apos;우리는 해, 함께 피는 시간..."
+  },
+  {
+    "title": "올해 달러 7.9% 뛰었다…4년만 최대 상승률 눈앞",
+    "link": "https://www.yna.co.kr/view/AKR20261225016900009",
+    "outlet": "연합뉴스 · 경제",
+    "category": "국내 증시",
+    "published": "2026-12-24T23:59:42Z",
+    "description": "(서울=연합뉴스) 정주호 기자 = 미국 달러화가 연방준비제도(Fed·연준)의 추가 금리 인상 전망에 힘입어 2022년 이후 최대 연간 상승률 기..."
+  },
+  {
+    "title": "코스피 3100조원 증발... 피눈물 개미들에게 산타는 올까? - 조선일보",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQnRReHdWMC04OUtMZTBhZnJjckdtbDYwMHl3QW1ueU9EV0FVU1lISzI2UWNZbjBvUjdRb3dIR3RRbXJGQnVMVmhWZnZuUDYtQU51TjdfZVlzX3ZpOHJrRmZ1bktlTEpBUzVLbXpXX3pQTTFGSkZiQ29SblpkOEdKNDdkOW5XSkdqdlVv?oc=5",
+    "outlet": "코스피 종합 키워드 예시",
+    "category": "국내 증시",
+    "published": "2026-12-25T01:55:00Z",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQnRReHdWMC04OUtMZTBhZnJjckdtbDYwMHl3QW1ueU9EV0FVU1lISzI2UWNZbjBvUjdRb3dIR3RRbXJGQnVMVmhWZnZuUDYtQU51TjdfZVlzX3ZpOHJrRmZ1bktlTEpBUzVLbXpXX3pQTTFGSkZiQ29SblpkOEdKNDdkOW5XSkdqdlVv?oc=5\" target=\"_blank\">코스피 3100조원 증발... 피눈물 개미들에게 산타는 올까?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">조선일보</font>"
+  },
+  {
+    "title": "증권사 올해 코스피 전망, 두 달도 안 돼 상단 뚫려…내년은 최고 9천 - KBS 뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1YV01MRmd0dzB1NEpjeFZNb0d6NkVicW5FcFBWZEJFSm5XMjRMYUVSaVIxcVl4TExJY0JPNzVEMWllVUtNSmpBTEd0UEQ5OEp5eF9tNDQ5amlUaGc?oc=5",
+    "outlet": "코스피 종합 키워드 예시",
+    "category": "국내 증시",
+    "published": "2026-12-25T01:26:00Z",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE1YV01MRmd0dzB1NEpjeFZNb0d6NkVicW5FcFBWZEJFSm5XMjRMYUVSaVIxcVl4TExJY0JPNzVEMWllVUtNSmpBTEd0UEQ5OEp5eF9tNDQ5amlUaGc?oc=5\" target=\"_blank\">증권사 올해 코스피 전망, 두 달도 안 돼 상단 뚫려…내년은 최고 9천</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">KBS 뉴스</font>"
+  },
+  {
+    "title": "“내년 코스피 8300 갈까”…한국투자증권, 26~27일 증시 전망 특집 방송 - 디지털데일리",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5sUXZsN1dBWnFGS1JQS2oxVXVmcktGVFdwQ1diMkR6VkNxZzAwd1p4ZlJpbml3VU51eldtbmN0NFlFaWJUYnNiSHp2WUR4YkpITzR2SnpHQXZhLS1FczF4eWpB?oc=5",
+    "outlet": "코스피 종합 키워드 예시",
+    "category": "국내 증시",
+    "published": "2026-12-24T07:56:10Z",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE5sUXZsN1dBWnFGS1JQS2oxVXVmcktGVFdwQ1diMkR6VkNxZzAwd1p4ZlJpbml3VU51eldtbmN0NFlFaWJUYnNiSHp2WUR4YkpITzR2SnpHQXZhLS1FczF4eWpB?oc=5\" target=\"_blank\">“내년 코스피 8300 갈까”…한국투자증권, 26~27일 증시 전망 특집 방송</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">디지털데일리</font>"
+  },
+  {
+    "title": "22일 코스피 2.21% 급락, 美 반도체 수출통제법이 현실로 - 네이버 프리미엄콘텐츠",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRHh4a0p2dk1DU3ktcjBmeXFkRzNzMktfaC04NUlSc0I2c1UyTUFxLVA0MnlYRVFsYUF3eFhKSUtCaDJvNzJpMDBiRHJIV0ozZFMtbWJ2Q2RCYUJNZHNORTFsWkZ0SWxlSVQ3YXA3Y1RlUFRYWWhEczRpWTB1MjczVA?oc=5",
+    "outlet": "코스피 종합 키워드 예시",
+    "category": "국내 증시",
+    "published": "2026-12-23T00:01:00Z",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxNRHh4a0p2dk1DU3ktcjBmeXFkRzNzMktfaC04NUlSc0I2c1UyTUFxLVA0MnlYRVFsYUF3eFhKSUtCaDJvNzJpMDBiRHJIV0ozZFMtbWJ2Q2RCYUJNZHNORTFsWkZ0SWxlSVQ3YXA3Y1RlUFRYWWhEczRpWTB1MjczVA?oc=5\" target=\"_blank\">22일 코스피 2.21% 급락, 美 반도체 수출통제법이 현실로</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">네이버 프리미엄콘텐츠</font>"
+  },
+  {
+    "title": "한 주에 한 번씩은 '출렁'…개미들 멀미 유발한 올해 코스피 - 뉴시스",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFByVDA2em5lSGYzOWlXN0tuOXctSFdUZG95cGJFNXdhby1fWklwSldBLUpJVW15TllkWlhGLVpNU0lpY1lzMDZxd2pBMXhpRjFlNGZabjNSRk14cXBIaDBNSNIBeEFVX3lxTE9oX2psUVpRRlRGQ2tRVk04TXgybHZiTVRxTnlTcjVsblVJd1RNaUM0Yms1ZGhuQUxaelRTV3c3YjFBbVJ5T1dUc0JYS1F2Mzg0NkxSLURzNElHYmJIMUJ3OUZETHhDQkF0cEZGRVQ4YUdPeF9kMDFQcA?oc=5",
+    "outlet": "코스피 종합 키워드 예시",
+    "category": "국내 증시",
+    "published": "2026-12-24T21:00:00Z",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTFByVDA2em5lSGYzOWlXN0tuOXctSFdUZG95cGJFNXdhby1fWklwSldBLUpJVW15TllkWlhGLVpNU0lpY1lzMDZxd2pBMXhpRjFlNGZabjNSRk14cXBIaDBNSNIBeEFVX3lxTE9oX2psUVpRRlRGQ2tRVk04TXgybHZiTVRxTnlTcjVsblVJd1RNaUM0Yms1ZGhuQUxaelRTV3c3YjFBbVJ5T1dUc0JYS1F2Mzg0NkxSLURzNElHYmJIMUJ3OUZETHhDQkF0cEZGRVQ4YUdPeF9kMDFQcA?oc=5\" target=\"_blank\">한 주에 한 번씩은 '출렁'…개미들 멀미 유발한 올해 코스피</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">뉴시스</font>"
+  },
+  {
+    "title": "코스피 9300대까지…증권가 전망 성적표 낙제 - 전남일보|진일보",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB1TGdmYUhiNlNuNG1jRDZwdTZVRE1QNEtFc2F6NDRvQVNkWEpTUE9NYmx5Y0U4M21pYi1XVGZZc1VaSWppWmgxeUxXRVh1cVc4THlqelBVTzlOYk9Va2FkU0d4U2NVY1hzOEhWeFIzYw?oc=5",
+    "outlet": "코스피 종합 키워드 예시",
+    "category": "국내 증시",
+    "published": "2026-12-25T01:50:00Z",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTFB1TGdmYUhiNlNuNG1jRDZwdTZVRE1QNEtFc2F6NDRvQVNkWEpTUE9NYmx5Y0U4M21pYi1XVGZZc1VaSWppWmgxeUxXRVh1cVc4THlqelBVTzlOYk9Va2FkU0d4U2NVY1hzOEhWeFIzYw?oc=5\" target=\"_blank\">코스피 9300대까지…증권가 전망 성적표 낙제</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">전남일보|진일보</font>"
+  },
+  {
+    "title": "올해도 빗나갔는데…증권가, 내년 코스피 최고 9000 전망 - 이코노미스트",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5aTVZTWHFyby0xSVVNaTdTM1gzQWMtSl9TUlBZY1FTOWd0b3NWNFZib3RtTWtZdHpJSE9kNG8xRUpVR1pBVlUwTkVlaERnZDR4ZnVmSS1KbmdhNTN5SWJYajFB?oc=5",
+    "outlet": "코스피 종합 키워드 예시",
+    "category": "국내 증시",
+    "published": "2026-12-25T01:27:00Z",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE5aTVZTWHFyby0xSVVNaTdTM1gzQWMtSl9TUlBZY1FTOWd0b3NWNFZib3RtTWtZdHpJSE9kNG8xRUpVR1pBVlUwTkVlaERnZDR4ZnVmSS1KbmdhNTN5SWJYajFB?oc=5\" target=\"_blank\">올해도 빗나갔는데…증권가, 내년 코스피 최고 9000 전망</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">이코노미스트</font>"
+  },
+  {
+    "title": "“코스피 1만 간다던 월가의 변심”…외국계 증권사 내년 전망 보니 - 매일경제",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBubWJ2NC0wNTExZFdWcXpvMXVlUEdYZGRLRHF0TVJuUk5mcVdQNnBUSnF4Nkw1UDVfOVl1d05lQXZOVUkxaEd1OXBUOVp6ejYtLWc?oc=5",
+    "outlet": "코스피 종합 키워드 예시",
+    "category": "국내 증시",
+    "published": "2026-12-25T00:46:13Z",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTFBubWJ2NC0wNTExZFdWcXpvMXVlUEdYZGRLRHF0TVJuUk5mcVdQNnBUSnF4Nkw1UDVfOVl1d05lQXZOVUkxaEd1OXBUOVp6ejYtLWc?oc=5\" target=\"_blank\">“코스피 1만 간다던 월가의 변심”…외국계 증권사 내년 전망 보니</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">매일경제</font>"
+  },
+  {
+    "title": "증권사 코스피 전망 줄줄이 빗나가…내년 최고 9,000선 제시 - 산경투데이",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE94UEFwSEtFdDBITjRnSXBybW9OSlJrOWFPVVktQy1iVV9pZGtEWkZ0SC1jRW91Q1dDeW5URF9mMUE0Z0I0a2pkMWU5VVRhQWU4aEhFcmU5dWM5YVNwbXY0aUpHU2o4WjNxaGFDem53dnbSAXRBVV95cUxOTlg3WXhSUV9GaUwydWFrYS0wOHJYcjA4dlBpSHZ0QXFpN0hmVTZ3MmkwVEUtZDJpUmVpTF9GNmNnbFplNngzbkJLeDVKaXB2eG5ZUkljUERjOVhNV3FJT1pfei0xeWJ5TUdhMkNtOWJrckFqRw?oc=5",
+    "outlet": "코스피 종합 키워드 예시",
+    "category": "국내 증시",
+    "published": "2026-12-25T03:10:15Z",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE94UEFwSEtFdDBITjRnSXBybW9OSlJrOWFPVVktQy1iVV9pZGtEWkZ0SC1jRW91Q1dDeW5URF9mMUE0Z0I0a2pkMWU5VVRhQWU4aEhFcmU5dWM5YVNwbXY0aUpHU2o4WjNxaGFDem53dnbSAXRBVV95cUxOTlg3WXhSUV9GaUwydWFrYS0wOHJYcjA4dlBpSHZ0QXFpN0hmVTZ3MmkwVEUtZDJpUmVpTF9GNmNnbFplNngzbkJLeDVKaXB2eG5ZUkljUERjOVhNV3FJT1pfei0xeWJ5TUdhMkNtOWJrckFqRw?oc=5\" target=\"_blank\">증권사 코스피 전망 줄줄이 빗나가…내년 최고 9,000선 제시</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">산경투데이</font>"
+  },
+  {
+    "title": "증권사 코스피 전망 줄줄이 빗나가...내년 4,300~9,000 제시 - M이코노미뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1iS00xWTgzcWxmdjI5VGJybTVJbTlfbDJPNUpRWGxfZW1DYzU0SUZKVU1oNXF3RWxrODc5aDlabWZ6VmdhQVRrWVl6ZHhoTGtrUUl3ODFmUUxUSGlIbDhCVEtJWExUaE0?oc=5",
+    "outlet": "코스피 종합 키워드 예시",
+    "category": "국내 증시",
+    "published": "2026-12-25T02:10:07Z",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1iS00xWTgzcWxmdjI5VGJybTVJbTlfbDJPNUpRWGxfZW1DYzU0SUZKVU1oNXF3RWxrODc5aDlabWZ6VmdhQVRrWVl6ZHhoTGtrUUl3ODFmUUxUSGlIbDhCVEtJWExUaE0?oc=5\" target=\"_blank\">증권사 코스피 전망 줄줄이 빗나가...내년 4,300~9,000 제시</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">M이코노미뉴스</font>"
+  },
+  {
+    "title": "반년 만에 42% 폭락한 코스피…증권가 “내년 최대 9000 간다” - 문화일보",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9pVWpFX2FWLXhTNEVJNmdFRkhDeHZiODNSN1FwbWpmMy1DRWZkWENYaXRBV2tRZjJvMkdNUEdiMkhaeDZaVDVTUjNUZ3hnajBS?oc=5",
+    "outlet": "코스피 종합 키워드 예시",
+    "category": "국내 증시",
+    "published": "2026-12-25T01:44:53Z",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTE9pVWpFX2FWLXhTNEVJNmdFRkhDeHZiODNSN1FwbWpmMy1DRWZkWENYaXRBV2tRZjJvMkdNUEdiMkhaeDZaVDVTUjNUZ3hnajBS?oc=5\" target=\"_blank\">반년 만에 42% 폭락한 코스피…증권가 “내년 최대 9000 간다”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">문화일보</font>"
+  },
+  {
+    "title": "외국계 IB, 내년 코스피 목표 7000~7500선으로 하향 - 블루밍비트",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE00LWdzNElETVRnWkEyd3lLcUtUdkQ5bnFkTkozRHFiYlF2LTV3a21hdzJKRXFjdW9TaHJaZlgtTUVHczk0QnBWXzlITDUzZFU4?oc=5",
+    "outlet": "코스피 종합 키워드 예시",
+    "category": "국내 증시",
+    "published": "2026-12-25T02:33:14Z",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTE00LWdzNElETVRnWkEyd3lLcUtUdkQ5bnFkTkozRHFiYlF2LTV3a21hdzJKRXFjdW9TaHJaZlgtTUVHczk0QnBWXzlITDUzZFU4?oc=5\" target=\"_blank\">외국계 IB, 내년 코스피 목표 7000~7500선으로 하향</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">블루밍비트</font>"
+  },
+  {
+    "title": "[오후시황] 기관 1.1兆 순매수로 떠받친 코스피…5300선 뚫을까 - 한국경제",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE52YkxjTndyNEJidXRJRkROTjlZcUZmQ1J4SVVKekREX21BTHUtVjByOXNPdWNrYTVGclAzbjRsUWNPX2RMWkhtQm5EWUhaV3MwMFZlRURjMFVaZw?oc=5",
+    "outlet": "코스피 종합 키워드 예시",
+    "category": "국내 증시",
+    "published": "2026-12-24T05:25:45Z",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE52YkxjTndyNEJidXRJRkROTjlZcUZmQ1J4SVVKekREX21BTHUtVjByOXNPdWNrYTVGclAzbjRsUWNPX2RMWkhtQm5EWUhaV3MwMFZlRURjMFVaZw?oc=5\" target=\"_blank\">[오후시황] 기관 1.1兆 순매수로 떠받친 코스피…5300선 뚫을까</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">한국경제</font>"
+  },
+  {
+    "title": "코스피 5240선 안착…기관 매수세에 이틀 연속 상승 - 기독일보",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9iRHFlUUc0N3JVYV9xdU5BMTNPamVZbFE2SEtvSUZPY2JGZTdzbVllZmpBWldmQ2JId1d4SGdIbG4wbnF6YzZ2ZTl1SFJ0aUtLcWcwVmdmd9IBXEFVX3lxTE1GYkYxNFU1YnVKd25tMDRSWEtlcUQ3Y0hJWkNiZXRtOGNkcUppdGlQR29pd1JucU5NaXN5RlJZZUNyMXZPT1dNNExtcVREYi01ZVZvOEtZTlhwS2pG?oc=5",
+    "outlet": "코스피 종합 키워드 예시",
+    "category": "국내 증시",
+    "published": "2026-12-25T01:25:11Z",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTE9iRHFlUUc0N3JVYV9xdU5BMTNPamVZbFE2SEtvSUZPY2JGZTdzbVllZmpBWldmQ2JId1d4SGdIbG4wbnF6YzZ2ZTl1SFJ0aUtLcWcwVmdmd9IBXEFVX3lxTE1GYkYxNFU1YnVKd25tMDRSWEtlcUQ3Y0hJWkNiZXRtOGNkcUppdGlQR29pd1JucU5NaXN5RlJZZUNyMXZPT1dNNExtcVREYi01ZVZvOEtZTlhwS2pG?oc=5\" target=\"_blank\">코스피 5240선 안착…기관 매수세에 이틀 연속 상승</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">기독일보</font>"
+  },
+  {
+    "title": "‘역대급 변동성’에 어려웠던 올해 코스피 전망…누가 가장 잘 맞혔나 - 서울신문",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ZdHNfaUFlTjJHOGs3OGdkVVNfNUp0ZEQxaWNfZFZOTENCcGVwajRzazZJUlpvT29NLVFjdHVRVUlXZDZ3dWhjM2t5QlhYQ0FIVjdzakZNOGtBaEd2bzVfbXVqaVNyN2c3Znp5bW5EVVJNY0VIMlItb1VR?oc=5",
+    "outlet": "코스피 종합 키워드 예시",
+    "category": "국내 증시",
+    "published": "2026-12-25T01:31:17Z",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE5ZdHNfaUFlTjJHOGs3OGdkVVNfNUp0ZEQxaWNfZFZOTENCcGVwajRzazZJUlpvT29NLVFjdHVRVUlXZDZ3dWhjM2t5QlhYQ0FIVjdzakZNOGtBaEd2bzVfbXVqaVNyN2c3Znp5bW5EVVJNY0VIMlItb1VR?oc=5\" target=\"_blank\">‘역대급 변동성’에 어려웠던 올해 코스피 전망…누가 가장 잘 맞혔나</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">서울신문</font>"
+  },
+  {
+    "title": "Dell earnings beat on AI strength, company authorizes $25 billion buyback",
+    "link": "https://www.cnbc.com/2026/11/24/dell-earnings-report-q3-2027.html",
+    "outlet": "CNBC · Earnings",
+    "category": "미국 증시",
+    "published": "2026-11-24T22:07:45Z",
+    "description": "The company's overall sales more than doubled on an annual basis during the third quarter, driven by AI server demand."
+  },
+  {
+    "title": "Retail turnarounds are taking hold just in time for the holiday season",
+    "link": "https://www.cnbc.com/2026/11/24/retail-turnarounds-holiday-season.html",
+    "outlet": "CNBC · Earnings",
+    "category": "미국 증시",
+    "published": "2026-11-24T19:26:39Z",
+    "description": "Retail earnings reports on Tuesday pointed to a mix of factors behind the strong results, including a resilient consumer and stronger execution."
+  },
+  {
+    "title": "Best Buy reports comparable sales growth of 6.1%, highest in five years",
+    "link": "https://www.cnbc.com/2026/11/24/best-buy-bby-q3-2027-earnings.html",
+    "outlet": "CNBC · Earnings",
+    "category": "미국 증시",
+    "published": "2026-11-24T14:51:58Z",
+    "description": "Best Buy beat quarterly expectations for its fiscal third-quarter earnings results on Tuesday and raised its full-year guidance."
+  },
+  {
+    "title": "Softbank puts AI data center IPO plans on hold amid funding questions- Bloomberg",
+    "link": "https://www.investing.com/news/stock-market-news/softbank-puts-ai-data-center-ipo-plans-on-hold-amid-funding-questions-bloomberg-5104060",
+    "outlet": "Investing.com · US Stock Market",
+    "category": "미국 증시",
+    "published": "2026-12-25T03:52:05Z",
+    "description": ""
+  },
+  {
+    "title": "Nikkei falls as chipmaking shares track U.S. declines; China stocks retreat",
+    "link": "https://www.investing.com/news/stock-market-news/nikkei-falls-as-chipmaking-shares-track-us-declines-china-stocks-retreat-5104059",
+    "outlet": "Investing.com · US Stock Market",
+    "category": "미국 증시",
+    "published": "2026-12-25T03:20:03Z",
+    "description": ""
+  },
+  {
+    "title": "Goldman Sachs Alternatives to take control of South Korea’s TMAP Mobility in $449 million deal",
+    "link": "https://www.investing.com/news/stock-market-news/goldman-sachs-to-take-control-of-south-koreas-tmap-mobility-in-449-million-deal-5103710",
+    "outlet": "Investing.com · US Stock Market",
+    "category": "미국 증시",
+    "published": "2026-12-25T01:00:25Z",
+    "description": ""
+  },
+  {
+    "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
+    "outlet": "Fed · 전체 보도자료",
+    "category": "매크로·공시",
+    "published": "2026-11-24T19:00:00Z",
+    "description": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026"
+  },
+  {
+    "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
+    "outlet": "Fed · 통화정책",
+    "category": "매크로·공시",
+    "published": "2026-11-24T19:00:00Z",
+    "description": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026"
+  },
+  {
+    "title": "내년 개인투자용 국채 3조+α 푼다… 1월 2800억원 발행 - 파이낸셜뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE94a0lfNG54OWdGdHNhaEVBWk1IdmdPcjg0WUJKRUlVLVg3cjloZG1mOUFsWFhmNi1Xb3lOMWpPRVhtejRJOWxld1RTX0dNOVJKaTJUOFpBY3Zwdw?oc=5",
+    "outlet": "국채금리 키워드 예시",
+    "category": "매크로·공시",
+    "published": "2026-12-24T03:59:55Z",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE94a0lfNG54OWdGdHNhaEVBWk1IdmdPcjg0WUJKRUlVLVg3cjloZG1mOUFsWFhmNi1Xb3lOMWpPRVhtejRJOWxld1RTX0dNOVJKaTJUOFpBY3Zwdw?oc=5\" target=\"_blank\">내년 개인투자용 국채 3조+α 푼다… 1월 2800억원 발행</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">파이낸셜뉴스</font>"
+  },
+  {
+    "title": "개인투자용 국채 내년 3조+α 풀린다…1월부터 2800억 발행 - 헤럴드경제",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9TVFJWbXF6R19fZnZ6QmRKSFFnc1UtTU92UXUyMmNHUWZIZ0RpcVUwMjRBOEFzclJVaHRkVklSb1h0RUFOaTVpcXNmMGxRU0JYVDNUQ2tB?oc=5",
+    "outlet": "국채금리 키워드 예시",
+    "category": "매크로·공시",
+    "published": "2026-12-24T02:48:18Z",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE9TVFJWbXF6R19fZnZ6QmRKSFFnc1UtTU92UXUyMmNHUWZIZ0RpcVUwMjRBOEFzclJVaHRkVklSb1h0RUFOaTVpcXNmMGxRU0JYVDNUQ2tB?oc=5\" target=\"_blank\">개인투자용 국채 내년 3조+α 풀린다…1월부터 2800억 발행</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">헤럴드경제</font>"
+  },
+  {
+    "title": "[금리·물가 예측] 근원 PCE 3년 최고…연준 3연속 인상 57%, 하루 7%p↑ - 코인리더스",
+    "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5rWUdRZ1BMdDVhZDZsZWNPS0dJc3lzaEc3bUhUekVjaTFNbnRtSk9FMUZjNGIwdHdNRVZ0bEJkejlPRVFDUDFqdWxn?oc=5",
+    "outlet": "국채금리 키워드 예시",
+    "category": "매크로·공시",
+    "published": "2026-12-25T04:04:26Z",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMiSkFVX3lxTE5rWUdRZ1BMdDVhZDZsZWNPS0dJc3lzaEc3bUhUekVjaTFNbnRtSk9FMUZjNGIwdHdNRVZ0bEJkejlPRVFDUDFqdWxn?oc=5\" target=\"_blank\">[금리·물가 예측] 근원 PCE 3년 최고…연준 3연속 인상 57%, 하루 7%p↑</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">코인리더스</font>"
+  },
+  {
+    "title": "What Holders of This Enhanced Dividend Income ETF Should Watch Before Counting on the Next Monthly Check - 24/7 Wall St.",
+    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOam0yZC04bjZYVkcxS1V6RjFEZGhwaWV4UVR5VjVCYmRUQ3ZmMVU1ZjdNd0taanZlZ0FsQTlQalJ2R283THlmWXNJYmpSZVVkRkREVi02TkJPN3ZYajJILUtWYlp5ZWVBUkZNMVBhMzFVZ1lnMXNLSmZPYkFnZm5PMWJYUVYtUWVJQy1ncUNVaHo0dVBhckE4Z1YwTDhRTjRwdTJEVkJiWks0X2I4aGpQNi1ReERYUk1vMnhXSlZ3Z3FmaDRjNjRtbWlYV2g2bUJfMUhoYWZaVzBxSU5EUlZ5aXN0QXd6a0U?oc=5",
+    "outlet": "Treasury Yields 키워드 예시",
+    "category": "매크로·공시",
+    "published": "2026-12-24T14:04:00Z",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMi5wFBVV95cUxOam0yZC04bjZYVkcxS1V6RjFEZGhwaWV4UVR5VjVCYmRUQ3ZmMVU1ZjdNd0taanZlZ0FsQTlQalJ2R283THlmWXNJYmpSZVVkRkREVi02TkJPN3ZYajJILUtWYlp5ZWVBUkZNMVBhMzFVZ1lnMXNLSmZPYkFnZm5PMWJYUVYtUWVJQy1ncUNVaHo0dVBhckE4Z1YwTDhRTjRwdTJEVkJiWks0X2I4aGpQNi1ReERYUk1vMnhXSlZ3Z3FmaDRjNjRtbWlYV2g2bUJfMUhoYWZaVzBxSU5EUlZ5aXN0QXd6a0U?oc=5\" target=\"_blank\">What Holders of This Enhanced Dividend Income ETF Should Watch Before Counting on the Next Monthly Check</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">24/7 Wall St.</font>"
+  },
+  {
+    "title": "U.S. Treasury yields waver as traders wrap up volatile week - CNBC",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQ3ZnTU9MUERYTzl6eGItMjJjaEFxem1TLTBFWURnMW1SemQtT0ZJaVM1WGdjUTJYT3g4Mm9MbkcySWtldVAtdHZkMWdhZ1hsbm9aSnI5aGxucjhCWGkyOW5rX3dTS0ZNN3hfVUpsZGhpS1Zjd0VXX2JMS29EREVYWm1RakR5ck5sUF9kV1Rn0gGTAUFVX3lxTE1hbkRwT3FCNk45VmZaT1dTcHVXQ0R5MHhlcFNRdjcyeXJKLUJoNndRWmg3QlJwUVlVNkJFT3NPN3A2UzFGYWxsNmVtOTFENm5yTnRCUkk4SXE4TEZHS05EQWU4c1ZfY1NXQjdMa1lzTHpTSUU0MG5hUWVaS2xfOGFFUG40amZldnFDV3ZGMVptOW1TYw?oc=5",
+    "outlet": "Treasury Yields 키워드 예시",
+    "category": "매크로·공시",
+    "published": "2026-10-16T07:00:00Z",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxPQ3ZnTU9MUERYTzl6eGItMjJjaEFxem1TLTBFWURnMW1SemQtT0ZJaVM1WGdjUTJYT3g4Mm9MbkcySWtldVAtdHZkMWdhZ1hsbm9aSnI5aGxucjhCWGkyOW5rX3dTS0ZNN3hfVUpsZGhpS1Zjd0VXX2JMS29EREVYWm1RakR5ck5sUF9kV1Rn0gGTAUFVX3lxTE1hbkRwT3FCNk45VmZaT1dTcHVXQ0R5MHhlcFNRdjcyeXJKLUJoNndRWmg3QlJwUVlVNkJFT3NPN3A2UzFGYWxsNmVtOTFENm5yTnRCUkk4SXE4TEZHS05EQWU4c1ZfY1NXQjdMa1lzTHpTSUU0MG5hUWVaS2xfOGFFUG40amZldnFDV3ZGMVptOW1TYw?oc=5\" target=\"_blank\">U.S. Treasury yields waver as traders wrap up volatile week</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNBC</font>"
+  },
+  {
+    "title": "반도체 호황에 연말 배당잔치… 삼성·SK하이닉스 역대 최대 [경제 레이더] - 세계일보",
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1wdjA1TWNKV1hqbkFZdFpjWS11OWZBVzZsWGNyQ2d6OVJMX0ZQY1JONkxxbWlFVjFabnhMSlNtVm9WV0pHMWNYMk1abnpUa0NEbkx6aWZiS2g?oc=5",
+    "outlet": "반도체 키워드 예시",
+    "category": "반도체·기술",
+    "published": "2026-12-24T20:00:00Z",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE1wdjA1TWNKV1hqbkFZdFpjWS11OWZBVzZsWGNyQ2d6OVJMX0ZQY1JONkxxbWlFVjFabnhMSlNtVm9WV0pHMWNYMk1abnpUa0NEbkx6aWZiS2g?oc=5\" target=\"_blank\">반도체 호황에 연말 배당잔치… 삼성·SK하이닉스 역대 최대 [경제 레이더]</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">세계일보</font>"
+  },
+  {
+    "title": "\"반도체 대기업 잘나갈 때 청년인재 키워야 中企도 살아\" ['반도체만 호황' 韓경제의 앞날] - 파이낸셜뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE05NXV2UG9zTjNHNHp1TGU4clIwT2psYWphT1VCQWd5dnp4dE9jWl9CTVhLazhUQ2xqdm5XUmUwc2EtWVEzaG84SVl5ZlViZmRKYmpteHR6cUMxUQ?oc=5",
+    "outlet": "반도체 키워드 예시",
+    "category": "반도체·기술",
+    "published": "2026-12-24T09:18:36Z",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE05NXV2UG9zTjNHNHp1TGU4clIwT2psYWphT1VCQWd5dnp4dE9jWl9CTVhLazhUQ2xqdm5XUmUwc2EtWVEzaG84SVl5ZlViZmRKYmpteHR6cUMxUQ?oc=5\" target=\"_blank\">\"반도체 대기업 잘나갈 때 청년인재 키워야 中企도 살아\" ['반도체만 호황' 韓경제의 앞날]</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">파이낸셜뉴스</font>"
+  },
+  {
+    "title": "호남반도체 국가산단 토지거래허가구역 364㎢→21㎢ 조정…규제 94% 축소 - 전자신문",
+    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9rcVo0RXRLekpYN21DSzJPcS0yYzh2SzE4WTQzSjVYSW5Mcm14SkhvNmxRVXVMNGFEeXZqM1lhY0owRWFRZEhVSmxwNWVWUQ?oc=5",
+    "outlet": "반도체 키워드 예시",
+    "category": "반도체·기술",
+    "published": "2026-12-24T03:55:08Z",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMiTkFVX3lxTE9rcVo0RXRLekpYN21DSzJPcS0yYzh2SzE4WTQzSjVYSW5Mcm14SkhvNmxRVXVMNGFEeXZqM1lhY0owRWFRZEhVSmxwNWVWUQ?oc=5\" target=\"_blank\">호남반도체 국가산단 토지거래허가구역 364㎢→21㎢ 조정…규제 94% 축소</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">전자신문</font>"
+  },
+  {
+    "title": "인텔 주가 57.07달러로 밀려…중국 AI 반도체 수출 규제 불확실성 확대 - 제민일보",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1PUmtGSlFlTlNSV0dBb2ZXTkU5Tm5JamhGd3FqSzlrWWxoN20zX245WjJveVZ3aVZOMjZWb0FzRlJaS0txc3F4a3g3UHMzbmVfX0VGakwyTDFabmY5T2toeW83QlpRTDg?oc=5",
+    "outlet": "반도체 키워드 예시",
+    "category": "반도체·기술",
+    "published": "2026-12-25T02:09:12Z",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1PUmtGSlFlTlNSV0dBb2ZXTkU5Tm5JamhGd3FqSzlrWWxoN20zX245WjJveVZ3aVZOMjZWb0FzRlJaS0txc3F4a3g3UHMzbmVfX0VGakwyTDFabmY5T2toeW83QlpRTDg?oc=5\" target=\"_blank\">인텔 주가 57.07달러로 밀려…중국 AI 반도체 수출 규제 불확실성 확대</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">제민일보</font>"
+  },
+  {
+    "title": "“용인 반도체 클러스터를 중심으로 K-반도체 산업생태계 확장해야” - 기호일보",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1SLTI3U2hva1J2TW1HdF9mdXFHMXExY3ZIdi1zMHBxU2JuLUN3X2RFazlDa1d0ekxUUkNyNlBwZFAwcnhCY1NPNGVNc2N5WVY0WEVlTXR6U2FQX0I5VHpyZUMyUU9FV0tIQ1EwSXlicw?oc=5",
+    "outlet": "반도체 키워드 예시",
+    "category": "반도체·기술",
+    "published": "2026-12-25T01:51:00Z",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE1SLTI3U2hva1J2TW1HdF9mdXFHMXExY3ZIdi1zMHBxU2JuLUN3X2RFazlDa1d0ekxUUkNyNlBwZFAwcnhCY1NPNGVNc2N5WVY0WEVlTXR6U2FQX0I5VHpyZUMyUU9FV0tIQ1EwSXlicw?oc=5\" target=\"_blank\">“용인 반도체 클러스터를 중심으로 K-반도체 산업생태계 확장해야”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">기호일보</font>"
+  },
+  {
+    "title": "반도체가 끌어올린 건설공사 계약액…3분기 77조원 돌파, 전년比 28.4%↑ - 에너지경제신문",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9pdDVUVWdkVmdUT3F0bDAwNlhwVjZoOEpNUmJLZVlSbnBKNTlHUkJ3bE4xS25VR0YyZGdPQWNiY205a0JZLWkxTGNYdWg2bkJvYmlaRENaLVQxenJnd1VaRkQ4WQ?oc=5",
+    "outlet": "반도체 키워드 예시",
+    "category": "반도체·기술",
+    "published": "2026-12-25T00:00:00Z",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE9pdDVUVWdkVmdUT3F0bDAwNlhwVjZoOEpNUmJLZVlSbnBKNTlHUkJ3bE4xS25VR0YyZGdPQWNiY205a0JZLWkxTGNYdWg2bkJvYmlaRENaLVQxenJnd1VaRkQ4WQ?oc=5\" target=\"_blank\">반도체가 끌어올린 건설공사 계약액…3분기 77조원 돌파, 전년比 28.4%↑</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">에너지경제신문</font>"
+  },
+  {
+    "title": "트럼프 \"반도체 통제법 세부사항 대통령에 달려\" - 연합뉴스TV",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE51UkdMUUplQkM5c0d5YzdCTjRZWlpsVXV0UUFGS1ZjeW9lcXhfcDZOZW1BUThVZ2NGZkltdHQ5MkJmamRYR1hpU2I5czE4VkhySlpBbDdIS2UzN2V1bzdSTXdyT25oNDg?oc=5",
+    "outlet": "반도체 키워드 예시",
+    "category": "반도체·기술",
+    "published": "2026-12-25T01:37:00Z",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE51UkdMUUplQkM5c0d5YzdCTjRZWlpsVXV0UUFGS1ZjeW9lcXhfcDZOZW1BUThVZ2NGZkltdHQ5MkJmamRYR1hpU2I5czE4VkhySlpBbDdIS2UzN2V1bzdSTXdyT25oNDg?oc=5\" target=\"_blank\">트럼프 \"반도체 통제법 세부사항 대통령에 달려\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">연합뉴스TV</font>"
+  },
+  {
+    "title": "“대규모 무역전쟁” 우려하더니…트럼프, 반도체 수출금지법 서명? - 에너지경제신문",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TeDdBOG5lNktaTmRNblE2V1F0UzFHZEZhNFBvdHVnNUdXZXk0cW5JeFJtb3FSTVZWZElwX0Z5OUQ5RC1CWVlrNU5DSU1tMmZNUkdPa2ktdE9CTmc?oc=5",
+    "outlet": "반도체 키워드 예시",
+    "category": "반도체·기술",
+    "published": "2026-12-25T00:47:03Z",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TeDdBOG5lNktaTmRNblE2V1F0UzFHZEZhNFBvdHVnNUdXZXk0cW5JeFJtb3FSTVZWZElwX0Z5OUQ5RC1CWVlrNU5DSU1tMmZNUkdPa2ktdE9CTmc?oc=5\" target=\"_blank\">“대규모 무역전쟁” 우려하더니…트럼프, 반도체 수출금지법 서명?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">에너지경제신문</font>"
+  },
+  {
+    "title": "트럼프 반도체법 서명 예고…中 “단호한 조치” - 전남일보|진일보",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE92UnNHUTRhak55bGtQRmN6R0swUkdsOTNmY2NySU13WGY0NENmOFFXN25mUGZFRlJBSU5Jbk5NQW1pclJXU25FekJTYUY3Zkhrel9mNzR0UDYzeTJfbkpWLUlxeDVQcWV4Ykd6SURSVQ?oc=5",
+    "outlet": "반도체 키워드 예시",
+    "category": "반도체·기술",
+    "published": "2026-12-25T01:22:18Z",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE92UnNHUTRhak55bGtQRmN6R0swUkdsOTNmY2NySU13WGY0NENmOFFXN25mUGZFRlJBSU5Jbk5NQW1pclJXU25FekJTYUY3Zkhrel9mNzR0UDYzeTJfbkpWLUlxeDVQcWV4Ykd6SURSVQ?oc=5\" target=\"_blank\">트럼프 반도체법 서명 예고…中 “단호한 조치”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">전남일보|진일보</font>"
+  },
+  {
+    "title": "산타 랠리 첫날 다우 0.86% 상승…반도체는 트럼프 발언에 하락 - 티제이비",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB6eVNqZV9jdHUxcWk0emRPWTUzSWNxVFlHaTdGbFNGbGFwTnBKS3lmZ1ZwQmxrN0NyeGpLdS05ZFpFYlB2VTAzLWkyeTYyT1Q5a29IcVlMby1nSjE1?oc=5",
+    "outlet": "반도체 키워드 예시",
+    "category": "반도체·기술",
+    "published": "2026-12-25T01:19:38Z",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTFB6eVNqZV9jdHUxcWk0emRPWTUzSWNxVFlHaTdGbFNGbGFwTnBKS3lmZ1ZwQmxrN0NyeGpLdS05ZFpFYlB2VTAzLWkyeTYyT1Q5a29IcVlMby1nSjE1?oc=5\" target=\"_blank\">산타 랠리 첫날 다우 0.86% 상승…반도체는 트럼프 발언에 하락</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">티제이비</font>"
+  },
+  {
+    "title": "美증시 연말 상승세…반도체주는 대중 수출규제에 약세 - 서울경제TV",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBmOTczYnhjWV8xSkhUdTNIWTZ4dG1uMno3NzYyNHhjXzJKdE4wSUoxUHp1MnE5bE14eVJWVFdCUmo0Qkh5V2Q1ZDdtak9KcTdCajVyR3ZVSHEzbENFTTlvRU9GM0Y?oc=5",
+    "outlet": "반도체 키워드 예시",
+    "category": "반도체·기술",
+    "published": "2026-12-25T01:11:07Z",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTFBmOTczYnhjWV8xSkhUdTNIWTZ4dG1uMno3NzYyNHhjXzJKdE4wSUoxUHp1MnE5bE14eVJWVFdCUmo0Qkh5V2Q1ZDdtak9KcTdCajVyR3ZVSHEzbENFTTlvRU9GM0Y?oc=5\" target=\"_blank\">美증시 연말 상승세…반도체주는 대중 수출규제에 약세</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">서울경제TV</font>"
+  },
+  {
+    "title": "美 트럼프 대통령, 반도체 수출규제 강화 법안 서명 예고 - 지디넷코리아",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBaTkI1UlNwdHJIUkh1U3JsTTNyUXFxZEViblhQWVp1cEhpcUNhbG5ZYWxxUnhXYnM0R2M0N3huXzF0NFNhYktEYk5QbmtiTjFXTFlSUEJB?oc=5",
+    "outlet": "반도체 키워드 예시",
+    "category": "반도체·기술",
+    "published": "2026-12-25T03:32:27Z",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTFBaTkI1UlNwdHJIUkh1U3JsTTNyUXFxZEViblhQWVp1cEhpcUNhbG5ZYWxxUnhXYnM0R2M0N3huXzF0NFNhYktEYk5QbmtiTjFXTFlSUEJB?oc=5\" target=\"_blank\">美 트럼프 대통령, 반도체 수출규제 강화 법안 서명 예고</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">지디넷코리아</font>"
+  },
+  {
+    "title": "주미 中대사관, 트럼프 '반도체법 서명' 표명에 경고 리트윗(상보) - 연합인포맥스",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBwRHBkRGYxRzFGaDZrcktPb2tjbTc3UFNVeVhENG83aEpwRUc0NkZ2UzBUcHNuQ0RzZDhETHpvckU5enRPM3k0WnBsZmxKeHBDdG93bEZDRmk3a3luVjl1NWZDQmhNZVZ2QVZiMkxzeVM?oc=5",
+    "outlet": "반도체 키워드 예시",
+    "category": "반도체·기술",
+    "published": "2026-12-24T22:24:42Z",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTFBwRHBkRGYxRzFGaDZrcktPb2tjbTc3UFNVeVhENG83aEpwRUc0NkZ2UzBUcHNuQ0RzZDhETHpvckU5enRPM3k0WnBsZmxKeHBDdG93bEZDRmk3a3luVjl1NWZDQmhNZVZ2QVZiMkxzeVM?oc=5\" target=\"_blank\">주미 中대사관, 트럼프 '반도체법 서명' 표명에 경고 리트윗(상보)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">연합인포맥스</font>"
+  },
+  {
+    "title": "트럼프, 대중 반도체 통제법…행정부 재량 시사 - 전남일보|진일보",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4xdHJ0M3pnNm1hN0ttZXVIMU5JMkdEQlFQZkhCSjd5VS10ZHF3U0RnWW1LWjEwb2NrR0xYLTRXWHo1Sk1RT3QyNDlUS1c4X3d1TGFJZVBOS3Q1WTROU1R4dVVHQmJpZUhtNkItbDJkTQ?oc=5",
+    "outlet": "반도체 키워드 예시",
+    "category": "반도체·기술",
+    "published": "2026-12-25T00:18:28Z",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE4xdHJ0M3pnNm1hN0ttZXVIMU5JMkdEQlFQZkhCSjd5VS10ZHF3U0RnWW1LWjEwb2NrR0xYLTRXWHo1Sk1RT3QyNDlUS1c4X3d1TGFJZVBOS3Q1WTROU1R4dVVHQmJpZUhtNkItbDJkTQ?oc=5\" target=\"_blank\">트럼프, 대중 반도체 통제법…행정부 재량 시사</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">전남일보|진일보</font>"
+  },
+  {
+    "title": "반도체 막는 美 ·희토류 쥔 中…미중 패권 향배는? - 연합뉴스TV",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wQS0yVXJMOF9IU3RkTHc4ZHdUV0pURzc4WFViWkR0TkF6b3JfY2MwSE5iczBuaXJMUmNjdTFtVzE5cVBUU3MxLVVhaV9WQ1ZGYlVzRXlsbDUxcEZhT1pnRTdxNHVLYW8?oc=5",
+    "outlet": "반도체 키워드 예시",
+    "category": "반도체·기술",
+    "published": "2026-12-25T00:15:00Z",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wQS0yVXJMOF9IU3RkTHc4ZHdUV0pURzc4WFViWkR0TkF6b3JfY2MwSE5iczBuaXJMUmNjdTFtVzE5cVBUU3MxLVVhaV9WQ1ZGYlVzRXlsbDUxcEZhT1pnRTdxNHVLYW8?oc=5\" target=\"_blank\">반도체 막는 美 ·희토류 쥔 中…미중 패권 향배는?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">연합뉴스TV</font>"
+  },
+  {
+    "title": "트럼프, 대중 반도체 수출통제법 서명 예고…시행 과정 재량 강조 - 서울경제TV",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE82T0Mwc054cGZGLW5wY3VIeC1tazRWU3N6ZTBFTXZkNVV4THFVWXVhQnl6RmNBWDl1N3RRc3NXa1FyNHllNXRJR0l2Nk1qaV9TU0h5RUI4Y29EUThOU0d0S3lleGk?oc=5",
+    "outlet": "반도체 키워드 예시",
+    "category": "반도체·기술",
+    "published": "2026-12-25T01:14:29Z",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE82T0Mwc054cGZGLW5wY3VIeC1tazRWU3N6ZTBFTXZkNVV4THFVWXVhQnl6RmNBWDl1N3RRc3NXa1FyNHllNXRJR0l2Nk1qaV9TU0h5RUI4Y29EUThOU0d0S3lleGk?oc=5\" target=\"_blank\">트럼프, 대중 반도체 수출통제법 서명 예고…시행 과정 재량 강조</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">서울경제TV</font>"
+  },
+  {
+    "title": "트럼프 \"대중 반도체 수출통제법, 서명할 것\" - 연합뉴스 한민족센터",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5TbWM5bVEzU3VOdVdrOGJRZmo4aEtvRmdkSkRxRWNRNXc1Y2psTlFUTV9QalZsNWJUalFpa3pZMWJIWjlfVTlYWEZIQk5tVEVOQ2FNNWRIMVJiY25MWTlsN0NGbERBZERmZ3VNdVVmNVVWM1po?oc=5",
+    "outlet": "반도체 키워드 예시",
+    "category": "반도체·기술",
+    "published": "2026-12-25T01:32:02Z",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE5TbWM5bVEzU3VOdVdrOGJRZmo4aEtvRmdkSkRxRWNRNXc1Y2psTlFUTV9QalZsNWJUalFpa3pZMWJIWjlfVTlYWEZIQk5tVEVOQ2FNNWRIMVJiY25MWTlsN0NGbERBZERmZ3VNdVVmNVVWM1po?oc=5\" target=\"_blank\">트럼프 \"대중 반도체 수출통제법, 서명할 것\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">연합뉴스 한민족센터</font>"
+  },
+  {
+    "title": "[뉴욕증시] 산타랠리 출발…수출통제법에 반도체 약세 - 자본시장뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBIUkpmM2FMd0Y5QV9fV09yUTVod0ExV01yMllCWFVISmhGaHJNamg4dDl3OW9Mc01sNjlGZUNBdnhDS09EVEI0YnVuRFp6YzU5bEZNYUxRUUc3cEhoT1pBdUI1WkVGVDhv?oc=5",
+    "outlet": "반도체 키워드 예시",
+    "category": "반도체·기술",
+    "published": "2026-12-25T00:57:37Z",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTFBIUkpmM2FMd0Y5QV9fV09yUTVod0ExV01yMllCWFVISmhGaHJNamg4dDl3OW9Mc01sNjlGZUNBdnhDS09EVEI0YnVuRFp6YzU5bEZNYUxRUUc3cEhoT1pBdUI1WkVGVDhv?oc=5\" target=\"_blank\">[뉴욕증시] 산타랠리 출발…수출통제법에 반도체 약세</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">자본시장뉴스</font>"
+  },
+  {
+    "title": "“중국에 반도체 팔겠다”던 트럼프 돌연 선회…삼성·SK에 불똥 튀나 - 데일리25",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE81Z2ZLNGNKcWFDeVRSWDNwdnJ2amw2OEJLdzlHaXdmNjJPcnNyc1RfVnhCMTFEcG0yZTQ2dno2MXd3emozLXpncl9td2Zlb1hjT3NKNTBtUnVUS2gyRFJHZzlwTHZ2eVZtVWFjNFh3?oc=5",
+    "outlet": "반도체 키워드 예시",
+    "category": "반도체·기술",
+    "published": "2026-12-25T03:13:03Z",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE81Z2ZLNGNKcWFDeVRSWDNwdnJ2amw2OEJLdzlHaXdmNjJPcnNyc1RfVnhCMTFEcG0yZTQ2dno2MXd3emozLXpncl9td2Zlb1hjT3NKNTBtUnVUS2gyRFJHZzlwTHZ2eVZtVWFjNFh3?oc=5\" target=\"_blank\">“중국에 반도체 팔겠다”던 트럼프 돌연 선회…삼성·SK에 불똥 튀나</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">데일리25</font>"
+  },
+  {
+    "title": "중국, 트럼프 반도체 수출통제법 서명 예고에 강력 반발 - 경향신문",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9PUmNfNkpHMld2TDFBand6VENrVGZBSjd0NHJFeWk3dTZBWDR6Wko5U2xGd1VXTWlNNWpwSlF2XzFZY2NCQXI3UWZGVGdhamFFUmkxMGFCallkQdIBX0FVX3lxTE9MVlg0cHY2YmlQRUR1STlqV1luY09UQVM1SmkwT1FpeVRDZ0E2V1J2TkVDM21taWdobDdYclducFBaUXQ3WlhqZ0xKU1U1N29DZTQ2djR2VS05dUpPSk80?oc=5",
+    "outlet": "반도체 키워드 예시",
+    "category": "반도체·기술",
+    "published": "2026-12-24T23:59:00Z",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE9PUmNfNkpHMld2TDFBand6VENrVGZBSjd0NHJFeWk3dTZBWDR6Wko5U2xGd1VXTWlNNWpwSlF2XzFZY2NCQXI3UWZGVGdhamFFUmkxMGFCallkQdIBX0FVX3lxTE9MVlg0cHY2YmlQRUR1STlqV1luY09UQVM1SmkwT1FpeVRDZ0E2V1J2TkVDM21taWdobDdYclducFBaUXQ3WlhqZ0xKU1U1N29DZTQ2djR2VS05dUpPSk80?oc=5\" target=\"_blank\">중국, 트럼프 반도체 수출통제법 서명 예고에 강력 반발</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">경향신문</font>"
+  },
+  {
+    "title": "트럼프 \"대중 반도체 수출통제법 서명할 것\"…中 \"단호히 대응\" - www.hidomin.com",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1XOEpnY1VfR0RvaDEzNFZBSDVXQTA3WnlONElwU3NOY3dqOUxkU0V6dnpJU0Z4d2JYRmF3NDc4R01qallrQXRaRFBnczdIWTBnUUtXZ21Wek1jSjJNTGdJQ2FHSHBNRVVaY0E?oc=5",
+    "outlet": "반도체 키워드 예시",
+    "category": "반도체·기술",
+    "published": "2026-12-25T01:11:15Z",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE1XOEpnY1VfR0RvaDEzNFZBSDVXQTA3WnlONElwU3NOY3dqOUxkU0V6dnpJU0Z4d2JYRmF3NDc4R01qallrQXRaRFBnczdIWTBnUUtXZ21Wek1jSjJNTGdJQ2FHSHBNRVVaY0E?oc=5\" target=\"_blank\">트럼프 \"대중 반도체 수출통제법 서명할 것\"…中 \"단호히 대응\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">www.hidomin.com</font>"
+  },
+  {
+    "title": "삼성전자는 팔고 SK하이닉스는 샀다…반도체 투톱 경영진의 엇갈린 선택 - 한국경제",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB3ZVBsdno2dXhHVzRGeFFHSDcwaW8zNlBZMFNhekU2eVZZN0R4WU5TSXBwSmZmTUNlRXBQVmtQTUZEcENYc1NsY0Q4TF9MYzVxcDZ2QXBVdlE3UQ?oc=5",
+    "outlet": "반도체 키워드 예시",
+    "category": "반도체·기술",
+    "published": "2026-12-25T00:04:02Z",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTFB3ZVBsdno2dXhHVzRGeFFHSDcwaW8zNlBZMFNhekU2eVZZN0R4WU5TSXBwSmZmTUNlRXBQVmtQTUZEcENYc1NsY0Q4TF9MYzVxcDZ2QXBVdlE3UQ?oc=5\" target=\"_blank\">삼성전자는 팔고 SK하이닉스는 샀다…반도체 투톱 경영진의 엇갈린 선택</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">한국경제</font>"
+  },
+  {
+    "title": "트럼프, '대중 반도체 수출통제법안' 서명 시사…\"이행은 대통령 재량\" - 신아일보",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1JeERIV21sUFFQaXlERkVSUWN1SEJGQzRjaHJzaXRrWGs5VGQyVGh2MWx5OEdKSWNqclhieDVBUkRKY3NFOFJKaHdaT2Q0OHRJQnlfMFdfVTVQZWEtRHFlRzhxX2ZmdERhTnFhZDlOOFo?oc=5",
+    "outlet": "반도체 키워드 예시",
+    "category": "반도체·기술",
+    "published": "2026-12-25T00:19:32Z",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE1JeERIV21sUFFQaXlERkVSUWN1SEJGQzRjaHJzaXRrWGs5VGQyVGh2MWx5OEdKSWNqclhieDVBUkRKY3NFOFJKaHdaT2Q0OHRJQnlfMFdfVTVQZWEtRHFlRzhxX2ZmdERhTnFhZDlOOFo?oc=5\" target=\"_blank\">트럼프, '대중 반도체 수출통제법안' 서명 시사…\"이행은 대통령 재량\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">신아일보</font>"
+  },
+  {
+    "title": "트럼프 반도체 수출통제법 서명 예고…中 “단호한 대응” 반발 - 중앙일보",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9mQ1dPWUVxNXdqMFpuVk8xaURxd3pyejhrc0N0RkZFdnNibEhHQUd0Y2NPS1ZhOUQtdnZzcWY2QktuakdPd1kyeXRGS2lJcE95SWMxeGpR?oc=5",
+    "outlet": "반도체 키워드 예시",
+    "category": "반도체·기술",
+    "published": "2026-12-25T03:23:01Z",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE9mQ1dPWUVxNXdqMFpuVk8xaURxd3pyejhrc0N0RkZFdnNibEhHQUd0Y2NPS1ZhOUQtdnZzcWY2QktuakdPd1kyeXRGS2lJcE95SWMxeGpR?oc=5\" target=\"_blank\">트럼프 반도체 수출통제법 서명 예고…中 “단호한 대응” 반발</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">중앙일보</font>"
+  },
+  {
+    "title": "트럼프, 대적국 첨단 반도체 수출통제법안 서명한다 - 파이낸셜뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9xdGxKa1l1SWIydHpLdmdVOEJBRnRBazM0TEV0RE9SdmI2enRVVHhPajdxV1pKX3J3Vk1hQk5nZW5vVXlKSVZWXzFscEVuMC0tc051ZExfMVllUQ?oc=5",
+    "outlet": "반도체 키워드 예시",
+    "category": "반도체·기술",
+    "published": "2026-12-25T00:00:54Z",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE9xdGxKa1l1SWIydHpLdmdVOEJBRnRBazM0TEV0RE9SdmI2enRVVHhPajdxV1pKX3J3Vk1hQk5nZW5vVXlKSVZWXzFscEVuMC0tc051ZExfMVllUQ?oc=5\" target=\"_blank\">트럼프, 대적국 첨단 반도체 수출통제법안 서명한다</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">파이낸셜뉴스</font>"
+  },
+  {
+    "title": "트럼프, 中 겨냥 반도체 통제법 서명 예고… ‘느슨한 이행’ 가능성도 - Chosunbiz",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdXNSVFE4TUZOa3lyeWpfWTl1dUM4TnNsWW9sZjZoUjlCWnByaVB3TjQ0enI1RkloTzQ0dXBxckFSNHIycTZoOV9fUmxWaFVmdUF3MjdwV1A3UHZXWmNJbC1ZVkI5Q1ZLYldnamwyZ0xaNXo3M1JyNjNZcmlLNzQ2andtTHh1bGlhUm8yWU5WMlo4cXlfMDhkUGVTbllZQdIBsgFBVV95cUxPdUJ0S1NKZVdXZlNKS0F1elA1WEdRWnNKcy1YTnI0b2prYl9PcUFUOEFyLW1vZE80OTV1cWdQTHROd3lxRkN4Zi1EWnE3cHFlYUpZWlhWbXkwTFNobkFBalNSdk5QRnJrbl9KNlBjZFhYZ1Q4QllYdHM3U3lURmdJSGkxNTMtemJRVTdaTVI3aENZSjY0MEFaN0lHRmdLeGM4ZjdnMGswb3R6Um0xMzVnaUhn?oc=5",
+    "outlet": "반도체 키워드 예시",
+    "category": "반도체·기술",
+    "published": "2026-12-25T00:27:00Z",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxNdXNSVFE4TUZOa3lyeWpfWTl1dUM4TnNsWW9sZjZoUjlCWnByaVB3TjQ0enI1RkloTzQ0dXBxckFSNHIycTZoOV9fUmxWaFVmdUF3MjdwV1A3UHZXWmNJbC1ZVkI5Q1ZLYldnamwyZ0xaNXo3M1JyNjNZcmlLNzQ2andtTHh1bGlhUm8yWU5WMlo4cXlfMDhkUGVTbllZQdIBsgFBVV95cUxPdUJ0S1NKZVdXZlNKS0F1elA1WEdRWnNKcy1YTnI0b2prYl9PcUFUOEFyLW1vZE80OTV1cWdQTHROd3lxRkN4Zi1EWnE3cHFlYUpZWlhWbXkwTFNobkFBalNSdk5QRnJrbl9KNlBjZFhYZ1Q4QllYdHM3U3lURmdJSGkxNTMtemJRVTdaTVI3aENZSjY0MEFaN0lHRmdLeGM4ZjdnMGswb3R6Um0xMzVnaUhn?oc=5\" target=\"_blank\">트럼프, 中 겨냥 반도체 통제법 서명 예고… ‘느슨한 이행’ 가능성도</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Chosunbiz</font>"
+  },
+  {
+    "title": "트럼프, 대중 반도체 수출통제법 서명키로 - 천지일보",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9McXdYcGN0aEYyN0ZFemRvcnJjdnhpUWhDaU1UOERoWU5ocDFOR2xjaTJaOTlEMWZWUExKREkwTVlKME5mZ09vbWxUc3JreGMxMXNpZ0FCbUkwV1IxTHFzNWg5NnlYZUJRd2c?oc=5",
+    "outlet": "반도체 키워드 예시",
+    "category": "반도체·기술",
+    "published": "2026-12-25T00:00:00Z",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE9McXdYcGN0aEYyN0ZFemRvcnJjdnhpUWhDaU1UOERoWU5ocDFOR2xjaTJaOTlEMWZWUExKREkwTVlKME5mZ09vbWxUc3JreGMxMXNpZ0FCbUkwV1IxTHFzNWg5NnlYZUJRd2c?oc=5\" target=\"_blank\">트럼프, 대중 반도체 수출통제법 서명키로</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">천지일보</font>"
+  },
+  {
+    "title": "[경제 PICK] 젠슨 황의 최대 고객 된 머스크…내년 엔비디아 반도체만 334조원어치 산다? - 데일리25",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBDZDNmU1lsX0lLNEpJWmFlOVQzN1VkdURVX01UWXNHWVBlb3FsbWhVWFdEelBKR1NrTnpZX2cteHV2cXB0WVlWWHV0YkpsZ2RURzcyZWZOMHdKQlBoX2R6Y2VscmREdXZxWkhSdTln?oc=5",
+    "outlet": "반도체 키워드 예시",
+    "category": "반도체·기술",
+    "published": "2026-12-24T23:30:00Z",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTFBDZDNmU1lsX0lLNEpJWmFlOVQzN1VkdURVX01UWXNHWVBlb3FsbWhVWFdEelBKR1NrTnpZX2cteHV2cXB0WVlWWHV0YkpsZ2RURzcyZWZOMHdKQlBoX2R6Y2VscmREdXZxWkhSdTln?oc=5\" target=\"_blank\">[경제 PICK] 젠슨 황의 최대 고객 된 머스크…내년 엔비디아 반도체만 334조원어치 산다?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">데일리25</font>"
+  },
+  {
+    "title": "트럼프 “반도체 수출통제법 세부사항 대통령에 달려”…시점은 “몰라” - KBS 뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBRSlpYXzFPM0ZIYXJCTXN4MEpwbjNrOXNXN0NUeFNldENUSGdoNzktZkFITzZucnhud0MwZGVVczdqc0ZSeGZPZDBDX3QxTWZKZlR0cUJ5WE5hdlE?oc=5",
+    "outlet": "반도체 키워드 예시",
+    "category": "반도체·기술",
+    "published": "2026-12-24T23:36:00Z",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFBRSlpYXzFPM0ZIYXJCTXN4MEpwbjNrOXNXN0NUeFNldENUSGdoNzktZkFITzZucnhud0MwZGVVczdqc0ZSeGZPZDBDX3QxTWZKZlR0cUJ5WE5hdlE?oc=5\" target=\"_blank\">트럼프 “반도체 수출통제법 세부사항 대통령에 달려”…시점은 “몰라”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">KBS 뉴스</font>"
+  },
+  {
+    "title": "송도, K-반도체 후공정 심장 뛴다 - 인천자치신문",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBnX1BMVkNtbG5oVW93NDgtYkIxUVFoZF8wNG5pQ0JBU3R6SXZ2NFBXbzRTUC1QNXdySjRGYy1SSkNtNzdiT3pXVmllYTZXN3hqVEZHbmNhOGZucU9ON0VPemdKM1I1WVE?oc=5",
+    "outlet": "반도체 키워드 예시",
+    "category": "반도체·기술",
+    "published": "2026-12-25T01:00:29Z",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBnX1BMVkNtbG5oVW93NDgtYkIxUVFoZF8wNG5pQ0JBU3R6SXZ2NFBXbzRTUC1QNXdySjRGYy1SSkNtNzdiT3pXVmllYTZXN3hqVEZHbmNhOGZucU9ON0VPemdKM1I1WVE?oc=5\" target=\"_blank\">송도, K-반도체 후공정 심장 뛴다</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">인천자치신문</font>"
+  },
+  {
+    "title": "경기도, 용인 반도체클러스터 시험운전 돌입…방류수·하천 상시 관리 - 데일리엔뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBLeWJ4NW95QlBWU0xfYTJ2M3NjeHpmS1Fiemt0amlfTWN6dkhMNzhZX2htbXZFcHppU3pqZk1sUG1GU1BNRkhpckRUOHdVZnVzVkJHckhNbV8xUQ?oc=5",
+    "outlet": "반도체 키워드 예시",
+    "category": "반도체·기술",
+    "published": "2026-12-25T01:22:13Z",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTFBLeWJ4NW95QlBWU0xfYTJ2M3NjeHpmS1Fiemt0amlfTWN6dkhMNzhZX2htbXZFcHppU3pqZk1sUG1GU1BNRkhpckRUOHdVZnVzVkJHckhNbV8xUQ?oc=5\" target=\"_blank\">경기도, 용인 반도체클러스터 시험운전 돌입…방류수·하천 상시 관리</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">데일리엔뉴스</font>"
+  },
+  {
+    "title": "대중 반도체 수출통제법 서명 밝힌 트럼프 : 국제 - 기독일보",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBtSGhlNTZzZVgwWk50amtVUEdtYTgwa25jenpsTl9qUmFIblI2VEVqMVNJaUU3OWJuQVlQVXJWOHVBX0I3RC1EM1pmV1pFZk1RVzEwS3dEOA?oc=5",
+    "outlet": "반도체 키워드 예시",
+    "category": "반도체·기술",
+    "published": "2026-12-25T01:12:33Z",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTFBtSGhlNTZzZVgwWk50amtVUEdtYTgwa25jenpsTl9qUmFIblI2VEVqMVNJaUU3OWJuQVlQVXJWOHVBX0I3RC1EM1pmV1pFZk1RVzEwS3dEOA?oc=5\" target=\"_blank\">대중 반도체 수출통제법 서명 밝힌 트럼프 : 국제</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">기독일보</font>"
+  },
+  {
+    "title": "트럼프 \"대중 반도체 수출통제법 서명할것\"…중국 \"단호히 대응\" - 파이낸셜뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1hMndNYkZVZWQzb2dIZl9YVGtwRkpIb3R2SndzZW1zYUtxZUVpVHhxeG5fS0hFSnlCeWFraklhS3BPM1czRllHQ0M0ei1BUFRPSVNsV2loa1lWQQ?oc=5",
+    "outlet": "반도체 키워드 예시",
+    "category": "반도체·기술",
+    "published": "2026-12-24T23:53:28Z",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE1hMndNYkZVZWQzb2dIZl9YVGtwRkpIb3R2SndzZW1zYUtxZUVpVHhxeG5fS0hFSnlCeWFraklhS3BPM1czRllHQ0M0ei1BUFRPSVNsV2loa1lWQQ?oc=5\" target=\"_blank\">트럼프 \"대중 반도체 수출통제법 서명할것\"…중국 \"단호히 대응\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">파이낸셜뉴스</font>"
+  },
+  {
+    "title": "[데이터뉴스] 2027년도 반도체 훈풍? 내수 살아날까 - 시사저널",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5LOUhkdGJzd0s5TlJocHlvRXFIZEZFdXh4U3VxUF9GdjAxUGRNQWpLNE05ZHNQZDNZaTUxNmt2NTIxOEhXZHZvTm50YWxvdERNZ05UTFphOWRDYmxhUGxiV2pHeTlWUVdIcmlPbDdjb9IBc0FVX3lxTE1CRzl0a3NHYUhSTXRBbnNRSEJEdjZvT3Q5RTNIaklMVmxReU9RRVZLbnc1T195akRxMU5WODlPU2NYV3VOLVRmaEpoczBwNGpMLVVTcFIxSjFoU1ZyVTJENW5jeHpkc18xX2lpcmljR0dIWWc?oc=5",
+    "outlet": "반도체 키워드 예시",
+    "category": "반도체·기술",
+    "published": "2026-12-25T01:30:00Z",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE5LOUhkdGJzd0s5TlJocHlvRXFIZEZFdXh4U3VxUF9GdjAxUGRNQWpLNE05ZHNQZDNZaTUxNmt2NTIxOEhXZHZvTm50YWxvdERNZ05UTFphOWRDYmxhUGxiV2pHeTlWUVdIcmlPbDdjb9IBc0FVX3lxTE1CRzl0a3NHYUhSTXRBbnNRSEJEdjZvT3Q5RTNIaklMVmxReU9RRVZLbnc1T195akRxMU5WODlPU2NYV3VOLVRmaEpoczBwNGpMLVVTcFIxSjFoU1ZyVTJENW5jeHpkc18xX2lpcmljR0dIWWc?oc=5\" target=\"_blank\">[데이터뉴스] 2027년도 반도체 훈풍? 내수 살아날까</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">시사저널</font>"
+  },
+  {
+    "title": "[청년발언대] 반도체 공급 전쟁의 숨은 승부처…'설비 이상탐지' - 청년일보",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBqVS1SdmFoLTV3THJfeWNiZVdhY0RlTHJpVDlwRkdidEVPTHlsTzlZaHI0cEs0OG1oUXFncUNXUUVzTXZtTm92OEp4bEx4RzJtUlYwX3dEN01jT3BaYjRBeEViYU1FZUU?oc=5",
+    "outlet": "반도체 키워드 예시",
+    "category": "반도체·기술",
+    "published": "2026-12-25T00:00:00Z",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBqVS1SdmFoLTV3THJfeWNiZVdhY0RlTHJpVDlwRkdidEVPTHlsTzlZaHI0cEs0OG1oUXFncUNXUUVzTXZtTm92OEp4bEx4RzJtUlYwX3dEN01jT3BaYjRBeEViYU1FZUU?oc=5\" target=\"_blank\">[청년발언대] 반도체 공급 전쟁의 숨은 승부처…'설비 이상탐지'</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">청년일보</font>"
+  },
+  {
+    "title": "트럼프, 거부권 시사 하루 만에 입장 바꿔 “대중 반도체 수출통제법 서명할 것” - 위키트리",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1NNF9XSTZBX2RLTUNUZy00YjBLdEoxbEJlX3NGRU9Fbi15eUlSMl9sQ2k2cUU3ekZ1YTRvcDVkdFdha0R5QzhjTmxTMVVyRElwaExZQzln?oc=5",
+    "outlet": "반도체 키워드 예시",
+    "category": "반도체·기술",
+    "published": "2026-12-25T01:33:00Z",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE1NNF9XSTZBX2RLTUNUZy00YjBLdEoxbEJlX3NGRU9Fbi15eUlSMl9sQ2k2cUU3ekZ1YTRvcDVkdFdha0R5QzhjTmxTMVVyRElwaExZQzln?oc=5\" target=\"_blank\">트럼프, 거부권 시사 하루 만에 입장 바꿔 “대중 반도체 수출통제법 서명할 것”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">위키트리</font>"
+  },
+  {
+    "title": "용인특례시의회, 반도체클러스터 현장 점검…상임위 개편 논의 본격화 - 메트로신문",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Ja0l0ZzNuVVdBVmxQejlxaVFVdFppbEpoa3dLaFVfZkNSS1FtQmdURmR2cXhiNHBwYkgwYVBBc0FGcmp2WU9PdmRoRWRISndTRjVqUHZEWmdfVlhWcnFnTw?oc=5",
+    "outlet": "반도체 키워드 예시",
+    "category": "반도체·기술",
+    "published": "2026-12-24T23:24:50Z",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Ja0l0ZzNuVVdBVmxQejlxaVFVdFppbEpoa3dLaFVfZkNSS1FtQmdURmR2cXhiNHBwYkgwYVBBc0FGcmp2WU9PdmRoRWRISndTRjVqUHZEWmdfVlhWcnFnTw?oc=5\" target=\"_blank\">용인특례시의회, 반도체클러스터 현장 점검…상임위 개편 논의 본격화</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">메트로신문</font>"
+  },
+  {
+    "title": "트럼프 “반도체 수출통제법 서명할 것”…中 “단호한 조치” - 세계일보",
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE84RkNqTlBJRHoyOTBCcGhUaDBlNTdGc0VmOUIyN2xUdDh2Yk9vbGh5RmxhVU9zbFJGbUVSbXAxVGVqcTE5ejQ5ckVKa0JQV3IyVkl5VFBhbVQ?oc=5",
+    "outlet": "반도체 키워드 예시",
+    "category": "반도체·기술",
+    "published": "2026-12-25T00:30:32Z",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE84RkNqTlBJRHoyOTBCcGhUaDBlNTdGc0VmOUIyN2xUdDh2Yk9vbGh5RmxhVU9zbFJGbUVSbXAxVGVqcTE5ejQ5ckVKa0JQV3IyVkl5VFBhbVQ?oc=5\" target=\"_blank\">트럼프 “반도체 수출통제법 서명할 것”…中 “단호한 조치”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">세계일보</font>"
+  },
+  {
+    "title": "[친절한 경제] 나스닥 1.20% 올랐는데 반도체는 왜 4.43% 빠졌나 - https://www.standingout.kr/",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAybjBNNEUxaldhUkg5dF9nbEJHSDBuajNfZXF5bHVNRFQxMTlCdGFDeWFwZWhjRW1DcWVxeF9rX0U4UERWelBzaWFuVXE0SGRpMTN3SWNWeWM2ODQ4TVNPRVFjN0xpaFlEV3Zv?oc=5",
+    "outlet": "반도체 키워드 예시",
+    "category": "반도체·기술",
+    "published": "2026-12-25T01:59:01Z",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTFAybjBNNEUxaldhUkg5dF9nbEJHSDBuajNfZXF5bHVNRFQxMTlCdGFDeWFwZWhjRW1DcWVxeF9rX0U4UERWelBzaWFuVXE0SGRpMTN3SWNWeWM2ODQ4TVNPRVFjN0xpaFlEV3Zv?oc=5\" target=\"_blank\">[친절한 경제] 나스닥 1.20% 올랐는데 반도체는 왜 4.43% 빠졌나</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">https://www.standingout.kr/</font>"
+  },
+  {
+    "title": "미·중 관세 휴전 6개월 연장…반도체 수출통제법이 새 변수 - 서울경제",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8taU5DZFhLeERKOFc5LXF2M3R0M2VubUtLTlYwSmxsMlh0elNMR1JXVVdNZlljMHg1TlYtcUp4VlZJUDc4S3JQWDAwRmRvblJ0SFHSAVNBVV95cUxONlRFZl9BVzBBWkhKNFViX21IVG5oQ3FRd2ZYUHlyTExZVFlJakh5ZFNZYVlJNTdVMFBSSVhZbjA3OFJ3V3JmOUpUd3RvcHR6UzRqaw?oc=5",
+    "outlet": "반도체 키워드 예시",
+    "category": "반도체·기술",
+    "published": "2026-12-25T02:00:00Z",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE8taU5DZFhLeERKOFc5LXF2M3R0M2VubUtLTlYwSmxsMlh0elNMR1JXVVdNZlljMHg1TlYtcUp4VlZJUDc4S3JQWDAwRmRvblJ0SFHSAVNBVV95cUxONlRFZl9BVzBBWkhKNFViX21IVG5oQ3FRd2ZYUHlyTExZVFlJakh5ZFNZYVlJNTdVMFBSSVhZbjA3OFJ3V3JmOUpUd3RvcHR6UzRqaw?oc=5\" target=\"_blank\">미·중 관세 휴전 6개월 연장…반도체 수출통제법이 새 변수</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">서울경제</font>"
+  },
+  {
+    "title": "트럼프 \"반도체 수출통제법 서명할 것…세부 사항은 대통령 재량\" - IT조선",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE96eXlFTGF5N2JxVWlyZDkzeDdOeUdvTy1mOE9LbkwzbDZ6amRfTXRUWllOdVpQa3p1a1hyd2JGczBBNzlGNnpkWTRaWFU4VS1YdWI4aFN1WnEzM2prVEZCck8wWHgtSThGUkpHQ2FTU1_SAXRBVV95cUxOS00zOHh6VUpkSlpUSkpfbzlaN3dvYVc2bFA4dlZLNWQ0N2Z1U0tWMWhOY3l5UHkzcnN0SG8xenFrT1ZmcTNtNnpoMzFLdk1SUEhPVTRWTzl1WkpkLW9XbWhEU242ZHlCS2VIaFZPaDUwbkRaaw?oc=5",
+    "outlet": "반도체 키워드 예시",
+    "category": "반도체·기술",
+    "published": "2026-12-25T01:20:19Z",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE96eXlFTGF5N2JxVWlyZDkzeDdOeUdvTy1mOE9LbkwzbDZ6amRfTXRUWllOdVpQa3p1a1hyd2JGczBBNzlGNnpkWTRaWFU4VS1YdWI4aFN1WnEzM2prVEZCck8wWHgtSThGUkpHQ2FTU1_SAXRBVV95cUxOS00zOHh6VUpkSlpUSkpfbzlaN3dvYVc2bFA4dlZLNWQ0N2Z1U0tWMWhOY3l5UHkzcnN0SG8xenFrT1ZmcTNtNnpoMzFLdk1SUEhPVTRWTzl1WkpkLW9XbWhEU242ZHlCS2VIaFZPaDUwbkRaaw?oc=5\" target=\"_blank\">트럼프 \"반도체 수출통제법 서명할 것…세부 사항은 대통령 재량\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">IT조선</font>"
+  },
+  {
+    "title": "뉴욕｜미중 휴전 연장에 다우 432P 상승…반도체지수는 역주행 - OBC 뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB0bzhIMWh2aDFRZEVXeThYLTJJZE9kUElFVWJKYzN6NkdCaVVvMUtLU0gxcktkSXNfUWtJVDJEbzgwXzdIUklhRm8wSmlFbWo3UE02Wm9vNlBnTVNqMlQycU1SQmt0SEZiUFE?oc=5",
+    "outlet": "반도체 키워드 예시",
+    "category": "반도체·기술",
+    "published": "2026-12-25T00:07:21Z",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTFB0bzhIMWh2aDFRZEVXeThYLTJJZE9kUElFVWJKYzN6NkdCaVVvMUtLU0gxcktkSXNfUWtJVDJEbzgwXzdIUklhRm8wSmlFbWo3UE02Wm9vNlBnTVNqMlQycU1SQmt0SEZiUFE?oc=5\" target=\"_blank\">뉴욕｜미중 휴전 연장에 다우 432P 상승…반도체지수는 역주행</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">OBC 뉴스</font>"
+  },
+  {
+    "title": "트럼프 반도체 수출통제법 서명 예고에도 뉴욕증시 상승…산타랠리 첫날 순항 - https://www.theconnectmoney.com/",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Icll3UWlKVEE1MEMxcFFPYjJSUHo4MFphR2VmYUJub0x6RzBBbHY4NXFmWC1JWWZ2aXhoMDM4bFB0bExfdm9pUW10MjFTSF9ORk9YcTUtdmhndGNrVElNVw?oc=5",
+    "outlet": "반도체 키워드 예시",
+    "category": "반도체·기술",
+    "published": "2026-12-25T02:40:00Z",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Icll3UWlKVEE1MEMxcFFPYjJSUHo4MFphR2VmYUJub0x6RzBBbHY4NXFmWC1JWWZ2aXhoMDM4bFB0bExfdm9pUW10MjFTSF9ORk9YcTUtdmhndGNrVElNVw?oc=5\" target=\"_blank\">트럼프 반도체 수출통제법 서명 예고에도 뉴욕증시 상승…산타랠리 첫날 순항</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">https://www.theconnectmoney.com/</font>"
+  },
+  {
+    "title": "찐링 \"美 반도체 추가 제재 오히려 환영…中 빅테크, 국산 칩 외 선택지 없어\" [이슈파이팅] - MTN 머니투데이방송",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1zUEpqejhXdVFHS3dSbk9INEpYOU5taFktZzhsMjRQTXZNa2Joa1owamQ5V09OVDdHRUVzUTBxYlBIWTBmUlBxTFlGQ1dOWXgzU0c2RWNZcnVuWm1PQjh3?oc=5",
+    "outlet": "반도체 키워드 예시",
+    "category": "반도체·기술",
+    "published": "2026-12-25T00:19:12Z",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE1zUEpqejhXdVFHS3dSbk9INEpYOU5taFktZzhsMjRQTXZNa2Joa1owamQ5V09OVDdHRUVzUTBxYlBIWTBmUlBxTFlGQ1dOWXgzU0c2RWNZcnVuWm1PQjh3?oc=5\" target=\"_blank\">찐링 \"美 반도체 추가 제재 오히려 환영…中 빅테크, 국산 칩 외 선택지 없어\" [이슈파이팅]</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MTN 머니투데이방송</font>"
+  },
+  {
+    "title": "서울대 학과순위 새로 쓰나…삼전닉스 반도체 계약학과 생긴다 - 매일경제",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0tSm5NV0MxMXZzczhNZzZFX2lLUWJVempPVTd5ay0zbFJkRW9ORlZPemM0TzNZd2h5X2tjWklJQ2p4LUZ5YnVrV0JiS0I3T1ZLR21HZA?oc=5",
+    "outlet": "반도체 키워드 예시",
+    "category": "반도체·기술",
+    "published": "2026-12-24T21:12:47Z",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE0tSm5NV0MxMXZzczhNZzZFX2lLUWJVempPVTd5ay0zbFJkRW9ORlZPemM0TzNZd2h5X2tjWklJQ2p4LUZ5YnVrV0JiS0I3T1ZLR21HZA?oc=5\" target=\"_blank\">서울대 학과순위 새로 쓰나…삼전닉스 반도체 계약학과 생긴다</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">매일경제</font>"
+  },
+  {
+    "title": "브로드컴 혹 탄 CEO, 1,721만 달러 주식 처분…AI 반도체 랠리 속 지분 축소 - 제민일보",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9BM21EOWkxLWhGekgtZUMtYW9BRV9QeG4xcVpZVGtvejBadTJOUnFDQkExWkxnZVNPZjhlYUlQYVdyYkhoT05UMnNfWEZReXJSTkIyWDZfT0VEU3drRmZqY1ktNWQ1MDg?oc=5",
+    "outlet": "반도체 키워드 예시",
+    "category": "반도체·기술",
+    "published": "2026-12-24T23:29:15Z",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9BM21EOWkxLWhGekgtZUMtYW9BRV9QeG4xcVpZVGtvejBadTJOUnFDQkExWkxnZVNPZjhlYUlQYVdyYkhoT05UMnNfWEZReXJSTkIyWDZfT0VEU3drRmZqY1ktNWQ1MDg?oc=5\" target=\"_blank\">브로드컴 혹 탄 CEO, 1,721만 달러 주식 처분…AI 반도체 랠리 속 지분 축소</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">제민일보</font>"
+  },
+  {
+    "title": "트럼프, 대중 반도체 수출통제법 서명 예고…中 반발 - 더팩트",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBSUGpBR1hKWEhmN1VlOFZnQVE2SktLZTQ5RDROUEFjVW5JNlBibGViQVplMjdKM1FKMUNibjdZTzlKaUxlb0lhUS1CQ0ExbDExeGdCYm14VdIBUkFVX3lxTFA3MkNTMTZJTG5STjlUVmxLa1lxbGE1SE9seGVad2pmSlRLV0s0SWQwMDVVZElIeEMyTGdYVGhwV0NUZmc1bVgybGNUVGhoV0dwS2c?oc=5",
+    "outlet": "반도체 키워드 예시",
+    "category": "반도체·기술",
+    "published": "2026-12-25T00:24:37Z",
+    "description": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTFBSUGpBR1hKWEhmN1VlOFZnQVE2SktLZTQ5RDROUEFjVW5JNlBibGViQVplMjdKM1FKMUNibjdZTzlKaUxlb0lhUS1CQ0ExbDExeGdCYm14VdIBUkFVX3lxTFA3MkNTMTZJTG5STjlUVmxLa1lxbGE1SE9seGVad2pmSlRLV0s0SWQwMDVVZElIeEMyTGdYVGhwV0NUZmc1bVgybGNUVGhoV0dwS2c?oc=5\" target=\"_blank\">트럼프, 대중 반도체 수출통제법 서명 예고…中 반발</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">더팩트</font>"
+  },
+  {
+    "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+    "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+    "outlet": "BBC · World News",
+    "category": "전쟁·지정학",
+    "published": "2026-12-25T03:16:22Z",
+    "description": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding."
+  },
+  {
+    "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+    "link": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
+    "outlet": "BBC · World News",
+    "category": "전쟁·지정학",
+    "published": "2026-12-25T00:22:28Z",
+    "description": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity."
+  },
+  {
+    "title": "\"미중 무역휴전 연장, 협상 결렬될 뻔…中 '장기 갱신' 요구\"",
+    "link": "https://www.yna.co.kr/view/AKR20261225031900089",
+    "outlet": "연합뉴스 · 국제",
+    "category": "전쟁·지정학",
+    "published": "2026-12-25T03:57:02Z",
+    "description": "(상하이=연합뉴스) 차병섭 특파원 = 미국과 중국이 무역 휴전을 6개월 연장하기로 했지만, 이를 둘러싼 협상이 매우 어렵게 진행됐으며 거의 결렬..."
+  },
+  {
+    "title": "[영상] 에스토니아, K9 자주포 60문 확보…\"포병 전력 강화\"",
+    "link": "https://www.yna.co.kr/view/AKR20261225030900704",
+    "outlet": "연합뉴스 · 국제",
+    "category": "전쟁·지정학",
+    "published": "2026-12-25T03:19:34Z",
+    "description": "(서울=연합뉴스) 러시아와 국경을 맞댄 북대서양조약기구(NATO·나토) 회원국 에스토니아가 한화에어로스페이스의 K9 자주포 60문 인수를 최종 ..."
+  },
+  {
+    "title": "美日, 5년간 주일미군 분담금 1조6천600억엔 합의…57% 증가",
+    "link": "https://www.yna.co.kr/view/AKR20261225029800073",
+    "outlet": "연합뉴스 · 국제",
+    "category": "전쟁·지정학",
+    "published": "2026-12-25T03:11:55Z",
+    "description": "(도쿄=연합뉴스) 이도연 특파원 = 일본 정부가 내년도부터 5년간 적용할 주일미군 주둔비의 일본 분담금을 약 1조6천600억엔(13조6천억원)으..."
+  },
+  {
+    "title": "美법무부, '블루 쓰나미' 휩쓴 텍사스에 유권자 명부 요청키로",
+    "link": "https://www.yna.co.kr/view/AKR20261225029500075",
+    "outlet": "연합뉴스 · 국제",
+    "category": "전쟁·지정학",
+    "published": "2026-12-25T02:48:58Z",
+    "description": "(로스앤젤레스=연합뉴스) 김경윤 특파원 = 미국 연방정부가 중간선거에서 민주당이 압승을 거둔 이른바 &apos;블루 쓰나미&apos;의 대표 지역인 텍사스주(州)..."
+  },
+  {
+    "title": "中 성탄전야 교회 주변에 경찰…각지에서 트리·장식 철거도",
+    "link": "https://www.yna.co.kr/view/AKR20261225025500089",
+    "outlet": "연합뉴스 · 국제",
+    "category": "전쟁·지정학",
+    "published": "2026-12-25T02:21:59Z",
+    "description": "(상하이=연합뉴스) 차병섭 특파원 = 크리스마스 이브인 24일(현지시간) 중국 베이징의 교회 주변에 &apos;질서 유지&apos;를 위해 경찰이 배치됐고, 중국..."
+  },
+  {
+    "title": "이라크 내 친이란 근거지 차량 폭발…정부군 공습설 부인",
+    "link": "https://www.yna.co.kr/view/AKR20261225020900009",
+    "outlet": "연합뉴스 · 국제",
+    "category": "전쟁·지정학",
+    "published": "2026-12-25T02:14:47Z",
+    "description": "(서울=연합뉴스) 고현실 기자 = 24일(현지시간) 이라크 내 친이란 무장조직 카타이브 헤즈볼라의 거점에서 공습에 따른 것으로 추정되는 차량 폭..."
+  },
+  {
+    "title": "엔비디아 올해 93조원 투자…내년에는 줄어드나",
+    "link": "https://www.yna.co.kr/view/AKR20261225025200009",
+    "outlet": "연합뉴스 · 국제",
+    "category": "전쟁·지정학",
+    "published": "2026-12-25T01:55:13Z",
+    "description": "(서울=연합뉴스) 황정우 기자 = &apos;인공지능(AI)의 중앙은행&apos; 엔비디아가 올해 최소 700억달러(약 93조4천억원)를 투자했다."
+  },
+  {
+    "title": "튀르키예, 러 방공망 7년만에 처분 임박…美F-35 도입 속도전",
+    "link": "https://www.yna.co.kr/view/AKR20261225019900009",
+    "outlet": "연합뉴스 · 국제",
+    "category": "전쟁·지정학",
+    "published": "2026-12-25T01:50:52Z",
+    "description": "(서울=연합뉴스) 임화섭 기자 = 튀르키예가 앞으로 몇 시간 안에 러시아제 S-400 미사일 방어시스템을 인도네시아로 옮기기 시작할 예정이며 그..."
+  },
+  {
+    "title": "내년 AI 투자 둔화냐 질주냐…엇갈리는 월가 전망",
+    "link": "https://www.yna.co.kr/view/AKR20261225025300009",
+    "outlet": "연합뉴스 · 국제",
+    "category": "전쟁·지정학",
+    "published": "2026-12-25T01:47:22Z",
+    "description": "(서울=연합뉴스) 정주호 기자 = 내년 글로벌 증시의 향방을 가를 미국 빅테크의 인공지능(AI) 인프라 투자를 놓고 월가의 전망이 크게 엇갈리고..."
+  },
+  {
+    "title": "트럼프 \"패트리엇 미사일, 나토 거쳐 우크라에 곧 지원\"",
+    "link": "https://www.yna.co.kr/view/AKR20261225022200009",
+    "outlet": "연합뉴스 · 국제",
+    "category": "전쟁·지정학",
+    "published": "2026-12-25T01:36:42Z",
+    "description": "(서울=연합뉴스) 임화섭 기자 = 도널드 트럼프 미 대통령은 24일(현지시간) 우크라이나의 숙원인 미국산 패트리엇 방공미사일 확보와 관련해 조만..."
+  },
+  {
+    "title": "오픈AI, AI기기 출시 채비…서울서도 마케팅 인력 채용",
+    "link": "https://www.yna.co.kr/view/AKR20261225021000009",
+    "outlet": "연합뉴스 · 국제",
+    "category": "전쟁·지정학",
+    "published": "2026-12-25T01:11:32Z",
+    "description": "(서울=연합뉴스) 정주호 기자 = 오픈AI가 첫 인공지능(AI) 기기 출시를 앞두고 오프라인 판매망 구축을 이끌 인력과 한국 시장을 맡을 하드웨..."
+  },
+  {
+    "title": "세계의 날씨(12월25일)",
+    "link": "https://www.yna.co.kr/view/AKR20261225018200009",
+    "outlet": "연합뉴스 · 국제",
+    "category": "전쟁·지정학",
+    "published": "2026-12-25T00:08:36Z",
+    "description": "(09:00)"
+  },
+  {
+    "title": "\"아마존 CEO, 직접 오픈AI 비판 영화 '아티피셜' 배급포기 지시\"",
+    "link": "https://www.yna.co.kr/view/AKR20261225018100075",
+    "outlet": "연합뉴스 · 국제",
+    "category": "전쟁·지정학",
+    "published": "2026-12-25T00:08:14Z",
+    "description": "(로스앤젤레스=연합뉴스) 김경윤 특파원 = 샘 올트먼 오픈AI 최고경영자(CEO)를 신랄하게 묘사한 영화 &apos;아티피셜&apos;을 두고 제작사 아마존이 이..."
+  },
+  {
+    "title": "베들레헴 거리 축제·가자지구 미사뒤 폭음…중동 포화속 성탄",
+    "link": "https://www.yna.co.kr/view/AKR20261225017000009",
+    "outlet": "연합뉴스 · 국제",
+    "category": "전쟁·지정학",
+    "published": "2026-12-25T00:08:07Z",
+    "description": "(서울=연합뉴스) 임화섭 기자 = 전쟁의 포화에 휩싸인 중동 곳곳에서도 크리스마스 이브인 24일(이하 각 현지시간) 예수의 탄생을 축하하며 평화..."
+  },
+  {
+    "title": "올해 달러 7.9% 뛰었다…4년만 최대 상승률 눈앞",
+    "link": "https://www.yna.co.kr/view/AKR20261225016900009",
+    "outlet": "연합뉴스 · 국제",
+    "category": "전쟁·지정학",
+    "published": "2026-12-24T23:59:42Z",
+    "description": "(서울=연합뉴스) 정주호 기자 = 미국 달러화가 연방준비제도(Fed·연준)의 추가 금리 인상 전망에 힘입어 2022년 이후 최대 연간 상승률 기..."
+  }
+]
